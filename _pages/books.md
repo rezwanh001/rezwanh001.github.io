@@ -883,6 +883,18 @@ reading_list:
     summary: "Tolstoy weaves two parallel storylines to explore the nature of love and society in 19th-century Russia. The first follows Anna Karenina, who sacrifices her marriage and status for a passionate, illicit affair with Count Vronsky, a path spiraling into paranoia and self-destruction. In stark contrast, the landowner Konstantin Levin seeks meaning through faith and rural labor, eventually finding spiritual fulfillment in his marriage to Kitty, offering a redemptive counter-narrative."
     summary_bangla: "টলস্টয়ের এই মহাকাব্যিক উপন্যাসে ভালোবাসার দুটি ভিন্ন রূপ সমান্তরালভাবে চিত্রিত হয়েছে। একদিকে অভিজাত আনা কারেনিনা, যে কাউন্ট ভ্রনস্কির প্রতি নিষিদ্ধ আবেগের টানে নিজের সংসার ও সামাজিক মর্যাদা বিসর্জন দিয়ে এক করুণ পরিণতির দিকে ধাবিত হয়। অন্যদিকে, গ্রাম্য জমিদার কনস্ট্যান্টিন লেভিন, যে জীবনের প্রকৃত অর্থ এবং আধ্যাত্মিক শান্তির খোঁজে কিটির সাথে এক পবিত্র ও স্থিতিশীল সংসার গড়ে তোলে। এটি প্রেম, বিশ্বাস এবং পারিবারিক জীবনের এক গভীর মনস্তাত্ত্বিক বিশ্লেষণ।"
 
+  - title: Crime and Punishment
+    author: Fyodor Dostoevsky
+    published_date: 1866
+    category: Russian Literature
+    rating: 5
+    image: /assets/pdf/books/book_crime_and_punishment.jpg
+    youtube_id: "8Qr04nx2hH8"
+    gdrive_id: "" # English PDF — pending Google Drive upload
+    tags: ["Psychological Fiction", "Crime", "Philosophical Novel", "Classic Novel"]
+    summary: "Set in the grim, poverty-stricken streets of 19th-century St. Petersburg, this towering psychological novel follows Rodion Raskolnikov, a brilliant but destitute former law student consumed by a chilling theory: that extraordinary men are morally permitted to transgress ordinary laws for a greater good. To test whether he is such a man, he murders a cruel, miserly pawnbroker with an axe and, in a panic, her gentle, innocent sister as well. But the 'perfect crime' he imagined collapses into feverish guilt, paranoia, and spiritual torment. As the shrewd investigator Porfiry Petrovich circles him in a psychological game of cat and mouse, Raskolnikov is torn between defiant pride and the longing to confess. His path toward redemption slowly emerges through Sonya Marmeladov, a devout young woman driven into prostitution to feed her family, whose quiet faith and boundless compassion lead him toward suffering, confession, and the possibility of moral rebirth in a Siberian prison. A profound meditation on guilt, free will, alienation, poverty, and the search for redemption, Crime and Punishment stands among the greatest novels ever written."
+    summary_bangla: "ঊনবিংশ শতাব্দীর সেন্ট পিটার্সবার্গের দারিদ্র্যপীড়িত, অন্ধকার রাস্তাঘাটের পটভূমিতে রচিত এই অসামান্য মনস্তাত্ত্বিক উপন্যাসের কেন্দ্রে আছে রোদিওন রাসকলনিকভ—এক মেধাবী কিন্তু নিঃস্ব প্রাক্তন আইনের ছাত্র, যে এক ভয়ঙ্কর তত্ত্বে আচ্ছন্ন: অসাধারণ মানুষেরা বৃহত্তর কল্যাণের জন্য সাধারণ নৈতিক আইন লঙ্ঘন করার অধিকার রাখে। সে নিজে এমন কেউ কিনা তা যাচাই করতে এক নিষ্ঠুর, কৃপণ সুদখোর বৃদ্ধাকে কুড়াল দিয়ে হত্যা করে এবং আকস্মিক আতঙ্কে তার নিরীহ বোনকেও মেরে ফেলে। কিন্তু তার কল্পনার 'নিখুঁত অপরাধ' ভেঙে পড়ে তীব্র অপরাধবোধ, উৎকণ্ঠা ও আত্মিক যন্ত্রণায়। ধুরন্ধর তদন্তকারী পরফিরি পেত্রোভিচ যখন মনস্তাত্ত্বিক ইঁদুর-বিড়াল খেলায় তাকে ঘিরে ধরে, রাসকলনিকভ দ্বিধাগ্রস্ত হয়ে পড়ে অহংকারী আত্মগোপন ও স্বীকারোক্তির আকাঙ্ক্ষার মাঝে। পরিবারের মুখে অন্ন তুলে দিতে পতিতাবৃত্তিতে বাধ্য হওয়া ধর্মপ্রাণ তরুণী সোনিয়া মার্মেলাদোভার নিঃশব্দ বিশ্বাস ও অসীম সহমর্মিতাই ধীরে ধীরে তাকে কষ্ট-স্বীকার, স্বীকারোক্তি এবং সাইবেরিয়ার কারাগারে নৈতিক পুনর্জন্মের পথে নিয়ে যায়। অপরাধবোধ, স্বাধীন ইচ্ছা, বিচ্ছিন্নতা, দারিদ্র্য ও মুক্তির সন্ধান নিয়ে রচিত 'ক্রাইম অ্যান্ড পানিশমেন্ট' বিশ্বসাহিত্যের অন্যতম শ্রেষ্ঠ উপন্যাস।"
+
 ---
 
 <!-- ═══════════════════════════════════════════════════════════════════ -->

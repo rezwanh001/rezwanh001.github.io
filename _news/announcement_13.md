@@ -34,10 +34,15 @@ related_posts: false
         <blockquote class="ieee-quote">
           <p>“The three graduate student award recipients have demonstrated outstanding academic
           excellence and meaningful contributions to their communities.”</p>
-          <p class="ieee-winner"><strong>Md Rezwanul Haque</strong> – 3rd-year PhD student,
-          University of Waterloo, Electrical and Computer Engineering</p>
+          <p class="ieee-winner"><strong>Md Rezwanul Haque</strong> – University of Waterloo,
+          Electrical and Computer Engineering</p>
           <footer>KW-IEEE Canada, official announcement</footer>
         </blockquote>
+        <p class="ieee-note">
+          <strong>Clarification:</strong> the announcement lists me as a 3rd-year PhD student. I am
+          a <strong>first-year PhD student</strong> in my <strong>third year of graduate
+          study</strong> at Waterloo, where I also completed my master’s degree.
+        </p>
       </div>
     </div>
 
@@ -145,6 +150,12 @@ related_posts: false
   }
   .post .ieee-quote p { margin: 0 0 10px; font-size: inherit; }
   .ieee-quote footer { font-size: 0.82rem; opacity: 0.75; }
+  .post .ieee-note {
+    margin: 12px 0 0;
+    font-size: 0.86rem;
+    line-height: 1.5;
+    color: var(--global-text-color, #1b1b1f);
+  }
   .ieee-facts {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));

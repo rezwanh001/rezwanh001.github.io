@@ -50,7 +50,6 @@ related_posts: false
       <div class="ieee-fact"><span>🥇</span><div><strong>Award</strong><br>IEEE KW Section Scholarship (Graduate)</div></div>
       <div class="ieee-fact"><span>🏛️</span><div><strong>Awarded by</strong><br>IEEE Kitchener-Waterloo Section, Canada</div></div>
       <div class="ieee-fact"><span>🗓️</span><div><strong>Date</strong><br>Notified December 6, 2026<br>Announced December 7, 2026</div></div>
-      <div class="ieee-fact"><span>📜</span><div><strong>Prize</strong><br>$500 and a framed certificate</div></div>
     </div>
 
     <a class="ieee-button" href="https://www.linkedin.com/posts/kw-ieee-canada_ieee-kitchener-waterloo-section-congratulates-activity-7535923582841798656--IrN" target="_blank" rel="noopener noreferrer">
@@ -158,7 +157,7 @@ related_posts: false
   }
   .ieee-facts {
     display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
     gap: 12px;
     margin: 0 0 20px;
   }

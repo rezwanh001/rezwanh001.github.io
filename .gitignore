@@ -27,3 +27,6 @@ vendor
 __pycache__/
 *.pyc
 papers.bib.bak
+
+# LaTeX sources of the CV (kept locally / on Overleaf, never published)
+New_CV_Rezwan/

@@ -223,12 +223,15 @@ collections:
       layout: post
     output: true
     permalink: /:collection/:title/
-  projects:
-    output: true
+  projects: # only the theme's sample projects so far, so no pages are published
+    output: false
     permalink: /:collection/:title/
   teaching:
     output: true
     permalink: /teaching/:title/
+  learning: # The Brain Prism learning path; videos come from _data/brainprism.json
+    output: true
+    permalink: /blog/world-models/learning/:name/
 
 announcements:
   enabled: true
@@ -317,7 +320,7 @@ sass:
 # -----------------------------------------------------------------------------
 
 jekyll-minifier:
-  exclude: ["robots.txt", "assets/js/search/*.js", "assets/libs/**/*"]
+  exclude: ["robots.txt", "assets/libs/**/*"]
   uglifier_args:
     harmony: true
 

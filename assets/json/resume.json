@@ -263,6 +263,12 @@
   ],
   "awards": [
     {
+      "title": "🏆 IEEE Kitchener-Waterloo Section Scholarship",
+      "date": "2026",
+      "awarder": "IEEE Kitchener-Waterloo Section, CA",
+      "summary": "🏅 Graduate scholarship recognizing PhD research on world models for embodied AI agents."
+    },
+    {
       "title": "🏅🌟 Student Term Activity Report (STAR) Award (Spring)",
       "date": "2026",
       "awarder": "UWaterloo, CA",
@@ -300,7 +306,7 @@
     },
     {
       "title": "🌟 MASc - Graduate Research Studentship (GRS)",
-      "date": "2024 - Present",
+      "date": "2024 - 2026",
       "awarder": "UWaterloo, CA",
       "summary": "🎓 Merit-based studentship supporting full-time thesis research in ECE. 💰 Valued at CAD $33,000/yr."
     }

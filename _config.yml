@@ -320,7 +320,8 @@ sass:
 # -----------------------------------------------------------------------------
 
 jekyll-minifier:
-  exclude: ["robots.txt", "assets/libs/**/*"]
+  # site-search and learning-*: modern JavaScript that this minifier cannot parse
+  exclude: ["robots.txt", "assets/js/site-search.js", "assets/js/learning-*.js", "assets/libs/**/*"]
   uglifier_args:
     harmony: true
 

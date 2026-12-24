@@ -7,7 +7,8 @@ Usage:
     python scripts/fetch_citations.py
 
 This script reads google_scholar_id values from _bibliography/papers.bib,
-fetches citation counts from Google Scholar, and writes them to
+reads all citation counts from the Scholar profile page in one request (papers
+the profile does not list are looked up one by one), and writes them to
 _data/scholar_citations.yml so the Jekyll plugin can use cached values
 instead of live-scraping (which gets blocked on CI servers).
 
@@ -130,9 +131,10 @@ def fetch_profile_stats(user_id):
     """
     Fetch profile-level Google Scholar statistics:
     total citations, h-index, i10-index (all-time and recent),
-    plus yearly citation counts.
+    plus yearly citation counts. Also returns {article id: citations} for the
+    papers listed on the profile.
     """
-    url = f"https://scholar.google.com/citations?user={user_id}&hl=en"
+    url = f"https://scholar.google.com/citations?user={user_id}&hl=en&cstart=0&pagesize=100"
     stats = {
         'citations': {'all': '0', 'recent': '0'},
         'h_index': {'all': '0', 'recent': '0'},
@@ -195,20 +197,33 @@ def fetch_profile_stats(user_id):
 
         if not table and not chart_div:
             print("Profile stats page did not contain Scholar stats markup; likely blocked.")
-            return None
+            return None, {}
 
         if not has_summary and not has_histogram:
             print("Profile stats fetch returned empty values; keeping existing cached stats.")
-            return None
+            return None, {}
+
+        counts_by_id = {}
+        for row in soup.find_all('tr', class_='gsc_a_tr'):
+            link = row.find('a', class_='gsc_a_at')
+            cited = row.find('a', class_='gsc_a_ac')
+            match = re.search(r'citation_for_view=[^:]+:([A-Za-z0-9_-]+)', link.get('href', '')) if link else None
+            if match and cited is not None:
+                counts_by_id[match.group(1)] = int(re.sub(r'\D', '', cited.get_text()) or 0)
 
         print(f"Profile stats: citations={stats['citations']['all']}, "
               f"h-index={stats['h_index']['all']}, "
               f"i10-index={stats['i10_index']['all']}")
         print(f"Yearly citations: {stats['cites_per_year']}")
-        return stats
+        return stats, counts_by_id
     except Exception as e:
         print(f"Error fetching profile stats: {e}")
-        return None
+        return None, {}
+
+
+def suspicious_drop(old, new):
+    """Citations fall by a few now and then; a large fall means a broken page."""
+    return new < old * 0.9 - 3
 
 
 def save_scholar_stats(scholar_path, stats):
@@ -246,7 +261,13 @@ def main():
     print("Fetching Google Scholar profile stats...")
     time.sleep(random.uniform(1.0, 3.0))
     existing_profile_stats = load_yaml_file(SCHOLAR_FILE)
-    profile_stats = fetch_profile_stats(SCHOLAR_USER_ID)
+    profile_stats, listed = fetch_profile_stats(SCHOLAR_USER_ID)
+    if profile_stats and existing_profile_stats:
+        old_total = int(existing_profile_stats['citations']['all'])
+        new_total = int(profile_stats['citations']['all'])
+        if suspicious_drop(old_total, new_total):
+            print(f"Total fell from {old_total} to {new_total}; ignoring this page.")
+            profile_stats, listed = None, {}
     if profile_stats is None:
         profile_stats = existing_profile_stats
         print("Keeping existing cached profile stats.")
@@ -265,10 +286,14 @@ def main():
     for i, article_id in enumerate(article_ids, 1):
         print(f"[{i}/{len(article_ids)}] Fetching citations for {article_id}...", end=' ')
 
-        # Random delay to avoid rate limiting
-        time.sleep(random.uniform(2.0, 5.0))
-
-        count = fetch_citation_count(SCHOLAR_USER_ID, article_id)
+        count = listed.get(article_id)
+        if count is None:
+            # Random delay to avoid rate limiting
+            time.sleep(random.uniform(2.0, 5.0))
+            count = fetch_citation_count(SCHOLAR_USER_ID, article_id)
+        if count is not None and suspicious_drop(cache.get(article_id, 0), count):
+            print(f"{cache[article_id]} => {count} looks wrong;", end=' ')
+            count = None
         if count is not None:
             cache[article_id] = count
             updated += 1

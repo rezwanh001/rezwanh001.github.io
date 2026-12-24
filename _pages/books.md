@@ -634,6 +634,35 @@ reading_list:
     summary: "A prophecy from three witches tells Macbeth he will be King of Scotland. Spurred by this and his wife's ruthless ambition, he murders King Duncan. However, paranoia and guilt soon consume him. As he commits more murders to protect his power, his reign becomes a tyranny, leading to his eventual downfall as the prophecy fulfills itself in unexpected ways."
     summary_bangla: "তিন ডাইনির ভবিষ্যদ্বাণী শুনে এবং স্ত্রীর প্ররোচনায় স্কটিশ সেনাপতি ম্যাকবেথ রাজাকে হত্যা করে সিংহাসন দখল করে। কিন্তু ক্ষমতার লোভ এবং পাপবোধ তাকে গ্রাস করে ফেলে। একের পর এক হত্যাকাণ্ড এবং মানসিক অস্থিরতা শেষ পর্যন্ত তার পতন ডেকে আনে। এটি উচ্চাকাঙ্ক্ষা এবং বিবেকের দংশনের এক অন্ধকার উপাখ্যান।"
 
+  - title: Julius Caesar
+    author: William Shakespeare
+    published_date: "c. 1599"
+    category: English Literature
+    rating: 5
+    image: /assets/pdf/books/book_julius_caesar.jpg
+    youtube_id: "Tvtw3Pm1j6o"
+    gdrive_id: ""
+    read_url: "https://www.gutenberg.org/cache/epub/1522/pg1522-images.html"
+    tags: ["Play", "Tragedy", "Roman History", "Politics"]
+    summary: "Fresh from his victory over Pompey, Julius Caesar returns to a Rome that adores him, and to a Senate that fears he will make himself king. A soothsayer warns him to beware the Ides of March; he brushes it aside. In the shadows, the envious Cassius works on Marcus Brutus, Caesar's friend and Rome's most honourable man, until Brutus persuades himself that killing Caesar is a duty owed to the Republic. The conspirators strike in the Senate, and Caesar falls with the words 'Et tu, Brute?' But the murder that was meant to save liberty destroys it. At the funeral Brutus appeals to the crowd's reason; Mark Antony, with 'Friends, Romans, countrymen', turns its grief into fury. Civil war follows, and on the plains of Philippi, haunted by Caesar's ghost, Cassius and Brutus meet their end. Less a play about Caesar than about Brutus, it asks questions that have never gone away: whether a good man can do a terrible thing for a good reason, how easily words move a crowd, and what is left of a republic once its defenders take up the knife."
+    summary_bangla: "পম্পিকে পরাজিত করে জুলিয়াস সিজার ফিরে আসেন এমন এক রোমে, যেখানে জনতা তাঁকে ভালোবাসে, কিন্তু সিনেট ভয় পায় যে তিনি নিজেকে রাজা ঘোষণা করবেন। এক ভবিষ্যৎ-দ্রষ্টা তাঁকে 'আইডস অফ মার্চ' সম্পর্কে সতর্ক করে, কিন্তু তিনি তা উড়িয়ে দেন। আড়ালে ঈর্ষাকাতর ক্যাসিয়াস সিজারের বন্ধু ও রোমের সবচেয়ে সম্মানিত মানুষ মার্কাস ব্রুটাসকে প্ররোচিত করতে থাকে, যতক্ষণ না ব্রুটাস বিশ্বাস করতে শুরু করেন যে প্রজাতন্ত্রকে বাঁচাতে সিজারকে হত্যা করাই তাঁর কর্তব্য। সিনেটে ষড়যন্ত্রকারীদের ছুরিকাঘাতে সিজার লুটিয়ে পড়েন—তাঁর শেষ কথা, 'এত তু, ব্রুতে?' (তুমিও, ব্রুটাস?)। কিন্তু যে হত্যাকাণ্ড স্বাধীনতাকে রক্ষা করার জন্য ঘটানো হয়েছিল, সেটাই তাকে ধ্বংস করে। শেষকৃত্যে ব্রুটাস জনতার যুক্তিবোধের কাছে আবেদন জানান, আর মার্ক অ্যান্টনি 'ফ্রেন্ডস, রোমানস, কান্ট্রিমেন' ভাষণে তাদের শোককে ক্রোধে রূপান্তরিত করেন। শুরু হয় গৃহযুদ্ধ, এবং ফিলিপির প্রান্তরে সিজারের প্রেতাত্মার ছায়ায় ক্যাসিয়াস ও ব্রুটাসের জীবনের পরিসমাপ্তি ঘটে। এই নাটক যতটা না সিজারের, তার চেয়ে বেশি ব্রুটাসের—যা প্রশ্ন তোলে, একজন সৎ মানুষ কি মহৎ উদ্দেশ্যে ভয়ংকর কাজ করতে পারে, কত সহজে কথার জাদুতে জনতাকে চালিত করা যায়, এবং রক্ষকেরাই যখন ছুরি হাতে তুলে নেয়, তখন প্রজাতন্ত্রের আর কী অবশিষ্ট থাকে।"
+
+  - title: Ivanhoe
+    author: Sir Walter Scott
+    published_date: 1819
+    category: English Literature
+    rating: 4
+    image: /assets/pdf/books/book_ivanhoe.jpg
+    youtube_id: "fSIpjSY2fMc"
+    youtube_parts:
+      - { label: "Part 1", id: "fSIpjSY2fMc" }
+      - { label: "Part 2", id: "-LOuS3vCslI" }
+    gdrive_id: ""
+    read_url: "https://www.gutenberg.org/cache/epub/82/pg82-images.html"
+    tags: ["Historical Fiction", "Adventure", "Chivalry", "Classic Novel"]
+    summary: "England, 1194. King Richard the Lionheart is a captive abroad, his brother Prince John is plotting for the throne, and the conquered Saxons still chafe under their Norman lords. Into this divided land rides Wilfred of Ivanhoe, a young Saxon knight disowned by his father Cedric for following a Norman king to the Crusades and for loving Cedric's ward, the Lady Rowena. Disguised as the 'Disinherited Knight', he unhorses the Norman champions at the great tournament of Ashby, but is badly wounded, and is nursed by Rebecca, the brilliant and compassionate daughter of the Jewish moneylender Isaac of York. When Norman knights seize them all and carry them to the castle of Torquilstone, a mysterious Black Knight joins Robin Hood's outlaws in a thunderous siege to set them free. The fierce Templar Brian de Bois-Guilbert, obsessed with Rebecca, bears her away, and she is condemned as a sorceress, to live or die by a trial by combat for which only Ivanhoe will ride. Beneath the jousts and sieges, Scott writes about identity, prejudice and reconciliation, and gives the novel's true nobility to Rebecca, the outsider whom every side mistreats. The book did much to shape how later generations imagined the Middle Ages."
+    summary_bangla: "১১৯৪ সালের ইংল্যান্ড। রাজা রিচার্ড দ্য লায়নহার্ট বিদেশে বন্দি, তাঁর ভাই প্রিন্স জন সিংহাসন দখলের ষড়যন্ত্রে ব্যস্ত, আর পরাজিত স্যাক্সনরা এখনো নরম্যান প্রভুদের শাসনে ক্ষুব্ধ। এই বিভক্ত দেশে ফিরে আসে তরুণ স্যাক্সন নাইট উইলফ্রেড অফ আইভানহো—যাকে তার বাবা সেড্রিক ত্যাজ্য করেছিলেন, কারণ সে এক নরম্যান রাজার সঙ্গে ক্রুসেডে গিয়েছিল এবং বাবার আশ্রিতা লেডি রোয়েনাকে ভালোবেসেছিল। 'উত্তরাধিকারহীন নাইট' ছদ্মবেশে সে অ্যাশবির মহা-প্রতিযোগিতায় নরম্যান বীরদের ধরাশায়ী করে, কিন্তু নিজেও গুরুতর আহত হয়; তার সেবা করে ইহুদি মহাজন আইজ্যাক অফ ইয়র্কের বুদ্ধিমতী ও মমতাময়ী কন্যা রেবেকা। নরম্যান নাইটরা সবাইকে বন্দি করে টর্কিলস্টোন দুর্গে নিয়ে গেলে, এক রহস্যময় ব্ল্যাক নাইট রবিন হুডের দলের সঙ্গে মিলে দুর্গ অবরোধ করে তাদের উদ্ধার করতে নামে। রেবেকার প্রতি মোহগ্রস্ত টেম্পলার ব্রায়ান ডি বোয়া-গিলবার্ট তাকে তুলে নিয়ে যায়, এবং রেবেকাকে ডাইনি অপবাদে মৃত্যুদণ্ড দেওয়া হয়; তার জীবন নির্ভর করে এক দ্বন্দ্বযুদ্ধের ওপর, যেখানে তার পক্ষে লড়তে এগিয়ে আসে কেবল আইভানহো। অশ্বারোহীদের লড়াই আর দুর্গ-অবরোধের আড়ালে স্কট লিখেছেন পরিচয়, কুসংস্কার ও মিলনের কথা; আর উপন্যাসের প্রকৃত মহত্ত্ব তিনি দিয়েছেন রেবেকাকে, যাকে সব পক্ষই অবহেলা করে। পরবর্তী প্রজন্মের চোখে মধ্যযুগের যে ছবি, তা গড়ে তুলতে এই বইয়ের ভূমিকা বিশাল।"
+
   - title: The Picture of Dorian Gray
     author: Oscar Wilde
     published_date: 1890
@@ -1239,9 +1268,10 @@ reading_list:
 /* Actions footer */
 .book-actions {
   display: flex;
+  flex-wrap: wrap;
   justify-content: center;
   gap: 0.5rem;
-  padding: 0.65rem 1rem;
+  padding: 0.65rem 0.75rem;
   border-top: 1px solid var(--global-divider-color, #eee);
   margin-top: auto;
 }
@@ -1251,6 +1281,7 @@ reading_list:
   gap: 0.35rem;
   font-size: 0.76rem;
   font-weight: 600;
+  white-space: nowrap;
   padding: 0.35rem 0.85rem;
   border-radius: 20px;
   border: 1.5px solid;
@@ -1290,6 +1321,12 @@ mark.search-highlight {
   .book-cover { height: 300px; }
   .reading-stats { gap: 1rem; }
   .reading-stat .stat-number { font-size: 1.4rem; }
+}
+
+/* ── Book opened from the site search ─────────────────────────────── */
+.book-found .book-card {
+  border-color: var(--global-theme-color);
+  box-shadow: 0 0 0 3px var(--global-theme-color), 0 14px 36px rgba(0,0,0,0.18);
 }
 
 /* ── Animations ───────────────────────────────────────────────────── */
@@ -1368,7 +1405,7 @@ mark.search-highlight {
     <div class="row">
       {% assign sorted_group_books = group.items | sort: "title" %}
       {% for book in sorted_group_books %}
-        <div class="col-md-4 mb-4 book-item" style="animation-delay: {{ forloop.index | times: 0.08 }}s;">
+        <div class="col-md-4 mb-4 book-item" id="book-{{ book.title | slugify }}" style="animation-delay: {{ forloop.index | times: 0.08 }}s;">
           <div class="book-card">
             <!-- Cover -->
             <div class="book-cover">
@@ -1412,7 +1449,13 @@ mark.search-highlight {
 
             <!-- Actions -->
             <div class="book-actions">
-              {% if book.youtube_id and book.youtube_id != "" %}
+              {% if book.youtube_parts %}
+                {% for part in book.youtube_parts %}
+                  <button class="action-btn yt-btn" onclick="openVideo('{{ book.title | escape }} · {{ part.label }}', '{{ part.id }}')" title="Audiobook, {{ part.label }}">
+                    <i class="fab fa-youtube"></i> {{ part.label }}
+                  </button>
+                {% endfor %}
+              {% elsif book.youtube_id and book.youtube_id != "" %}
                 <button class="action-btn yt-btn" onclick="openVideo('{{ book.title | escape }}', '{{ book.youtube_id }}')">
                   <i class="fab fa-youtube"></i> Audiobook
                 </button>
@@ -1421,6 +1464,10 @@ mark.search-highlight {
                 <button class="action-btn pdf-btn" onclick="openPDF('{{ book.title | escape }}', '{{ book.gdrive_id }}')">
                   <i class="fas fa-book-open"></i> Read PDF
                 </button>
+              {% elsif book.read_url and book.read_url != "" %}
+                <a class="action-btn pdf-btn" href="{{ book.read_url }}" target="_blank" rel="noopener noreferrer" title="Free public-domain edition">
+                  <i class="fas fa-book-open"></i> Read online
+                </a>
               {% endif %}
             </div>
           </div>
@@ -1716,8 +1763,20 @@ document.addEventListener("DOMContentLoaded", function() {
   if (searchInput) {
     searchInput.addEventListener("input", function() {
       clearTimeout(timeoutId);
-      timeoutId = setTimeout(performSearch, 250);
+      timeoutId = setTimeout(performSearch, 120);
     });
+  }
+
+  /* ── Deep links from the site search: /reading/?book=<slug> or ?q=<text> ── */
+  var params = new URLSearchParams(window.location.search);
+  if (params.get('q') && searchInput) {
+    searchInput.value = params.get('q');
+    performSearch();
+  }
+  var wanted = params.get('book') && document.getElementById('book-' + params.get('book'));
+  if (wanted) {
+    wanted.classList.add('book-found');
+    setTimeout(function() { wanted.scrollIntoView({ behavior: 'smooth', block: 'center' }); }, 150);
   }
 });
 </script>

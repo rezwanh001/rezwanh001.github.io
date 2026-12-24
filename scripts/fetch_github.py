@@ -18,6 +18,7 @@ The script reads the existing `github_users` and the `repo:` slugs under
 descriptions are preserved; empty ones are filled from the API.
 """
 
+import copy
 import os
 import sys
 import datetime
@@ -63,6 +64,7 @@ def get(path):
 def main():
     with open(DATA_FILE) as f:
         data = yaml.safe_load(f)
+    before = copy.deepcopy(data)
 
     # --- Profile ---
     login = data["github_users"][0]
@@ -96,6 +98,10 @@ def main():
         entry["forks"] = r.get("forks_count", 0)
         entry["homepage"] = r.get("homepage") or None
         print(f"  {slug}: ★{entry['stars']} ⑂{entry['forks']}")
+
+    if data == before:
+        print("No changes.")
+        return
 
     header = (
         "# " + "=" * 71 + "\n"

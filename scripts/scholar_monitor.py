@@ -26,7 +26,7 @@ Env:
   NTFY_TOPIC   ntfy topic to notify (default: the baked topic below).
 
 Intended to be run periodically from the server's own crontab, e.g.:
-  0 */6 * * *  cd /path/to/repo && /usr/bin/python3 scripts/scholar_monitor.py >> ~/scholar_monitor.log 2>&1
+  see scripts/auto_update.sh, which runs this and then publishes the new numbers.
 """
 
 import os
@@ -146,19 +146,31 @@ def save_state(state):
         json.dump(state, f, indent=2)
 
 
+def plain(title):
+    """Letters and digits only, so LaTeX braces and punctuation do not matter."""
+    return re.sub(r"[^a-z0-9]+", "", title.lower())
+
+
+def bib_titles():
+    """Titles in papers.bib. Scholar may list a paper under a second id."""
+    with open(BIB_FILE) as f:
+        return {plain(m) for m in re.findall(r"^\s*title\s*=\s*\{(.+)\},?\s*$", f.read(), re.M)}
+
+
 def ntfy(title, message, tags="chart_with_upwards_trend", priority="default"):
     try:
-        requests.post(
+        reply = requests.post(
             f"https://ntfy.sh/{NTFY_TOPIC}",
             data=message.encode("utf-8"),
             headers={
-                "Title": title,
+                "Title": title.encode("utf-8"),  # emoji: header values must be bytes
                 "Tags": tags,
                 "Priority": priority,
                 "Click": PUBLICATIONS_URL,
             },
             timeout=15,
         )
+        reply.raise_for_status()
         print(f"  notified: {title} — {message}")
     except Exception as e:
         print(f"  ! ntfy failed: {e}")
@@ -170,7 +182,12 @@ def main():
 
     stats, works = fetch_profile()
     known_bib = bib_ids()
-    new_papers = {aid: t for aid, t in works.items() if aid not in known_bib}
+    known_titles = bib_titles()
+    new_papers = {
+        aid: t
+        for aid, t in works.items()
+        if aid not in known_bib and plain(t) not in known_titles
+    }
 
     state = load_state()
     first_run = not state
@@ -194,7 +211,7 @@ def main():
                 "📈 Citations updated",
                 f"{prev_cit} → {stats['citations']} {arrow} · "
                 f"h-index {stats['h_index']} · i10 {stats['i10']}. "
-                f"Approve an update to publish.",
+                f"The website updates itself in a few minutes.",
                 tags="chart_with_upwards_trend,books",
             )
 

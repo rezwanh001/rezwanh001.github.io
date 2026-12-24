@@ -1,0 +1,61 @@
+---
+layout: null
+permalink: /search-index.json
+sitemap: false
+---
+{%- comment -%}
+  Data for the site-wide search (assets/js/site-search.js), fetched when the search is first opened.
+  k: kind, t: title, d: line below the title, x: extra words to match, u: link, i: thumbnail.
+{%- endcomment -%}
+[
+{"k":"page","t":"Home","d":"About me, news and selected publications","x":"about bio contact","u":"{{ '/' | relative_url }}"}
+{%- assign nav_pages = site.pages | where: "nav", true | sort: "nav_order" -%}
+{%- for p in nav_pages -%}{%- unless p.dropdown or p.autogen or p.permalink == '/' -%}
+,{"k":"page","t":{% if p.title == 'cv' %}"CV"{% else %}{{ p.title | capitalize | jsonify }}{% endif %},"d":{{ p.description | strip_html | normalize_whitespace | jsonify }},"u":{{ p.url | relative_url | jsonify }}}
+{%- endunless -%}{%- endfor -%}
+,{"k":"page","t":"News","d":"All announcements","u":"{{ '/news/' | relative_url }}"}
+,{"k":"page","t":"World models","d":"Articles and the Brain Prism learning path","x":"blog","u":"{{ '/blog/world-models/' | relative_url }}"}
+,{"k":"page","t":"Everyday reading","d":"Daily amal, short surahs and the 99 Names of Allah","x":"blog dua quran","u":"{{ '/blog/everyday-reading/' | relative_url }}"}
+,{"k":"page","t":"Exploring","d":"Photos and videos from places I have visited","x":"blog travel gallery","u":"{{ '/blog/exploring/' | relative_url }}"}
+{%- assign reading = site.pages | where: "permalink", "/reading/" | where_exp: "p", "p.reading_list" | first -%}
+{%- for b in reading.reading_list -%}
+,{"k":"book","t":{{ b.title | jsonify }},"d":{{ b.author | append: " · " | append: b.published_date | jsonify }},"x":{{ b.tags | join: " " | append: " " | append: b.category | append: " book" | jsonify }},"u":"{{ '/reading/' | relative_url }}?book={{ b.title | slugify }}","i":{{ b.image | relative_url | jsonify }}}
+{%- endfor -%}
+{%- for p in site.data.publication_index -%}
+,{"k":"paper","t":{{ p.title | jsonify }},"d":{{ p.venue | append: " · " | append: p.authors | jsonify }},"x":{{ p.year | append: " paper publication" | jsonify }},"u":"{{ '/publications/' | relative_url }}#{{ p.key }}"}
+{%- endfor -%}
+{%- for p in site.posts -%}
+,{"k":"article","t":{{ p.title | strip_html | normalize_whitespace | jsonify }},"d":{{ p.description | strip_html | normalize_whitespace | jsonify }},"x":{{ p.tags | join: " " | append: " blog post" | jsonify }},"u":{{ p.url | relative_url | jsonify }}}
+{%- endfor -%}
+{%- for p in site.learning -%}
+,{"k":"article","t":{{ p.title | jsonify }},"d":{{ p.description | jsonify }},"x":{{ p.viz.title | append: " learning path brain prism" | jsonify }},"u":{{ p.url | relative_url | jsonify }}}
+{%- endfor -%}
+{%- for part in site.data.brainprism.parts -%}
+{%- assign home = site.learning | where: "part", part.code | first -%}
+{%- if home -%}{%- for s in part.sections -%}{%- for v in s.videos -%}
+,{"k":"video","t":{{ v.title | jsonify }},"d":{{ v.n | append: " · " | append: s.title | jsonify }},"x":{{ part.title | jsonify }},"u":"{{ home.url | relative_url }}?v={{ v.id }}","i":"https://i.ytimg.com/vi/{{ v.id }}/default.jpg"}
+{%- endfor -%}{%- endfor -%}{%- endif -%}
+{%- endfor -%}
+{%- assign news = site.news | sort: "date" | reverse -%}
+{%- for n in news -%}
+,{"k":"news","t":{% if n.inline %}{{ n.content | strip_html | normalize_whitespace | truncatewords: 24 | jsonify }}{% else %}{{ n.title | strip_html | normalize_whitespace | jsonify }}{% endif %},"d":{{ n.date | date: "%B %-d, %Y" | jsonify }},"u":{% if n.inline %}"{{ '/news/' | relative_url }}"{% else %}{{ n.url | relative_url | jsonify }}{% endif %}}
+{%- endfor -%}
+{%- for t in site.teaching -%}
+,{"k":"teaching","t":{{ t.title | jsonify }},"d":{{ t.role | append: " · " | append: t.term | jsonify }},"x":"course teaching assistant waterloo","u":{{ t.url | relative_url | jsonify }}}
+{%- endfor -%}
+{%- for r in site.data.repositories.github_repos -%}
+,{"k":"code","t":{{ r.name | jsonify }},"d":{{ r.description | jsonify }},"x":{{ r.language | append: " github repository code" | jsonify }},"u":"https://github.com/{{ r.repo }}"}
+{%- endfor -%}
+{%- if site.scholar_userid -%},{"k":"link","t":"Google Scholar","d":"Citations and publications","u":"https://scholar.google.com/citations?user={{ site.scholar_userid }}"}{%- endif -%}
+{%- if site.github_username -%},{"k":"link","t":"GitHub","d":"@{{ site.github_username }}","u":"https://github.com/{{ site.github_username }}"}{%- endif -%}
+{%- if site.linkedin_username -%},{"k":"link","t":"LinkedIn","d":"Professional profile","u":"https://www.linkedin.com/in/{{ site.linkedin_username }}"}{%- endif -%}
+{%- if site.orcid_id -%},{"k":"link","t":"ORCID","d":"{{ site.orcid_id }}","u":"https://orcid.org/{{ site.orcid_id }}"}{%- endif -%}
+{%- if site.research_gate_profile -%},{"k":"link","t":"ResearchGate","d":"Research profile","u":"https://www.researchgate.net/profile/{{ site.research_gate_profile }}/"}{%- endif -%}
+{%- if site.huggingface_username -%},{"k":"link","t":"Hugging Face","d":"Models and datasets","u":"https://huggingface.co/{{ site.huggingface_username }}"}{%- endif -%}
+{%- if site.kaggle_id -%},{"k":"link","t":"Kaggle","d":"@{{ site.kaggle_id }}","u":"https://www.kaggle.com/{{ site.kaggle_id }}"}{%- endif -%}
+{%- if site.x_username -%},{"k":"link","t":"X","d":"@{{ site.x_username }}","x":"twitter","u":"https://x.com/{{ site.x_username }}"}{%- endif -%}
+,{"k":"link","t":"The Brain Prism","d":"YouTube channel","x":"youtube video","u":{{ site.data.brainprism.channel | jsonify }}}
+,{"k":"theme","t":"Use the light theme","d":"Appearance","x":"mode bright","u":"light"}
+,{"k":"theme","t":"Use the dark theme","d":"Appearance","x":"mode night","u":"dark"}
+,{"k":"theme","t":"Match the theme to my device","d":"Appearance","x":"system mode default","u":"system"}
+]

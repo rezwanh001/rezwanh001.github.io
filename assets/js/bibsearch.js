@@ -52,8 +52,19 @@ document.addEventListener("DOMContentLoaded", function () {
 
   const updateInputField = () => {
     const hashValue = decodeURIComponent(window.location.hash.substring(1)); // Remove the '#' character
+    // A link to one paper (#<bibtex key>): show the full list and scroll to it
+    const paper = hashValue && document.querySelector(`.bibliography [id="${CSS.escape(hashValue)}"]`);
+    if (paper) {
+      document.getElementById("bibsearch").value = "";
+      filterItems("");
+      paper.closest("li").classList.add("paper-found");
+      const scroll = () => paper.scrollIntoView({ block: "center" });
+      scroll();
+      setTimeout(scroll, 500); // the chart above the list has its final height by now
+      return;
+    }
     document.getElementById("bibsearch").value = hashValue;
-    filterItems(hashValue);
+    filterItems(hashValue.toLowerCase());
   };
 
   // Sensitive search. Only start searching if there's been no input for 300 ms

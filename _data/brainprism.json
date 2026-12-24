@@ -1,0 +1,3070 @@
+{
+ "channel": "https://www.youtube.com/@TheBrainPrism",
+ "total": 482,
+ "parts": [
+  {
+   "code": "A",
+   "title": "Mathematical foundations",
+   "playlist": "PLFwvxfmU0AIo",
+   "sections": [
+    {
+     "code": "A1",
+     "title": "Linear algebra",
+     "videos": [
+      {
+       "id": "n43RM3ffGI8",
+       "n": "A1.1",
+       "title": "Vector spaces, bases, rank, null space"
+      },
+      {
+       "id": "4eu4_EHTshk",
+       "n": "A1.2",
+       "title": "Eigendecomposition, singular value decomposition"
+      },
+      {
+       "id": "kHDg7sszp7A",
+       "n": "A1.3",
+       "title": "Positive definite matrices, quadratic forms"
+      },
+      {
+       "id": "mbY14KGWMA0",
+       "n": "A1.4",
+       "title": "Projections, least squares, pseudo-inverse"
+      },
+      {
+       "id": "nXROTd-BLQw",
+       "n": "A1.5",
+       "title": "Matrix calculus, Jacobians, Hessians"
+      },
+      {
+       "id": "qmzvoc6zJx0",
+       "n": "A1.6",
+       "title": "Low-rank approximation, principal component analysis"
+      },
+      {
+       "id": "Z7qxkZV9WcQ",
+       "n": "A1.7",
+       "title": "Tensors and Einstein notation"
+      }
+     ]
+    },
+    {
+     "code": "A2",
+     "title": "Probability and statistics",
+     "videos": [
+      {
+       "id": "iJdwpmJtVm8",
+       "n": "A2.1",
+       "title": "Random variables, expectation, variance, covariance"
+      },
+      {
+       "id": "E8NKYwgEYss",
+       "n": "A2.2",
+       "title": "Common distributions, exponential family"
+      },
+      {
+       "id": "e_ZjHN17CV0",
+       "n": "A2.3",
+       "title": "Conditional probability, Bayes' rule, marginalisation"
+      },
+      {
+       "id": "OrdeOneJdIs",
+       "n": "A2.4",
+       "title": "Law of large numbers, central limit theorem, concentration inequalities"
+      },
+      {
+       "id": "Nby2fOKIlSE",
+       "n": "A2.5",
+       "title": "Maximum likelihood, maximum a posteriori, Bayesian inference"
+      },
+      {
+       "id": "1aePKogzogo",
+       "n": "A2.6",
+       "title": "Hypothesis testing, confidence intervals, multiple comparisons"
+      },
+      {
+       "id": "0OcTpLKAQHo",
+       "n": "A2.7",
+       "title": "Markov chains, hidden Markov models"
+      },
+      {
+       "id": "aJ185wYEPE8",
+       "n": "A2.8",
+       "title": "Gaussian processes"
+      },
+      {
+       "id": "t0sHrE9hlE0",
+       "n": "A2.9",
+       "title": "Monte Carlo methods, importance sampling, MCMC basics"
+      }
+     ]
+    },
+    {
+     "code": "A3",
+     "title": "Optimisation",
+     "videos": [
+      {
+       "id": "rGSGJuYCqGk",
+       "n": "A3.1",
+       "title": "Convex sets and functions, duality, KKT conditions"
+      },
+      {
+       "id": "I4aHday3NAY",
+       "n": "A3.2",
+       "title": "Gradient descent, momentum, adaptive methods"
+      },
+      {
+       "id": "jt8Qyr35Awc",
+       "n": "A3.3",
+       "title": "Stochastic optimisation, variance, learning-rate schedules"
+      },
+      {
+       "id": "fyx8F5aX36Y",
+       "n": "A3.4",
+       "title": "Second-order and quasi-Newton methods"
+      },
+      {
+       "id": "Tf3ColHVId0",
+       "n": "A3.5",
+       "title": "Constrained optimisation, Lagrangian methods"
+      },
+      {
+       "id": "Krv6XZ0ahes",
+       "n": "A3.6",
+       "title": "Non-convex landscapes, saddle points, implicit regularisation"
+      },
+      {
+       "id": "FPYLfMGWHyo",
+       "n": "A3.7",
+       "title": "Bilevel and min-max optimisation"
+      }
+     ]
+    },
+    {
+     "code": "A4",
+     "title": "Information theory",
+     "videos": [
+      {
+       "id": "Dg9tJOp6Bxo",
+       "n": "A4.1",
+       "title": "Entropy, cross-entropy, KL divergence, mutual information"
+      },
+      {
+       "id": "SSRh1DBJK6w",
+       "n": "A4.2",
+       "title": "Data-processing inequality"
+      },
+      {
+       "id": "bcPcjuCY_vc",
+       "n": "A4.3",
+       "title": "Source coding, channel capacity"
+      },
+      {
+       "id": "uVM_Rsdqkd0",
+       "n": "A4.4",
+       "title": "Rate-distortion theory"
+      },
+      {
+       "id": "6cC5voBbCn0",
+       "n": "A4.5",
+       "title": "Information bottleneck"
+      },
+      {
+       "id": "DNXdA_ou_b0",
+       "n": "A4.6",
+       "title": "Variational bounds on mutual information"
+      },
+      {
+       "id": "92IjdcwYQBI",
+       "n": "A4.7",
+       "title": "Minimum description length"
+      }
+     ]
+    },
+    {
+     "code": "A5",
+     "title": "Signals, systems and estimation",
+     "videos": [
+      {
+       "id": "zpdRgzfuYPs",
+       "n": "A5.1",
+       "title": "Sampling, Fourier and wavelet transforms"
+      },
+      {
+       "id": "eTk4dEXwq-Y",
+       "n": "A5.2",
+       "title": "Linear filtering, convolution"
+      },
+      {
+       "id": "aNEPGzH7CKY",
+       "n": "A5.3",
+       "title": "Stochastic processes, power spectra"
+      },
+      {
+       "id": "sOBx4O15xEM",
+       "n": "A5.4",
+       "title": "Kalman filter, extended and unscented variants"
+      },
+      {
+       "id": "pA9odkl1YQs",
+       "n": "A5.5",
+       "title": "Particle filters"
+      },
+      {
+       "id": "iTLwJ51BHuY",
+       "n": "A5.6",
+       "title": "Bayesian filtering as a general recursion"
+      }
+     ]
+    },
+    {
+     "code": "A6",
+     "title": "Geometry for vision and robotics",
+     "videos": [
+      {
+       "id": "WPYL933Fm0Y",
+       "n": "A6.1",
+       "title": "Rigid-body transforms, SO(3), SE(3), quaternions"
+      },
+      {
+       "id": "DGsHZFytpJY",
+       "n": "A6.2",
+       "title": "Lie groups and Lie algebras, basics"
+      },
+      {
+       "id": "sjDl9m16Ymc",
+       "n": "A6.3",
+       "title": "Projective geometry, homogeneous coordinates"
+      },
+      {
+       "id": "F88ZzwLrYBI",
+       "n": "A6.4",
+       "title": "Differential geometry, basics for manifolds"
+      }
+     ]
+    }
+   ],
+   "count": 40
+  },
+  {
+   "code": "B",
+   "title": "Machine learning and deep learning core",
+   "playlist": "PLIxBvdgdHSiE",
+   "sections": [
+    {
+     "code": "B1",
+     "title": "Statistical learning",
+     "videos": [
+      {
+       "id": "94ZH7U0W_wY",
+       "n": "B1.1",
+       "title": "Empirical risk minimisation, bias-variance trade-off"
+      },
+      {
+       "id": "8Dk1sq4AoXI",
+       "n": "B1.2",
+       "title": "Generalisation bounds, VC dimension, Rademacher complexity"
+      },
+      {
+       "id": "gDjRR7FpOic",
+       "n": "B1.3",
+       "title": "Regularisation, model selection, cross-validation"
+      },
+      {
+       "id": "WJcHBOQPWNo",
+       "n": "B1.4",
+       "title": "Linear and logistic regression, kernel methods, support vector machines"
+      },
+      {
+       "id": "-Q2jtrlNlws",
+       "n": "B1.5",
+       "title": "Decision trees, ensembles, boosting"
+      },
+      {
+       "id": "3mLOHK24ytA",
+       "n": "B1.6",
+       "title": "Clustering, mixture models, expectation-maximisation"
+      },
+      {
+       "id": "rD8jZxLvW9w",
+       "n": "B1.7",
+       "title": "Dimensionality reduction"
+      }
+     ]
+    },
+    {
+     "code": "B2",
+     "title": "Neural network fundamentals",
+     "videos": [
+      {
+       "id": "iCOz6VlAy28",
+       "n": "B2.1",
+       "title": "Perceptron, multilayer networks, universal approximation"
+      },
+      {
+       "id": "9gP4i92ADJg",
+       "n": "B2.2",
+       "title": "Backpropagation and automatic differentiation"
+      },
+      {
+       "id": "XILwZocf3XI",
+       "n": "B2.3",
+       "title": "Initialisation, normalisation, residual connections"
+      },
+      {
+       "id": "e4poRfsi_G0",
+       "n": "B2.4",
+       "title": "Regularisation: dropout, weight decay, augmentation"
+      },
+      {
+       "id": "XBysevd049Q",
+       "n": "B2.5",
+       "title": "Loss functions for classification, regression, ranking, contrastive learning"
+      },
+      {
+       "id": "z3kvGyNAFgk",
+       "n": "B2.6",
+       "title": "Convolutional networks"
+      },
+      {
+       "id": "FoXjRUo7TyI",
+       "n": "B2.7",
+       "title": "Recurrent networks, LSTM, GRU"
+      },
+      {
+       "id": "4jVGxrX7lzo",
+       "n": "B2.8",
+       "title": "Graph neural networks"
+      }
+     ]
+    },
+    {
+     "code": "B3",
+     "title": "Attention and transformers",
+     "videos": [
+      {
+       "id": "xc3z6RsGv1o",
+       "n": "B3.1",
+       "title": "Self-attention, cross-attention, multi-head attention"
+      },
+      {
+       "id": "4kg9IORTIus",
+       "n": "B3.2",
+       "title": "Positional encodings: absolute, relative, rotary"
+      },
+      {
+       "id": "GBNYYl_z_fo",
+       "n": "B3.3",
+       "title": "Encoder, decoder and encoder-decoder designs"
+      },
+      {
+       "id": "UI-uMQDhT10",
+       "n": "B3.4",
+       "title": "Vision transformers and hierarchical variants"
+      },
+      {
+       "id": "UrbfyPHQEtQ",
+       "n": "B3.5",
+       "title": "Tokenisation of text, images, video and actions"
+      },
+      {
+       "id": "5EZeogaEioA",
+       "n": "B3.6",
+       "title": "Efficient attention, KV caching, long-context methods"
+      },
+      {
+       "id": "yqtgcfM3rFo",
+       "n": "B3.7",
+       "title": "Feature modulation: FiLM, adapters, LoRA, prompt tuning"
+      }
+     ]
+    },
+    {
+     "code": "B4",
+     "title": "Representation learning",
+     "videos": [
+      {
+       "id": "nmA2rhr090w",
+       "n": "B4.1",
+       "title": "Supervised pre-training and transfer"
+      },
+      {
+       "id": "nxu3Q0f3Fjw",
+       "n": "B4.2",
+       "title": "Contrastive learning: SimCLR, MoCo, CLIP"
+      },
+      {
+       "id": "zVggWN1Q37E",
+       "n": "B4.3",
+       "title": "Masked modelling: MAE, BEiT"
+      },
+      {
+       "id": "xvIwFF7XtQM",
+       "n": "B4.4",
+       "title": "Self-distillation: DINO family"
+      },
+      {
+       "id": "63N4KmbBuEY",
+       "n": "B4.5",
+       "title": "Joint-embedding predictive architectures: I-JEPA, V-JEPA"
+      },
+      {
+       "id": "Mj6__ryo0nA",
+       "n": "B4.6",
+       "title": "Collapse and how methods avoid it"
+      },
+      {
+       "id": "ypsahCoWkGw",
+       "n": "B4.7",
+       "title": "Probing, linear evaluation, representation similarity"
+      }
+     ]
+    },
+    {
+     "code": "B5",
+     "title": "Training at scale",
+     "videos": [
+      {
+       "id": "rT81fMxM3yc",
+       "n": "B5.1",
+       "title": "Mixed precision, gradient accumulation, distributed training"
+      },
+      {
+       "id": "YgeKGpyrarI",
+       "n": "B5.2",
+       "title": "Parameter-efficient fine-tuning"
+      },
+      {
+       "id": "Gw1O3xj8ArA",
+       "n": "B5.3",
+       "title": "Quantisation, pruning, distillation"
+      },
+      {
+       "id": "HH9fe2voyIA",
+       "n": "B5.4",
+       "title": "Data pipelines, dataset curation, data quality"
+      },
+      {
+       "id": "WlxcO8mux_E",
+       "n": "B5.5",
+       "title": "Reproducibility, seeds, experiment tracking"
+      }
+     ]
+    }
+   ],
+   "count": 34
+  },
+  {
+   "code": "C",
+   "title": "Computer vision",
+   "playlist": "PLf9ZOSBLK0VM",
+   "sections": [
+    {
+     "code": "C1",
+     "title": "Image formation and low-level vision",
+     "videos": [
+      {
+       "id": "2OsP891QLqo",
+       "n": "C1.1",
+       "title": "Camera models, calibration, lens distortion"
+      },
+      {
+       "id": "gSczBpljInI",
+       "n": "C1.2",
+       "title": "Colour, sampling, noise models"
+      },
+      {
+       "id": "UmKJhueGVco",
+       "n": "C1.3",
+       "title": "Filtering, edges, features, descriptors"
+      },
+      {
+       "id": "zHvjFyT4Kow",
+       "n": "C1.4",
+       "title": "Image degradations: blur, noise, compression, exposure, weather"
+      },
+      {
+       "id": "7nJFwPPJ7LQ",
+       "n": "C1.5",
+       "title": "Restoration: denoising, deblurring, super-resolution"
+      }
+     ]
+    },
+    {
+     "code": "C2",
+     "title": "Recognition and dense prediction",
+     "videos": [
+      {
+       "id": "I50AKQQVLqE",
+       "n": "C2.1",
+       "title": "Classification, detection, segmentation"
+      },
+      {
+       "id": "J3Y9Fj85p0U",
+       "n": "C2.2",
+       "title": "Open-vocabulary recognition and grounding"
+      },
+      {
+       "id": "lG68Xkk_VfE",
+       "n": "C2.3",
+       "title": "Promptable segmentation"
+      },
+      {
+       "id": "6-QqsIep8vE",
+       "n": "C2.4",
+       "title": "Depth estimation, surface normals"
+      },
+      {
+       "id": "VkAmIB_eOBw",
+       "n": "C2.5",
+       "title": "Optical flow, tracking, video object segmentation"
+      }
+     ]
+    },
+    {
+     "code": "C3",
+     "title": "3D vision",
+     "videos": [
+      {
+       "id": "YaWO1OdeB1U",
+       "n": "C3.1",
+       "title": "Epipolar geometry, stereo, multi-view geometry"
+      },
+      {
+       "id": "M5vQQcP8RhA",
+       "n": "C3.2",
+       "title": "Structure from motion, bundle adjustment"
+      },
+      {
+       "id": "JY4He0rfejs",
+       "n": "C3.3",
+       "title": "Visual SLAM and visual-inertial odometry"
+      },
+      {
+       "id": "sy7ISV1P8bQ",
+       "n": "C3.4",
+       "title": "Neural fields, NeRF"
+      },
+      {
+       "id": "nTDP2wcSXUc",
+       "n": "C3.5",
+       "title": "3D Gaussian splatting"
+      },
+      {
+       "id": "R69sqHhFovE",
+       "n": "C3.6",
+       "title": "Feed-forward 3D reconstruction models"
+      },
+      {
+       "id": "QtdsBBHt3pE",
+       "n": "C3.7",
+       "title": "Point clouds, voxels, occupancy, signed distance fields"
+      },
+      {
+       "id": "1mm1nqnPJVk",
+       "n": "C3.8",
+       "title": "Scene graphs and object-centric maps"
+      },
+      {
+       "id": "23yVlVIoVaw",
+       "n": "C3.9",
+       "title": "Bird's-eye-view representations"
+      }
+     ]
+    },
+    {
+     "code": "C4",
+     "title": "Video understanding",
+     "videos": [
+      {
+       "id": "KIFOASrxjVA",
+       "n": "C4.1",
+       "title": "Spatio-temporal architectures"
+      },
+      {
+       "id": "f8KCu94OGhA",
+       "n": "C4.2",
+       "title": "Action recognition and anticipation"
+      },
+      {
+       "id": "meZkfCaSRpo",
+       "n": "C4.3",
+       "title": "Egocentric vision"
+      },
+      {
+       "id": "ZsWgTzzcUoc",
+       "n": "C4.4",
+       "title": "Long-video and streaming understanding"
+      },
+      {
+       "id": "BsSRI4k9Kug",
+       "n": "C4.5",
+       "title": "Video tokenisers"
+      }
+     ]
+    },
+    {
+     "code": "C5",
+     "title": "Robustness of vision models",
+     "videos": [
+      {
+       "id": "Xb4KEmVTeRM",
+       "n": "C5.1",
+       "title": "Common corruptions and distribution shift"
+      },
+      {
+       "id": "9L3uciY9lKo",
+       "n": "C5.2",
+       "title": "Domain adaptation and generalisation"
+      },
+      {
+       "id": "kx90HlxrRbc",
+       "n": "C5.3",
+       "title": "Test-time adaptation"
+      },
+      {
+       "id": "sNe9tKYEZyE",
+       "n": "C5.4",
+       "title": "Out-of-distribution detection"
+      },
+      {
+       "id": "s2KfjgzUuPM",
+       "n": "C5.5",
+       "title": "Adversarial examples (see Part O)"
+      }
+     ]
+    }
+   ],
+   "count": 29
+  },
+  {
+   "code": "D",
+   "title": "Generative models",
+   "playlist": "PLciis2xu1LLk",
+   "sections": [
+    {
+     "code": "D1",
+     "title": "Foundations",
+     "videos": [
+      {
+       "id": "vbVn_TeBy38",
+       "n": "D1.1",
+       "title": "Autoregressive models"
+      },
+      {
+       "id": "KeH35oaQH5c",
+       "n": "D1.2",
+       "title": "Variational autoencoders, ELBO"
+      },
+      {
+       "id": "5AJByP9ebHc",
+       "n": "D1.3",
+       "title": "Vector-quantised models: VQ-VAE, VQGAN, residual and lookup-free quantisation"
+      },
+      {
+       "id": "K2SeVaCOe-Q",
+       "n": "D1.4",
+       "title": "Generative adversarial networks"
+      },
+      {
+       "id": "YHbSiuFzpNE",
+       "n": "D1.5",
+       "title": "Normalising flows"
+      },
+      {
+       "id": "599qz1FE6IU",
+       "n": "D1.6",
+       "title": "Energy-based models"
+      }
+     ]
+    },
+    {
+     "code": "D2",
+     "title": "Diffusion and flow matching",
+     "videos": [
+      {
+       "id": "2B16l_IecPQ",
+       "n": "D2.1",
+       "title": "Denoising diffusion, score matching, SDE and ODE views"
+      },
+      {
+       "id": "yDfFIQwTM6Y",
+       "n": "D2.2",
+       "title": "Samplers and guidance"
+      },
+      {
+       "id": "jyfowziu9CU",
+       "n": "D2.3",
+       "title": "Latent diffusion"
+      },
+      {
+       "id": "k2UHaV-HpNs",
+       "n": "D2.4",
+       "title": "Flow matching and rectified flow"
+      },
+      {
+       "id": "cRzabCpkk9w",
+       "n": "D2.5",
+       "title": "Consistency and few-step distillation"
+      },
+      {
+       "id": "UurcWumdA_s",
+       "n": "D2.6",
+       "title": "Diffusion transformers"
+      },
+      {
+       "id": "Z-RdTEDjGjc",
+       "n": "D2.7",
+       "title": "Discrete diffusion and masked generative models"
+      },
+      {
+       "id": "W93_fwqUV1o",
+       "n": "D2.8",
+       "title": "Diffusion forcing and autoregressive-diffusion hybrids"
+      }
+     ]
+    },
+    {
+     "code": "D3",
+     "title": "Image and video generation",
+     "videos": [
+      {
+       "id": "fBuaqAmb0o4",
+       "n": "D3.1",
+       "title": "Text-to-image systems"
+      },
+      {
+       "id": "ZtJjlWMWxnY",
+       "n": "D3.2",
+       "title": "Video diffusion models and long-video generation"
+      },
+      {
+       "id": "RuBneqW0bRk",
+       "n": "D3.3",
+       "title": "Controllable generation: pose, camera, action conditioning"
+      },
+      {
+       "id": "facNUHCQHkk",
+       "n": "D3.4",
+       "title": "Unified understanding-and-generation models"
+      },
+      {
+       "id": "EHN2ahineyo",
+       "n": "D3.5",
+       "title": "Evaluation of generative models: FID, FVD, human studies, their limits"
+      }
+     ]
+    }
+   ],
+   "count": 19
+  },
+  {
+   "code": "E",
+   "title": "Sequential decision making and reinforcement learning",
+   "playlist": "PLeTVY0YPta_c",
+   "sections": [
+    {
+     "code": "E1",
+     "title": "Foundations",
+     "videos": [
+      {
+       "id": "6rNDHD3bCCY",
+       "n": "E1.1",
+       "title": "Markov decision processes, Bellman equations"
+      },
+      {
+       "id": "695HY8pzl1E",
+       "n": "E1.2",
+       "title": "Dynamic programming: value and policy iteration"
+      },
+      {
+       "id": "zOrwDbJqWDw",
+       "n": "E1.3",
+       "title": "Partially observable MDPs, belief states"
+      },
+      {
+       "id": "H1kVqrkdRqU",
+       "n": "E1.4",
+       "title": "Exploration and exploitation, bandits"
+      }
+     ]
+    },
+    {
+     "code": "E2",
+     "title": "Model-free RL",
+     "videos": [
+      {
+       "id": "rSUHnmnF0i8",
+       "n": "E2.1",
+       "title": "Temporal-difference learning, Q-learning, SARSA"
+      },
+      {
+       "id": "_fvOUHweM3s",
+       "n": "E2.2",
+       "title": "Deep Q-networks and variants"
+      },
+      {
+       "id": "MiSYqn8dKwg",
+       "n": "E2.3",
+       "title": "Policy gradients, actor-critic, advantage estimation"
+      },
+      {
+       "id": "-CX0cep_KDM",
+       "n": "E2.4",
+       "title": "TRPO, PPO"
+      },
+      {
+       "id": "zLYbpjppqqo",
+       "n": "E2.5",
+       "title": "Off-policy actor-critic: DDPG, TD3, SAC"
+      },
+      {
+       "id": "F3gEfSBAxwI",
+       "n": "E2.6",
+       "title": "Distributional RL"
+      }
+     ]
+    },
+    {
+     "code": "E3",
+     "title": "Model-based RL",
+     "videos": [
+      {
+       "id": "lB0EHlmskD0",
+       "n": "E3.1",
+       "title": "Dyna, model predictive control"
+      },
+      {
+       "id": "kibzTkQMBo4",
+       "n": "E3.2",
+       "title": "Planning methods: CEM, MPPI, MCTS"
+      },
+      {
+       "id": "z8yafvZGhgE",
+       "n": "E3.3",
+       "title": "Learned latent dynamics: PlaNet, Dreamer family"
+      },
+      {
+       "id": "-ZgLD_AYNJw",
+       "n": "E3.4",
+       "title": "MuZero and value-equivalent models"
+      },
+      {
+       "id": "-7eblQslQFg",
+       "n": "E3.5",
+       "title": "TD-MPC family"
+      },
+      {
+       "id": "X-PAjzPt7yQ",
+       "n": "E3.6",
+       "title": "Model error, compounding error, model exploitation"
+      },
+      {
+       "id": "bo51hHRz4Wc",
+       "n": "E3.7",
+       "title": "Uncertainty-aware model-based RL, ensembles"
+      }
+     ]
+    },
+    {
+     "code": "E4",
+     "title": "Offline RL and imitation",
+     "videos": [
+      {
+       "id": "67dNnZRjyOU",
+       "n": "E4.1",
+       "title": "Behaviour cloning, covariate shift, DAgger"
+      },
+      {
+       "id": "M0NXQy5Ek-w",
+       "n": "E4.2",
+       "title": "Inverse RL, adversarial imitation"
+      },
+      {
+       "id": "msnTZJP1VVA",
+       "n": "E4.3",
+       "title": "Offline RL: conservatism, CQL, IQL"
+      },
+      {
+       "id": "UdclixLgQOs",
+       "n": "E4.4",
+       "title": "Decision transformers, sequence modelling for control"
+      },
+      {
+       "id": "KMoHR0FqX2o",
+       "n": "E4.5",
+       "title": "Off-policy evaluation"
+      }
+     ]
+    },
+    {
+     "code": "E5",
+     "title": "Preference and alignment methods",
+     "videos": [
+      {
+       "id": "tsdPM5aH5pI",
+       "n": "E5.1",
+       "title": "RL from human feedback"
+      },
+      {
+       "id": "pggDwN5eUXA",
+       "n": "E5.2",
+       "title": "Direct preference optimisation and variants (DPO, SimPO)"
+      },
+      {
+       "id": "kXXBQ3D6dIw",
+       "n": "E5.3",
+       "title": "Group-relative and reward-model-based policy optimisation"
+      },
+      {
+       "id": "AkHdOLdXWL8",
+       "n": "E5.4",
+       "title": "Reward modelling, reward hacking"
+      }
+     ]
+    },
+    {
+     "code": "E6",
+     "title": "Advanced topics",
+     "videos": [
+      {
+       "id": "CFfAdWyK8ac",
+       "n": "E6.1",
+       "title": "Hierarchical RL, options, skills"
+      },
+      {
+       "id": "VS2md1-u0HE",
+       "n": "E6.2",
+       "title": "Goal-conditioned RL, hindsight relabelling"
+      },
+      {
+       "id": "ArygG44qBWQ",
+       "n": "E6.3",
+       "title": "Meta-RL, in-context RL"
+      },
+      {
+       "id": "Q8FlEBQw_88",
+       "n": "E6.4",
+       "title": "Safe RL, constrained MDPs, shielding"
+      },
+      {
+       "id": "GA8K0kk-_rQ",
+       "n": "E6.5",
+       "title": "Sim-to-real transfer, domain randomisation"
+      }
+     ]
+    }
+   ],
+   "count": 31
+  },
+  {
+   "code": "F",
+   "title": "Robotics fundamentals",
+   "playlist": "PLWthfNyyYEFY",
+   "sections": [
+    {
+     "code": "F1",
+     "title": "Kinematics, dynamics and control",
+     "videos": [
+      {
+       "id": "MKgFycMwQm8",
+       "n": "F1.1",
+       "title": "Forward and inverse kinematics"
+      },
+      {
+       "id": "oAqkaW4qoyM",
+       "n": "F1.2",
+       "title": "Jacobians, singularities"
+      },
+      {
+       "id": "p_2m75jBd3A",
+       "n": "F1.3",
+       "title": "Rigid-body dynamics"
+      },
+      {
+       "id": "FvvfLUjZm3Y",
+       "n": "F1.4",
+       "title": "PID, impedance and admittance control"
+      },
+      {
+       "id": "SMKnLcXYRTo",
+       "n": "F1.5",
+       "title": "Operational-space control"
+      },
+      {
+       "id": "OKPtAxKJfGc",
+       "n": "F1.6",
+       "title": "Optimal control, LQR, MPC"
+      }
+     ]
+    },
+    {
+     "code": "F2",
+     "title": "Motion and task planning",
+     "videos": [
+      {
+       "id": "mZeZQ18LFtM",
+       "n": "F2.1",
+       "title": "Configuration space"
+      },
+      {
+       "id": "3VppIf9FaHQ",
+       "n": "F2.2",
+       "title": "Sampling-based planning: PRM, RRT"
+      },
+      {
+       "id": "l2co-1Bp47M",
+       "n": "F2.3",
+       "title": "Trajectory optimisation"
+      },
+      {
+       "id": "e19l0SGB-Uo",
+       "n": "F2.4",
+       "title": "Task and motion planning"
+      },
+      {
+       "id": "bl71-qvmey0",
+       "n": "F2.5",
+       "title": "Behaviour trees, finite-state machines"
+      }
+     ]
+    },
+    {
+     "code": "F3",
+     "title": "Perception for robots",
+     "videos": [
+      {
+       "id": "J0EwvRg9vmk",
+       "n": "F3.1",
+       "title": "Sensors: RGB, depth, LiDAR, tactile, proprioception"
+      },
+      {
+       "id": "W05GM-LVZz8",
+       "n": "F3.2",
+       "title": "State estimation and sensor fusion"
+      },
+      {
+       "id": "_uXAvP3EX1o",
+       "n": "F3.3",
+       "title": "Hand-eye calibration"
+      },
+      {
+       "id": "wPRfGFnU1Fk",
+       "n": "F3.4",
+       "title": "Active perception and next-best-view"
+      },
+      {
+       "id": "tu5pHcT1V58",
+       "n": "F3.5",
+       "title": "Affordances and grasp perception"
+      }
+     ]
+    },
+    {
+     "code": "F4",
+     "title": "Manipulation and mobility",
+     "videos": [
+      {
+       "id": "cehQfjcRo9A",
+       "n": "F4.1",
+       "title": "Grasping, contact, dexterous manipulation"
+      },
+      {
+       "id": "Eu6B4jXxo8Q",
+       "n": "F4.2",
+       "title": "Bimanual and mobile manipulation"
+      },
+      {
+       "id": "d1Mrz-4dfF0",
+       "n": "F4.3",
+       "title": "Navigation: mapping, localisation, exploration"
+      },
+      {
+       "id": "_s70YbxkB_g",
+       "n": "F4.4",
+       "title": "Humanoids and legged locomotion, overview"
+      }
+     ]
+    },
+    {
+     "code": "F5",
+     "title": "Robot learning practice",
+     "videos": [
+      {
+       "id": "h2Q58irwVTo",
+       "n": "F5.1",
+       "title": "Teleoperation and data collection"
+      },
+      {
+       "id": "OGkHBgUiEZI",
+       "n": "F5.2",
+       "title": "Action representations: joint, end-effector, delta, chunked"
+      },
+      {
+       "id": "sIO-8d_NX-w",
+       "n": "F5.3",
+       "title": "Policy classes: ACT, diffusion policy, flow policy"
+      },
+      {
+       "id": "sCT71xWE9e8",
+       "n": "F5.4",
+       "title": "Real-world evaluation practice and its statistics"
+      },
+      {
+       "id": "rfHM2OeaaW0",
+       "n": "F5.5",
+       "title": "Robot software: ROS 2, middleware, real-time constraints"
+      }
+     ]
+    }
+   ],
+   "count": 25
+  },
+  {
+   "code": "G",
+   "title": "Foundation models: language and vision-language",
+   "playlist": "PLPA364gNhkI4",
+   "sections": [
+    {
+     "code": "G1",
+     "title": "Large language models",
+     "videos": [
+      {
+       "id": "9S7DUzuAXsQ",
+       "n": "G1.1",
+       "title": "Pre-training objectives and scaling"
+      },
+      {
+       "id": "6_KCyYVWl9s",
+       "n": "G1.2",
+       "title": "Instruction tuning and alignment"
+      },
+      {
+       "id": "-pM7BCRvZko",
+       "n": "G1.3",
+       "title": "In-context learning, chain-of-thought, reasoning models"
+      },
+      {
+       "id": "q55q31PRHOY",
+       "n": "G1.4",
+       "title": "Retrieval-augmented generation"
+      },
+      {
+       "id": "uAg5GCMjdTY",
+       "n": "G1.5",
+       "title": "Structured output and function calling"
+      },
+      {
+       "id": "rkeRl_8misU",
+       "n": "G1.6",
+       "title": "Hallucination and calibration"
+      }
+     ]
+    },
+    {
+     "code": "G2",
+     "title": "Vision-language models",
+     "videos": [
+      {
+       "id": "FngFck-kB1A",
+       "n": "G2.1",
+       "title": "CLIP-style dual encoders, SigLIP"
+      },
+      {
+       "id": "UcI2_99kD0U",
+       "n": "G2.2",
+       "title": "Connector designs: projection, Q-Former, perceiver"
+      },
+      {
+       "id": "oM3nb_AYZNQ",
+       "n": "G2.3",
+       "title": "Open VLM families"
+      },
+      {
+       "id": "xK9ufziAYQU",
+       "n": "G2.4",
+       "title": "Visual grounding, pointing, referring"
+      },
+      {
+       "id": "HGoR7kqK5rQ",
+       "n": "G2.5",
+       "title": "Video-language models"
+      },
+      {
+       "id": "rD7N5VIPUlI",
+       "n": "G2.6",
+       "title": "Spatial and 3D-aware VLMs"
+      },
+      {
+       "id": "WMPsSGL7uac",
+       "n": "G2.7",
+       "title": "VLM failure modes: language priors, blindness tests"
+      }
+     ]
+    },
+    {
+     "code": "G3",
+     "title": "Multimodal tokenisation and unified models",
+     "videos": [
+      {
+       "id": "5JhlTy554dI",
+       "n": "G3.1",
+       "title": "Discrete versus continuous visual tokens"
+      },
+      {
+       "id": "I0m73TnwHOA",
+       "n": "G3.2",
+       "title": "Any-to-any models"
+      },
+      {
+       "id": "GkrdQ64ydbg",
+       "n": "G3.3",
+       "title": "Joint generation and understanding"
+      }
+     ]
+    }
+   ],
+   "count": 16
+  },
+  {
+   "code": "H",
+   "title": "Agentic systems",
+   "playlist": "PLajL7BFxBmrw",
+   "sections": [
+    {
+     "code": "H1",
+     "title": "Agent concepts",
+     "videos": [
+      {
+       "id": "shEv3ytDHuE",
+       "n": "H1.1",
+       "title": "Agent, environment, perception-action loop"
+      },
+      {
+       "id": "pX5d0q7hISc",
+       "n": "H1.2",
+       "title": "Classical architectures: deliberative, reactive, hybrid, BDI"
+      },
+      {
+       "id": "m4f3_OmZ384",
+       "n": "H1.3",
+       "title": "Cognitive architectures, dual-process views"
+      }
+     ]
+    },
+    {
+     "code": "H2",
+     "title": "LLM and VLM agents",
+     "videos": [
+      {
+       "id": "gPMVdLq0ObA",
+       "n": "H2.1",
+       "title": "ReAct, plan-and-execute, reflection"
+      },
+      {
+       "id": "LZUKZUyhegw",
+       "n": "H2.2",
+       "title": "Tool use and tool learning"
+      },
+      {
+       "id": "2jg0pA0OLNQ",
+       "n": "H2.3",
+       "title": "Memory: working, episodic, semantic, retrieval"
+      },
+      {
+       "id": "qMc7ZJ2bkK4",
+       "n": "H2.4",
+       "title": "Planning with language models: decomposition, search, verification"
+      },
+      {
+       "id": "sYGpRom_vbA",
+       "n": "H2.5",
+       "title": "Code as policies"
+      },
+      {
+       "id": "1QxugmHC-78",
+       "n": "H2.6",
+       "title": "Self-improvement and skill libraries"
+      },
+      {
+       "id": "lSDubn93dAc",
+       "n": "H2.7",
+       "title": "Agent protocols and harness design"
+      }
+     ]
+    },
+    {
+     "code": "H3",
+     "title": "Embodied agents",
+     "videos": [
+      {
+       "id": "rFri0mj1LBk",
+       "n": "H3.1",
+       "title": "Embodied tasks: navigation, rearrangement, embodied question answering"
+      },
+      {
+       "id": "W0ePi6a7yco",
+       "n": "H3.2",
+       "title": "Hierarchical systems: high-level planner and low-level policy"
+      },
+      {
+       "id": "qA-qzPEoBIA",
+       "n": "H3.3",
+       "title": "Dual-system (fast and slow) designs"
+      },
+      {
+       "id": "EvvlsBgMTmg",
+       "n": "H3.4",
+       "title": "Grounding language in affordances and value maps"
+      },
+      {
+       "id": "aQk-nrq2-qk",
+       "n": "H3.5",
+       "title": "Long-horizon execution, progress monitoring"
+      },
+      {
+       "id": "U7nuZ88JuQ4",
+       "n": "H3.6",
+       "title": "Failure detection, recovery and replanning"
+      },
+      {
+       "id": "uiCS5vNqu4o",
+       "n": "H3.7",
+       "title": "Memory for long-horizon robot tasks"
+      },
+      {
+       "id": "EgeTnP95n44",
+       "n": "H3.8",
+       "title": "VLAs as tools inside an agent"
+      }
+     ]
+    },
+    {
+     "code": "H4",
+     "title": "Deciding when not to act",
+     "videos": [
+      {
+       "id": "g6sJmnfpUoQ",
+       "n": "H4.1",
+       "title": "Run-time monitoring and failure prediction"
+      },
+      {
+       "id": "RIsvGz3iyY8",
+       "n": "H4.2",
+       "title": "Introspection signals in policies"
+      },
+      {
+       "id": "qDuDJn4IcxM",
+       "n": "H4.3",
+       "title": "Asking for help, clarification, deferral"
+      },
+      {
+       "id": "WUXkh3ReYno",
+       "n": "H4.4",
+       "title": "Selective prediction and abstention"
+      },
+      {
+       "id": "CeK5ofKaBew",
+       "n": "H4.5",
+       "title": "Value of information, information-gathering actions"
+      },
+      {
+       "id": "rVfw4X9ajxQ",
+       "n": "H4.6",
+       "title": "Observation sufficiency"
+      }
+     ]
+    },
+    {
+     "code": "H5",
+     "title": "Evaluation of agents",
+     "videos": [
+      {
+       "id": "-QvkxlQISe4",
+       "n": "H5.1",
+       "title": "Task success, efficiency, cost"
+      },
+      {
+       "id": "iSMSzQBVrfo",
+       "n": "H5.2",
+       "title": "Trajectory-level and process-level evaluation"
+      },
+      {
+       "id": "U2rJhk18isI",
+       "n": "H5.3",
+       "title": "Benchmark design and leakage"
+      },
+      {
+       "id": "YeK6rime--4",
+       "n": "H5.4",
+       "title": "Agent-as-evaluator"
+      }
+     ]
+    }
+   ],
+   "count": 28
+  },
+  {
+   "code": "I",
+   "title": "Vision-language-action models",
+   "playlist": "PLetb-qEfIXWs",
+   "sections": [
+    {
+     "code": "I1",
+     "title": "Lineage",
+     "videos": [
+      {
+       "id": "yj5i1RKT4PQ",
+       "n": "I1.1",
+       "title": "Language-conditioned imitation, RT-1, RT-2"
+      },
+      {
+       "id": "AKWjssZUW1s",
+       "n": "I1.2",
+       "title": "Open X-Embodiment and cross-embodiment data"
+      },
+      {
+       "id": "S_1_H5cQLXM",
+       "n": "I1.3",
+       "title": "Octo, OpenVLA"
+      },
+      {
+       "id": "nmDf-4mSzGc",
+       "n": "I1.4",
+       "title": "Flow-based generalists: the pi family"
+      },
+      {
+       "id": "vMgNYMQtQmQ",
+       "n": "I1.5",
+       "title": "Humanoid-oriented generalists"
+      }
+     ]
+    },
+    {
+     "code": "I2",
+     "title": "Design axes",
+     "videos": [
+      {
+       "id": "uyECWZJbun0",
+       "n": "I2.1",
+       "title": "Backbone choice and what is frozen"
+      },
+      {
+       "id": "7OoSuZEOpUk",
+       "n": "I2.2",
+       "title": "Action heads: discretised tokens, diffusion, flow matching, autoregressive"
+      },
+      {
+       "id": "W9OX83Sn9Y0",
+       "n": "I2.3",
+       "title": "Action tokenisers: binning, FAST, vector-quantised"
+      },
+      {
+       "id": "YiKG4ZK4Rw0",
+       "n": "I2.4",
+       "title": "Action chunking and control frequency"
+      },
+      {
+       "id": "sXhvESW4QRI",
+       "n": "I2.5",
+       "title": "Proprioception and multi-camera input"
+      },
+      {
+       "id": "dVbcIs9ifCQ",
+       "n": "I2.6",
+       "title": "Co-training with web data, knowledge insulation"
+      },
+      {
+       "id": "s869JaCm75k",
+       "n": "I2.7",
+       "title": "Embodied chain-of-thought and latent reasoning"
+      },
+      {
+       "id": "zbsXgfSCvQY",
+       "n": "I2.8",
+       "title": "Latent actions from video"
+      },
+      {
+       "id": "tu0TEPSwmtA",
+       "n": "I2.9",
+       "title": "Memory and history conditioning"
+      }
+     ]
+    },
+    {
+     "code": "I3",
+     "title": "Adaptation and improvement",
+     "videos": [
+      {
+       "id": "cz8xUm39sIk",
+       "n": "I3.1",
+       "title": "Fine-tuning recipes, parameter-efficient methods"
+      },
+      {
+       "id": "qlVMIV6qqpA",
+       "n": "I3.2",
+       "title": "RL fine-tuning of VLAs, residual policies"
+      },
+      {
+       "id": "KYE9nuPcfig",
+       "n": "I3.3",
+       "title": "Test-time scaling, verifier-guided selection, policy steering"
+      },
+      {
+       "id": "CFn_WxZPu_4",
+       "n": "I3.4",
+       "title": "Retrieval-augmented and in-context VLAs"
+      },
+      {
+       "id": "yqLtt8vLwK8",
+       "n": "I3.5",
+       "title": "Continual learning and forgetting"
+      }
+     ]
+    },
+    {
+     "code": "I4",
+     "title": "Robustness and reliability",
+     "videos": [
+      {
+       "id": "eSu0qtuLWh4",
+       "n": "I4.1",
+       "title": "Visual perturbations, camera shift, lighting, distractors"
+      },
+      {
+       "id": "fcHFdvDxElc",
+       "n": "I4.2",
+       "title": "Language perturbations"
+      },
+      {
+       "id": "GioDt-qII0Q",
+       "n": "I4.3",
+       "title": "Camera faults: blackout, freeze, delay"
+      },
+      {
+       "id": "6lvasfRZjfs",
+       "n": "I4.4",
+       "title": "Robustness benchmarks"
+      },
+      {
+       "id": "lh-ODJPDFWU",
+       "n": "I4.5",
+       "title": "Uncertainty in VLAs (see Part N)"
+      }
+     ]
+    },
+    {
+     "code": "I5",
+     "title": "Efficiency and deployment",
+     "videos": [
+      {
+       "id": "S-OG38dyXew",
+       "n": "I5.1",
+       "title": "Real-time inference, asynchronous execution"
+      },
+      {
+       "id": "GDI7TgCs74E",
+       "n": "I5.2",
+       "title": "Edge-cloud split inference"
+      },
+      {
+       "id": "i5_4MdfvSoY",
+       "n": "I5.3",
+       "title": "Compression and token pruning for VLAs"
+      }
+     ]
+    }
+   ],
+   "count": 27
+  },
+  {
+   "code": "J",
+   "title": "World models",
+   "playlist": "PLN3ZakWuzVQU",
+   "sections": [
+    {
+     "code": "J1",
+     "title": "Concepts and history",
+     "videos": [
+      {
+       "id": "oEe_as_a-QE",
+       "n": "J1.1",
+       "title": "Internal models in cognitive science and control"
+      },
+      {
+       "id": "QfTtoxVXLo8",
+       "n": "J1.2",
+       "title": "Forward, inverse and reward models"
+      },
+      {
+       "id": "e8RmSyR2J9Q",
+       "n": "J1.3",
+       "title": "What \"world model\" means in different communities"
+      },
+      {
+       "id": "jF0u1JNc3hQ",
+       "n": "J1.4",
+       "title": "State-space models, belief-state view"
+      },
+      {
+       "id": "3JQo3AWxgm8",
+       "n": "J1.5",
+       "title": "Predictive coding and the free-energy view"
+      }
+     ]
+    },
+    {
+     "code": "J2",
+     "title": "Latent dynamics models",
+     "videos": [
+      {
+       "id": "oYBAFaejhWs",
+       "n": "J2.1",
+       "title": "Recurrent state-space models"
+      },
+      {
+       "id": "47JC3aQbSns",
+       "n": "J2.2",
+       "title": "Dreamer family and imagination training"
+      },
+      {
+       "id": "rQwDL3RQhsI",
+       "n": "J2.3",
+       "title": "Transformer and diffusion dynamics models in RL"
+      },
+      {
+       "id": "16sEzEXHLXs",
+       "n": "J2.4",
+       "title": "Value-equivalent and decision-aware model learning"
+      },
+      {
+       "id": "Kc6VFcgNSpk",
+       "n": "J2.5",
+       "title": "Object-centric world models"
+      }
+     ]
+    },
+    {
+     "code": "J3",
+     "title": "Joint-embedding predictive world models",
+     "videos": [
+      {
+       "id": "TFCB3ihCEqM",
+       "n": "J3.1",
+       "title": "JEPA principle"
+      },
+      {
+       "id": "WIwrHVbJHy0",
+       "n": "J3.2",
+       "title": "V-JEPA, V-JEPA 2 and action-conditioned variants"
+      },
+      {
+       "id": "Xs1N1KvYY4Y",
+       "n": "J3.3",
+       "title": "DINO-WM and planning in feature space"
+      },
+      {
+       "id": "7eRFV70tetA",
+       "n": "J3.4",
+       "title": "Stable end-to-end JEPA training"
+      },
+      {
+       "id": "3rIwRuc6gnI",
+       "n": "J3.5",
+       "title": "Planning limits and what drives planning success"
+      },
+      {
+       "id": "ZgzU-cEmBw8",
+       "n": "J3.6",
+       "title": "Language-goal latent planning"
+      },
+      {
+       "id": "RqzLGP_HRSg",
+       "n": "J3.7",
+       "title": "Test-time adaptation of latent dynamics"
+      }
+     ]
+    },
+    {
+     "code": "J4",
+     "title": "Video and interactive world models",
+     "videos": [
+      {
+       "id": "Y9Qu8KcJv1M",
+       "n": "J4.1",
+       "title": "Action-conditioned video prediction"
+      },
+      {
+       "id": "ALJSUtwMXtQ",
+       "n": "J4.2",
+       "title": "Genie-style latent-action interactive environments"
+      },
+      {
+       "id": "FYWKrk4az04",
+       "n": "J4.3",
+       "title": "Latent action learning from unlabelled video"
+      },
+      {
+       "id": "yMHsbYvcM4o",
+       "n": "J4.4",
+       "title": "Robot video world models and controllability"
+      },
+      {
+       "id": "BoyYEfwt7_A",
+       "n": "J4.5",
+       "title": "Driving world models"
+      },
+      {
+       "id": "UGvOgPdkvVo",
+       "n": "J4.6",
+       "title": "3D- and 4D-consistent world models, persistent memory"
+      },
+      {
+       "id": "5DXv5TX_WQ8",
+       "n": "J4.7",
+       "title": "Long-horizon consistency and error accumulation"
+      }
+     ]
+    },
+    {
+     "code": "J5",
+     "title": "World-action models",
+     "videos": [
+      {
+       "id": "5Roc6YPGx-I",
+       "n": "J5.1",
+       "title": "Joint prediction of future and action"
+      },
+      {
+       "id": "Kn7whj5oxFs",
+       "n": "J5.2",
+       "title": "Video-model backbones as policies"
+      },
+      {
+       "id": "rFACead7zJA",
+       "n": "J5.3",
+       "title": "Inverse-dynamics decoding"
+      },
+      {
+       "id": "1EBKFVFDOdU",
+       "n": "J5.4",
+       "title": "VLA versus world-action model trade-offs"
+      }
+     ]
+    },
+    {
+     "code": "J6",
+     "title": "Using world models",
+     "videos": [
+      {
+       "id": "jUWAgxT61MY",
+       "n": "J6.1",
+       "title": "Planning and model predictive control in imagination"
+      },
+      {
+       "id": "WWXBF4MurU8",
+       "n": "J6.2",
+       "title": "Policy learning in imagination"
+      },
+      {
+       "id": "HFV7z-lPhUk",
+       "n": "J6.3",
+       "title": "Policy evaluation with learned simulators"
+      },
+      {
+       "id": "4BQPSqUHubY",
+       "n": "J6.4",
+       "title": "Synthetic data generation"
+      },
+      {
+       "id": "BcF8l7Stn4c",
+       "n": "J6.5",
+       "title": "Reward and value prediction"
+      }
+     ]
+    },
+    {
+     "code": "J7",
+     "title": "Evaluating world models",
+     "videos": [
+      {
+       "id": "8eR7tuQuSK8",
+       "n": "J7.1",
+       "title": "Visual metrics and why they mislead"
+      },
+      {
+       "id": "VKRvjlzEqbI",
+       "n": "J7.2",
+       "title": "Action-following and controllability tests"
+      },
+      {
+       "id": "T7X9bZbQxDs",
+       "n": "J7.3",
+       "title": "Physical plausibility benchmarks"
+      },
+      {
+       "id": "AS9ISOGTpaw",
+       "n": "J7.4",
+       "title": "Policy-ranking agreement, correlation with real outcomes"
+      },
+      {
+       "id": "axmEZn6oE9U",
+       "n": "J7.5",
+       "title": "Failure fidelity"
+      },
+      {
+       "id": "Nqh8e55Op2M",
+       "n": "J7.6",
+       "title": "Closed-loop versus open-loop evaluation"
+      },
+      {
+       "id": "HX6cbC8wTx4",
+       "n": "J7.7",
+       "title": "Calibration and uncertainty of predictions"
+      },
+      {
+       "id": "1HNK1TvWh1Q",
+       "n": "J7.8",
+       "title": "Decision-centric evaluation ladders"
+      },
+      {
+       "id": "eZ_LXpFRVlw",
+       "n": "J7.9",
+       "title": "Policy-conditioned fidelity"
+      }
+     ]
+    },
+    {
+     "code": "J8",
+     "title": "Limits and open problems",
+     "videos": [
+      {
+       "id": "Gx8YZS4Dd4A",
+       "n": "J8.1",
+       "title": "Causality and intervention"
+      },
+      {
+       "id": "n57vURUNhrY",
+       "n": "J8.2",
+       "title": "Stochasticity and multi-modality of futures"
+      },
+      {
+       "id": "JLwXIfe2DO4",
+       "n": "J8.3",
+       "title": "Partial observability and memory"
+      },
+      {
+       "id": "Drqm70syNdU",
+       "n": "J8.4",
+       "title": "Model exploitation and adversarial vulnerability"
+      },
+      {
+       "id": "VbAijwBamLc",
+       "n": "J8.5",
+       "title": "Compute cost"
+      }
+     ]
+    }
+   ],
+   "count": 47
+  },
+  {
+   "code": "K",
+   "title": "Visual cognition and spatial intelligence",
+   "playlist": "PLN9yDTLHBi3c",
+   "sections": [
+    {
+     "code": "K1",
+     "title": "Background from cognitive science",
+     "videos": [
+      {
+       "id": "0vXXtwQt2H0",
+       "n": "K1.1",
+       "title": "Object permanence, intuitive physics"
+      },
+      {
+       "id": "cEMv1nUvLf0",
+       "n": "K1.2",
+       "title": "Cognitive maps, egocentric and allocentric frames"
+      },
+      {
+       "id": "kOvADUVX0ns",
+       "n": "K1.3",
+       "title": "Perspective taking, mental rotation"
+      },
+      {
+       "id": "YRqnN1DR-cM",
+       "n": "K1.4",
+       "title": "Attention and active vision"
+      },
+      {
+       "id": "zy2RJ65gBww",
+       "n": "K1.5",
+       "title": "Theory of mind"
+      }
+     ]
+    },
+    {
+     "code": "K2",
+     "title": "Spatial reasoning in models",
+     "videos": [
+      {
+       "id": "D6JJXky2eLw",
+       "n": "K2.1",
+       "title": "Spatial VLMs and 3D-aware training data"
+      },
+      {
+       "id": "kYUjmoOXPig",
+       "n": "K2.2",
+       "title": "Spatial reasoning benchmarks, static and video"
+      },
+      {
+       "id": "4I-X-29d5TI",
+       "n": "K2.3",
+       "title": "Streaming and long-horizon spatial memory"
+      },
+      {
+       "id": "rezCyUWHM_g",
+       "n": "K2.4",
+       "title": "Mental navigation and cognitive-map construction"
+      },
+      {
+       "id": "F-q28nvHuiE",
+       "n": "K2.5",
+       "title": "Failure analysis: perception, frames, measurement"
+      }
+     ]
+    },
+    {
+     "code": "K3",
+     "title": "Scene memory for agents",
+     "videos": [
+      {
+       "id": "iqfQp-qB7e8",
+       "n": "K3.1",
+       "title": "Semantic maps, 3D scene graphs"
+      },
+      {
+       "id": "yol1YPpMtYc",
+       "n": "K3.2",
+       "title": "Open-vocabulary 3D mapping"
+      },
+      {
+       "id": "tNwvKFnPWR8",
+       "n": "K3.3",
+       "title": "Episodic visual memory"
+      },
+      {
+       "id": "Ul3num4_yZY",
+       "n": "K3.4",
+       "title": "Belief revision under change"
+      }
+     ]
+    },
+    {
+     "code": "K4",
+     "title": "Physical and causal reasoning",
+     "videos": [
+      {
+       "id": "3KEWMaQHgN4",
+       "n": "K4.1",
+       "title": "Intuitive-physics benchmarks"
+      },
+      {
+       "id": "7ZZx0wUKD9s",
+       "n": "K4.2",
+       "title": "Counterfactual and interventional reasoning"
+      },
+      {
+       "id": "555FoTDPc70",
+       "n": "K4.3",
+       "title": "Affordance and functional reasoning"
+      }
+     ]
+    }
+   ],
+   "count": 17
+  },
+  {
+   "code": "L",
+   "title": "Multi-agent systems",
+   "playlist": "PLQx2_wOSfSFI",
+   "sections": [
+    {
+     "code": "L1",
+     "title": "Foundations",
+     "videos": [
+      {
+       "id": "VLmQ-o-sHXE",
+       "n": "L1.1",
+       "title": "Agents and environments, cooperative, competitive, mixed"
+      },
+      {
+       "id": "94j63H4NQUw",
+       "n": "L1.2",
+       "title": "Game theory: normal and extensive form, Nash and correlated equilibria"
+      },
+      {
+       "id": "wkwM3U9AoTw",
+       "n": "L1.3",
+       "title": "Markov games, Dec-POMDPs"
+      },
+      {
+       "id": "UFr17cqWon0",
+       "n": "L1.4",
+       "title": "Common knowledge, belief hierarchies"
+      },
+      {
+       "id": "7giF3grR_Rg",
+       "n": "L1.5",
+       "title": "Mechanism design, basics"
+      },
+      {
+       "id": "slsTPgNFR6w",
+       "n": "L1.6",
+       "title": "Social choice and consensus, basics"
+      }
+     ]
+    },
+    {
+     "code": "L2",
+     "title": "Multi-agent reinforcement learning",
+     "videos": [
+      {
+       "id": "P0CYyl98MJY",
+       "n": "L2.1",
+       "title": "Non-stationarity and credit assignment"
+      },
+      {
+       "id": "MEWRYBCANY4",
+       "n": "L2.2",
+       "title": "Centralised training with decentralised execution"
+      },
+      {
+       "id": "XUmTsKHLG5M",
+       "n": "L2.3",
+       "title": "Value decomposition: VDN, QMIX"
+      },
+      {
+       "id": "qczajN94NDY",
+       "n": "L2.4",
+       "title": "Multi-agent policy gradients: MADDPG, MAPPO"
+      },
+      {
+       "id": "NKkItSNgO58",
+       "n": "L2.5",
+       "title": "Opponent and teammate modelling"
+      },
+      {
+       "id": "cciI4_Dav90",
+       "n": "L2.6",
+       "title": "Ad hoc teamwork, zero-shot coordination"
+      },
+      {
+       "id": "z5_mnVHxmiI",
+       "n": "L2.7",
+       "title": "Emergent communication"
+      },
+      {
+       "id": "fhX4IedZVN0",
+       "n": "L2.8",
+       "title": "Multi-agent world models"
+      }
+     ]
+    },
+    {
+     "code": "L3",
+     "title": "Communication",
+     "videos": [
+      {
+       "id": "f6BEc1bJf6Q",
+       "n": "L3.1",
+       "title": "What, when and to whom to communicate"
+      },
+      {
+       "id": "G3SrOwm4uNc",
+       "n": "L3.2",
+       "title": "Learned communication protocols"
+      },
+      {
+       "id": "8ywRW8cjjqk",
+       "n": "L3.3",
+       "title": "Bandwidth, latency, packet loss models"
+      },
+      {
+       "id": "OgBXZBiWqb0",
+       "n": "L3.4",
+       "title": "Semantic and task-oriented communication"
+      },
+      {
+       "id": "C8SGPkuvq78",
+       "n": "L3.5",
+       "title": "Rate-distortion view of messages"
+      },
+      {
+       "id": "HnRE1U35ZQo",
+       "n": "L3.6",
+       "title": "Predictive coding of messages with shared models"
+      },
+      {
+       "id": "Vl-a2exywug",
+       "n": "L3.7",
+       "title": "Language versus latent messages"
+      },
+      {
+       "id": "u8BMQn-fuXc",
+       "n": "L3.8",
+       "title": "Receiver-conditioned communication"
+      }
+     ]
+    },
+    {
+     "code": "L4",
+     "title": "Collaborative perception",
+     "videos": [
+      {
+       "id": "TSk57jrkxyo",
+       "n": "L4.1",
+       "title": "Early, intermediate and late fusion"
+      },
+      {
+       "id": "jHVuE1f-sD0",
+       "n": "L4.2",
+       "title": "Communication-efficient collaboration"
+      },
+      {
+       "id": "psUB11R8180",
+       "n": "L4.3",
+       "title": "Pose error, time delay, asynchrony"
+      },
+      {
+       "id": "XDKF6hCQC3I",
+       "n": "L4.4",
+       "title": "Heterogeneous agents and sensors"
+      },
+      {
+       "id": "kItnAStJvAs",
+       "n": "L4.5",
+       "title": "Collaborative datasets and benchmarks"
+      },
+      {
+       "id": "5E3lEggYmCM",
+       "n": "L4.6",
+       "title": "Robust and secure collaborative perception"
+      }
+     ]
+    },
+    {
+     "code": "L5",
+     "title": "Multi-robot systems",
+     "videos": [
+      {
+       "id": "FRJCW4i9K7E",
+       "n": "L5.1",
+       "title": "Task allocation, auctions"
+      },
+      {
+       "id": "vUDeN1nYjRg",
+       "n": "L5.2",
+       "title": "Multi-robot path planning"
+      },
+      {
+       "id": "d1QUomAH3AU",
+       "n": "L5.3",
+       "title": "Distributed estimation and consensus"
+      },
+      {
+       "id": "3t6ON80bP7U",
+       "n": "L5.4",
+       "title": "Collaborative SLAM and map merging"
+      },
+      {
+       "id": "ejTFknLpWKo",
+       "n": "L5.5",
+       "title": "Formation and swarm control"
+      },
+      {
+       "id": "KHbprE8deR4",
+       "n": "L5.6",
+       "title": "Heterogeneous teams"
+      }
+     ]
+    },
+    {
+     "code": "L6",
+     "title": "LLM- and VLM-based embodied cooperation",
+     "videos": [
+      {
+       "id": "nEWmimqi7T4",
+       "n": "L6.1",
+       "title": "Modular cooperative agents"
+      },
+      {
+       "id": "RJSKqcvQd2o",
+       "n": "L6.2",
+       "title": "Centralised versus decentralised planning"
+      },
+      {
+       "id": "3Jdk1BS9m2s",
+       "n": "L6.3",
+       "title": "Tacit coordination and theory of mind"
+      },
+      {
+       "id": "uDuThcNnZ0U",
+       "n": "L6.4",
+       "title": "Compositional world models for cooperation"
+      },
+      {
+       "id": "hsPCSpGdQzU",
+       "n": "L6.5",
+       "title": "Human-agent teaming"
+      }
+     ]
+    },
+    {
+     "code": "L7",
+     "title": "Multi-agent VLA and world-action models",
+     "videos": [
+      {
+       "id": "j9WCmNP1Na0",
+       "n": "L7.1",
+       "title": "Shared-policy and per-agent designs"
+      },
+      {
+       "id": "ArFPdqBEpFg",
+       "n": "L7.2",
+       "title": "Joint imagination"
+      },
+      {
+       "id": "ATM1QYIP2uI",
+       "n": "L7.3",
+       "title": "Egocentric team models"
+      },
+      {
+       "id": "n6OL3rf_cxY",
+       "n": "L7.4",
+       "title": "Multiplayer and multi-view video world models"
+      },
+      {
+       "id": "ohKSeFfPhA8",
+       "n": "L7.5",
+       "title": "Cross-view consistency"
+      },
+      {
+       "id": "PGQNJX7kjjE",
+       "n": "L7.6",
+       "title": "Shared belief under unequal sensing"
+      }
+     ]
+    },
+    {
+     "code": "L8",
+     "title": "Evaluation of multi-agent embodied systems",
+     "videos": [
+      {
+       "id": "za2h7VD-obk",
+       "n": "L8.1",
+       "title": "Team success, efficiency, communication cost"
+      },
+      {
+       "id": "w4AqKqd38aY",
+       "n": "L8.2",
+       "title": "Scalability with number of agents"
+      },
+      {
+       "id": "sOym3PVCMzk",
+       "n": "L8.3",
+       "title": "Benchmarks for cooperation, navigation, manipulation"
+      },
+      {
+       "id": "B4IF5d69u90",
+       "n": "L8.4",
+       "title": "Stress dimensions: quality, bandwidth, integrity"
+      }
+     ]
+    }
+   ],
+   "count": 49
+  },
+  {
+   "code": "M",
+   "title": "Perceptual quality, utility and compression",
+   "playlist": "PLWGmNvTL-6Io",
+   "sections": [
+    {
+     "code": "M1",
+     "title": "Human visual quality assessment",
+     "videos": [
+      {
+       "id": "soKXXat4s9w",
+       "n": "M1.1",
+       "title": "Human visual system models"
+      },
+      {
+       "id": "EL_i_MLo0eY",
+       "n": "M1.2",
+       "title": "Full-reference metrics: MSE, PSNR, SSIM, MS-SSIM, VIF, FSIM"
+      },
+      {
+       "id": "BzOD2wqcGUA",
+       "n": "M1.3",
+       "title": "Learned full-reference metrics: LPIPS, DISTS"
+      },
+      {
+       "id": "OXgEgPUgJCs",
+       "n": "M1.4",
+       "title": "No-reference quality assessment"
+      },
+      {
+       "id": "tTPlpfM7V8Q",
+       "n": "M1.5",
+       "title": "Subjective testing, MOS, rank correlation measures"
+      },
+      {
+       "id": "nEEMKFkgIIc",
+       "n": "M1.6",
+       "title": "Video quality assessment"
+      },
+      {
+       "id": "AKBxXsXGu0c",
+       "n": "M1.7",
+       "title": "Quality of generated content"
+      }
+     ]
+    },
+    {
+     "code": "M2",
+     "title": "Quality for machines and agents",
+     "videos": [
+      {
+       "id": "nRvV8x_Qd14",
+       "n": "M2.1",
+       "title": "Machine-oriented quality and utility"
+      },
+      {
+       "id": "MBRlDYO0ODc",
+       "n": "M2.2",
+       "title": "Task-driven quality"
+      },
+      {
+       "id": "1t3i1C6tiCo",
+       "n": "M2.3",
+       "title": "Quality assessment for embodied AI"
+      },
+      {
+       "id": "72rMk4BD3Q4",
+       "n": "M2.4",
+       "title": "Task- and agent-conditioned quality"
+      },
+      {
+       "id": "6pplRjNzeG4",
+       "n": "M2.5",
+       "title": "Quality assessment with multimodal language models"
+      },
+      {
+       "id": "mxBXBJqEFlk",
+       "n": "M2.6",
+       "title": "Quality of imagined frames"
+      }
+     ]
+    },
+    {
+     "code": "M3",
+     "title": "Compression",
+     "videos": [
+      {
+       "id": "anV0j1KNGI8",
+       "n": "M3.1",
+       "title": "Transform coding, quantisation, entropy coding"
+      },
+      {
+       "id": "BlYo7KzpQLQ",
+       "n": "M3.2",
+       "title": "Standard codecs, overview"
+      },
+      {
+       "id": "OuCMBFfAq5s",
+       "n": "M3.3",
+       "title": "Learned image and video compression"
+      },
+      {
+       "id": "t62vJZqVtBc",
+       "n": "M3.4",
+       "title": "Rate-distortion-perception trade-off"
+      },
+      {
+       "id": "5mX-3Pf7Vhk",
+       "n": "M3.5",
+       "title": "Coding for machines, feature compression"
+      },
+      {
+       "id": "NhLAAtLnLs0",
+       "n": "M3.6",
+       "title": "Compression for VLA and split inference"
+      },
+      {
+       "id": "-QylArKMxqI",
+       "n": "M3.7",
+       "title": "Perceptual optimisation of codecs"
+      }
+     ]
+    },
+    {
+     "code": "M4",
+     "title": "Enhancement in the loop",
+     "videos": [
+      {
+       "id": "LHXO_hdu1uU",
+       "n": "M4.1",
+       "title": "Restoration for downstream tasks"
+      },
+      {
+       "id": "ZQqu5LTT78Y",
+       "n": "M4.2",
+       "title": "Behaviour-aligned restoration"
+      },
+      {
+       "id": "uM6mvQG8a34",
+       "n": "M4.3",
+       "title": "When restoration hurts"
+      }
+     ]
+    }
+   ],
+   "count": 23
+  },
+  {
+   "code": "N",
+   "title": "Uncertainty, calibration and guarantees",
+   "playlist": "PLPWL1irkobak",
+   "sections": [
+    {
+     "code": "N1",
+     "title": "Uncertainty estimation",
+     "videos": [
+      {
+       "id": "K6-2aF8pbgs",
+       "n": "N1.1",
+       "title": "Aleatoric and epistemic uncertainty"
+      },
+      {
+       "id": "EEK9nxSFPoI",
+       "n": "N1.2",
+       "title": "Ensembles, Monte Carlo dropout, Bayesian last layers"
+      },
+      {
+       "id": "9-zXXQkfavU",
+       "n": "N1.3",
+       "title": "Evidential methods"
+      },
+      {
+       "id": "Fm-xYGb82X0",
+       "n": "N1.4",
+       "title": "Uncertainty in generative policies and sequence models"
+      },
+      {
+       "id": "z9c9SQ5bxEI",
+       "n": "N1.5",
+       "title": "Post-hoc uncertainty heads"
+      }
+     ]
+    },
+    {
+     "code": "N2",
+     "title": "Calibration",
+     "videos": [
+      {
+       "id": "FSg4TTpNbPc",
+       "n": "N2.1",
+       "title": "Reliability diagrams, expected calibration error"
+      },
+      {
+       "id": "V0xtVm6_DJs",
+       "n": "N2.2",
+       "title": "Temperature and Platt scaling"
+      },
+      {
+       "id": "UuxSY6Fr22s",
+       "n": "N2.3",
+       "title": "Calibration under distribution shift"
+      },
+      {
+       "id": "DzTgsZag0ak",
+       "n": "N2.4",
+       "title": "Proper scoring rules"
+      }
+     ]
+    },
+    {
+     "code": "N3",
+     "title": "Conformal prediction and risk control",
+     "videos": [
+      {
+       "id": "MYlwpSEMVbc",
+       "n": "N3.1",
+       "title": "Split conformal prediction"
+      },
+      {
+       "id": "oH4aPmCyVi8",
+       "n": "N3.2",
+       "title": "Conformalised quantile regression"
+      },
+      {
+       "id": "DFDTlj4VLfQ",
+       "n": "N3.3",
+       "title": "Conformal risk control, learn-then-test"
+      },
+      {
+       "id": "T50magvjLYY",
+       "n": "N3.4",
+       "title": "Adaptive and online conformal methods"
+      },
+      {
+       "id": "55UrqaLGoBo",
+       "n": "N3.5",
+       "title": "Applications to planning, asking for help, safety gating"
+      }
+     ]
+    },
+    {
+     "code": "N4",
+     "title": "Sequential testing and evaluation statistics",
+     "videos": [
+      {
+       "id": "FvhwKuTgrjw",
+       "n": "N4.1",
+       "title": "Sequential hypothesis tests"
+      },
+      {
+       "id": "EqgV-_J9a2A",
+       "n": "N4.2",
+       "title": "Confidence sequences"
+      },
+      {
+       "id": "UXJpWQjqY3c",
+       "n": "N4.3",
+       "title": "Policy ranking with guarantees"
+      }
+     ]
+    }
+   ],
+   "count": 17
+  },
+  {
+   "code": "O",
+   "title": "Trust, safety and security",
+   "playlist": "PLLb_ZM3CJ3Z4",
+   "sections": [
+    {
+     "code": "O1",
+     "title": "Security foundations",
+     "videos": [
+      {
+       "id": "rJEaE5A4EwU",
+       "n": "O1.1",
+       "title": "Threat modelling: assets, attacker goals, knowledge and capabilities"
+      },
+      {
+       "id": "TzWDUXCtb9k",
+       "n": "O1.2",
+       "title": "Confidentiality, integrity, availability"
+      },
+      {
+       "id": "wPZrkdMNRUA",
+       "n": "O1.3",
+       "title": "Attack surfaces of learning systems across the lifecycle"
+      },
+      {
+       "id": "_9P91XI847c",
+       "n": "O1.4",
+       "title": "Adaptive attacks and how to evaluate a defence properly"
+      },
+      {
+       "id": "mtlHlS3bQ5g",
+       "n": "O1.5",
+       "title": "Responsible disclosure and research ethics"
+      }
+     ]
+    },
+    {
+     "code": "O2",
+     "title": "Adversarial machine learning",
+     "videos": [
+      {
+       "id": "0p9CEtMNAYo",
+       "n": "O2.1",
+       "title": "Evasion attacks: gradient-based, black-box, transfer"
+      },
+      {
+       "id": "SKdR2lG7cjY",
+       "n": "O2.2",
+       "title": "Physical adversarial patches and objects"
+      },
+      {
+       "id": "rUzYvvDlPXA",
+       "n": "O2.3",
+       "title": "Poisoning and backdoors"
+      },
+      {
+       "id": "sx524vscomE",
+       "n": "O2.4",
+       "title": "Certified and empirical defences"
+      },
+      {
+       "id": "EUQJRHqNneI",
+       "n": "O2.5",
+       "title": "Detection of adversarial inputs"
+      }
+     ]
+    },
+    {
+     "code": "O3",
+     "title": "Security of language-model agents",
+     "videos": [
+      {
+       "id": "BZkyWB9arC4",
+       "n": "O3.1",
+       "title": "Jailbreaks"
+      },
+      {
+       "id": "issnhQCC_R0",
+       "n": "O3.2",
+       "title": "Direct and indirect prompt injection"
+      },
+      {
+       "id": "5zROdba_S4k",
+       "n": "O3.3",
+       "title": "Tool and memory poisoning"
+      },
+      {
+       "id": "WkQkqTHXfpk",
+       "n": "O3.4",
+       "title": "Multi-agent infection and cascades"
+      },
+      {
+       "id": "J3Y1xdSO1yU",
+       "n": "O3.5",
+       "title": "Guardrails and policy enforcement"
+      }
+     ]
+    },
+    {
+     "code": "O4",
+     "title": "Security of embodied policies and world models",
+     "videos": [
+      {
+       "id": "L0BGLm3-fLM",
+       "n": "O4.1",
+       "title": "Attacks on VLAs: patches, backdoors, action hijacking"
+      },
+      {
+       "id": "SlBIVmExwhg",
+       "n": "O4.2",
+       "title": "Embodied jailbreaks"
+      },
+      {
+       "id": "jvqkUB-iaC8",
+       "n": "O4.3",
+       "title": "Attacks on world-model imagination"
+      },
+      {
+       "id": "mXiU6Sl-0Zw",
+       "n": "O4.4",
+       "title": "Sensor spoofing and camera faults"
+      },
+      {
+       "id": "ztBsUOcgqSQ",
+       "n": "O4.5",
+       "title": "Run-time defences for VLAs"
+      },
+      {
+       "id": "9CQ8gcRcpvg",
+       "n": "O4.6",
+       "title": "Safety benchmarks for embodied agents"
+      }
+     ]
+    },
+    {
+     "code": "O5",
+     "title": "Security and resilience of multi-agent systems",
+     "videos": [
+      {
+       "id": "MzsnAvExWxU",
+       "n": "O5.1",
+       "title": "Byzantine fault tolerance, resilient consensus"
+      },
+      {
+       "id": "0lJ8Ke78LoI",
+       "n": "O5.2",
+       "title": "Sybil attacks"
+      },
+      {
+       "id": "dPLeYlePxeQ",
+       "n": "O5.3",
+       "title": "Malicious-agent detection in collaborative perception"
+      },
+      {
+       "id": "GnWfbzJzbWw",
+       "n": "O5.4",
+       "title": "Trust and reputation models"
+      },
+      {
+       "id": "Jh5cUB0hnmY",
+       "n": "O5.5",
+       "title": "Compromise propagation in robot teams"
+      },
+      {
+       "id": "jtMsmaMl_uE",
+       "n": "O5.6",
+       "title": "Containment and graceful degradation"
+      },
+      {
+       "id": "YivtcYVy8F0",
+       "n": "O5.7",
+       "title": "Cross-agent consistency checking"
+      },
+      {
+       "id": "lrX4UtYGnFc",
+       "n": "O5.8",
+       "title": "Distinguishing faults, degradation and attacks"
+      }
+     ]
+    },
+    {
+     "code": "O6",
+     "title": "Safety engineering",
+     "videos": [
+      {
+       "id": "5PbNpsr2C_Y",
+       "n": "O6.1",
+       "title": "Hazard analysis, fault trees, failure modes"
+      },
+      {
+       "id": "9gkUQr1zkF0",
+       "n": "O6.2",
+       "title": "Runtime assurance, simplex architecture"
+      },
+      {
+       "id": "sZLociqmQzE",
+       "n": "O6.3",
+       "title": "Control barrier functions, shielding"
+      },
+      {
+       "id": "g-NFE1fCHEU",
+       "n": "O6.4",
+       "title": "Standards for robot and AI safety, overview"
+      }
+     ]
+    },
+    {
+     "code": "O7",
+     "title": "Human oversight",
+     "videos": [
+      {
+       "id": "4J5gILe8ZZI",
+       "n": "O7.1",
+       "title": "Levels of autonomy, shared autonomy"
+      },
+      {
+       "id": "Jz44jVRV5yI",
+       "n": "O7.2",
+       "title": "Deferral and escalation policies"
+      },
+      {
+       "id": "6zUFd2xrNYk",
+       "n": "O7.3",
+       "title": "Human-in-the-loop correction and interactive imitation"
+      },
+      {
+       "id": "qpbj0sev3qs",
+       "n": "O7.4",
+       "title": "Supervising many robots, operator workload"
+      },
+      {
+       "id": "xGlQK5HXgKY",
+       "n": "O7.5",
+       "title": "Interfaces for oversight"
+      },
+      {
+       "id": "9jwT8FcRbxE",
+       "n": "O7.6",
+       "title": "Trust calibration between humans and robots"
+      },
+      {
+       "id": "ypgDbSg8PdY",
+       "n": "O7.7",
+       "title": "Accountability, logging and traceability"
+      }
+     ]
+    }
+   ],
+   "count": 40
+  },
+  {
+   "code": "Q",
+   "title": "Evaluation methodology and benchmarks",
+   "playlist": "PLF57kgHF1O30",
+   "sections": [
+    {
+     "code": "Q1",
+     "title": "Experimental design",
+     "videos": [
+      {
+       "id": "PO-AaQADELA",
+       "n": "Q1.1",
+       "title": "Controls, ablations, confounders"
+      },
+      {
+       "id": "G304flRCVic",
+       "n": "Q1.2",
+       "title": "Statistical power, number of trials, seeds"
+      },
+      {
+       "id": "oM_TBkOm4Ag",
+       "n": "Q1.3",
+       "title": "Reporting uncertainty, significance testing"
+      },
+      {
+       "id": "Pg57J-mtTm4",
+       "n": "Q1.4",
+       "title": "Pre-registration of hypotheses and stop conditions"
+      }
+     ]
+    },
+    {
+     "code": "Q2",
+     "title": "Benchmark construction",
+     "videos": [
+      {
+       "id": "Y982Ng79aXY",
+       "n": "Q2.1",
+       "title": "Task and data design"
+      },
+      {
+       "id": "7baXypDEpmk",
+       "n": "Q2.2",
+       "title": "Annotation and label quality"
+      },
+      {
+       "id": "fy4jeOqJ3HE",
+       "n": "Q2.3",
+       "title": "Validity, saturation, shortcuts"
+      },
+      {
+       "id": "2kZXvZDg498",
+       "n": "Q2.4",
+       "title": "Sim-to-real validity of conclusions"
+      },
+      {
+       "id": "2pXYsIv6a4s",
+       "n": "Q2.5",
+       "title": "Documentation, licences, release practice"
+      }
+     ]
+    },
+    {
+     "code": "Q3",
+     "title": "Simulators and datasets",
+     "videos": [
+      {
+       "id": "ZPun8sZnOEA",
+       "n": "Q3.1",
+       "title": "Manipulation simulators and suites"
+      },
+      {
+       "id": "3WdHeYbNxK4",
+       "n": "Q3.2",
+       "title": "Multi-robot suites"
+      },
+      {
+       "id": "L32qrkNFIh8",
+       "n": "Q3.3",
+       "title": "Household and navigation simulators"
+      },
+      {
+       "id": "v7AT4kPpxYc",
+       "n": "Q3.4",
+       "title": "Collaborative perception datasets"
+      },
+      {
+       "id": "oRlmERxv7Ts",
+       "n": "Q3.5",
+       "title": "Large robot datasets"
+      },
+      {
+       "id": "f_nuGyNK_sE",
+       "n": "Q3.6",
+       "title": "Egocentric video datasets"
+      }
+     ]
+    }
+   ],
+   "count": 15
+  },
+  {
+   "code": "R",
+   "title": "Engineering toolkit",
+   "playlist": "PLdvcvhLV6BSY",
+   "sections": [
+    {
+     "code": "R1",
+     "title": "Software",
+     "videos": [
+      {
+       "id": "Ii2mXdIaC7g",
+       "n": "R1.1",
+       "title": "PyTorch internals, JAX basics"
+      },
+      {
+       "id": "k-LihiZOaAE",
+       "n": "R1.2",
+       "title": "Efficient data loading for video and trajectories"
+      },
+      {
+       "id": "v0k1G7y6yOI",
+       "n": "R1.3",
+       "title": "Distributed and multi-GPU training"
+      },
+      {
+       "id": "4HhL6hO6pgE",
+       "n": "R1.4",
+       "title": "Serving models for closed-loop control"
+      },
+      {
+       "id": "iTubHQXm7Zs",
+       "n": "R1.5",
+       "title": "Simulation at scale, parallel rollouts"
+      },
+      {
+       "id": "cwmLI-wFK4Q",
+       "n": "R1.6",
+       "title": "Experiment tracking, configuration management"
+      },
+      {
+       "id": "NVnlyiaSv8Y",
+       "n": "R1.7",
+       "title": "Containers, schedulers"
+      }
+     ]
+    },
+    {
+     "code": "R2",
+     "title": "Working with open models",
+     "videos": [
+      {
+       "id": "f8YolwSt-tg",
+       "n": "R2.1",
+       "title": "Loading and wrapping VLAs"
+      },
+      {
+       "id": "BIOu5Lo_fco",
+       "n": "R2.2",
+       "title": "Running open world models"
+      },
+      {
+       "id": "LmY4ShESFZQ",
+       "n": "R2.3",
+       "title": "Feature extraction from frozen backbones"
+      },
+      {
+       "id": "A1uXYoauCO0",
+       "n": "R2.4",
+       "title": "Licences and model cards"
+      }
+     ]
+    },
+    {
+     "code": "R3",
+     "title": "Real robots",
+     "videos": [
+      {
+       "id": "bqeNOTG1Y3U",
+       "n": "R3.1",
+       "title": "Arm and camera setup, calibration"
+      },
+      {
+       "id": "ZlbrJSTbtiM",
+       "n": "R3.2",
+       "title": "Teleoperation rigs"
+      },
+      {
+       "id": "Klzql5YQk1E",
+       "n": "R3.3",
+       "title": "Safety procedures in the lab"
+      },
+      {
+       "id": "UiJYMHHzMuY",
+       "n": "R3.4",
+       "title": "Multi-robot networking and time synchronisation"
+      }
+     ]
+    }
+   ],
+   "count": 15
+  },
+  {
+   "code": "S",
+   "title": "Research craft",
+   "playlist": "PLPHRZ69CtuVc",
+   "sections": [
+    {
+     "code": "S",
+     "title": "Research craft",
+     "videos": [
+      {
+       "id": "7b7sPXUY73Y",
+       "n": "S.1",
+       "title": "Reading papers quickly and critically"
+      },
+      {
+       "id": "w56SDjdFD2o",
+       "n": "S.2",
+       "title": "Keeping a literature map and a \"scooped?\" log"
+      },
+      {
+       "id": "DNbh2R8oSbQ",
+       "n": "S.3",
+       "title": "Turning an idea into hypotheses, a pilot and a stop condition"
+      },
+      {
+       "id": "Z8FY7T51scQ",
+       "n": "S.4",
+       "title": "Writing papers: structure, figures, claims and evidence"
+      },
+      {
+       "id": "Z2ojUz4tHj4",
+       "n": "S.5",
+       "title": "Reviewing and rebuttals"
+      },
+      {
+       "id": "is6XW_Im8-k",
+       "n": "S.6",
+       "title": "Qualifying exam preparation: oral, closed book"
+      },
+      {
+       "id": "wgMiLPCsdjs",
+       "n": "S.7",
+       "title": "Research plan defence: document and presentation"
+      },
+      {
+       "id": "UKwjiLF716c",
+       "n": "S.8",
+       "title": "Thesis structure and writing"
+      },
+      {
+       "id": "-NoYgD7oXdk",
+       "n": "S.9",
+       "title": "Research ethics, authorship, reproducibility"
+      },
+      {
+       "id": "b6QQ9Xh3JaU",
+       "n": "S.10",
+       "title": "Planning terms and protecting focus"
+      }
+     ]
+    }
+   ],
+   "count": 10
+  }
+ ]
+}

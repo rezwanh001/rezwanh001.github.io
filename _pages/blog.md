@@ -30,6 +30,13 @@ nav_order: 2
     <span class="hub-meta"><i class="fa-solid fa-pen-nib"></i> {{ wm_posts.size }} posts <i class="fa-solid fa-arrow-right"></i></span>
   </a>
 
+  <a class="hub-card" href="{{ '/blog/world-models/#learning-path' | relative_url }}">
+    <span class="hub-icon"><i class="fa-solid fa-graduation-cap"></i></span>
+    <span class="hub-title">Learning Path</span>
+    <span class="hub-desc">From linear algebra to world models and robot teams: {{ site.learning.size }} illustrated parts with interactive figures and the matching short videos from The Brain Prism.</span>
+    <span class="hub-meta"><i class="fa-solid fa-circle-play"></i> {{ site.data.brainprism.total }} videos <i class="fa-solid fa-arrow-right"></i></span>
+  </a>
+
   <a class="hub-card" href="{{ '/blog/exploring/' | relative_url }}">
     <span class="hub-icon"><i class="fa-solid fa-compass"></i></span>
     <span class="hub-title">Exploring</span>

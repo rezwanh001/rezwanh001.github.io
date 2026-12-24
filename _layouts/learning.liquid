@@ -1,0 +1,105 @@
+---
+layout: default
+---
+{% comment %}
+  One part of the Brain Prism learning path. The text lives in _learning/<part>.md,
+  the videos in _data/brainprism.json (refreshed by scripts/fetch_brainprism.py),
+  and the figure in assets/js/learning-viz.js.
+{% endcomment %}
+{% assign part = site.data.brainprism.parts | where: 'code', page.part | first %}
+{% assign all_parts = site.learning | sort: 'part' %}
+{% for p in all_parts %}
+  {% if p.part == page.part %}
+    {% unless forloop.first %}
+      {% assign before = forloop.index0 | minus: 1 %}
+      {% assign prev_part = all_parts[before] %}
+    {% endunless %}
+    {% unless forloop.last %}
+      {% assign next_part = all_parts[forloop.index] %}
+    {% endunless %}
+  {% endif %}
+{% endfor %}
+
+<div class="post learning-part">
+  <div class="blog-backlink">
+    <a href="{{ '/blog/world-models/#learning-path' | relative_url }}">&larr; Learning path</a>
+  </div>
+
+  <header class="post-header">
+    <h1 class="post-title">{{ page.title }}</h1>
+    <p class="post-description">{{ page.description }}</p>
+    <p class="lp-facts">
+      <span><i class="fa-solid fa-circle-play"></i> {{ part.count }} short videos</span>
+      <span><i class="fa-solid fa-layer-group"></i> {{ part.sections | size }} topics</span>
+      <a href="https://www.youtube.com/playlist?list={{ part.playlist }}" target="_blank" rel="noopener"
+        ><i class="fa-brands fa-youtube"></i> Playlist on YouTube</a
+      >
+    </p>
+  </header>
+
+  <article>
+    {{ content }}
+
+    {% if page.viz %}
+      <figure class="lv" data-viz="{{ page.part }}">
+        <h2 class="lv-title" id="interactive">{{ page.viz.title }}</h2>
+        <div class="lv-canvas">
+          <canvas width="760" height="360" role="img" aria-label="{{ page.viz.title | escape }}. {{ page.viz.caption | strip_html | escape }}"></canvas>
+        </div>
+        <div class="lv-controls">
+          <label>
+            <span>{{ page.viz.control }}</span>
+            <input type="range" aria-label="{{ page.viz.control | escape }}">
+          </label>
+          <strong class="lv-value"></strong>
+          <button type="button" class="lv-toggle"></button>
+        </div>
+        <p class="lv-status"></p>
+        <figcaption>{{ page.viz.caption }}</figcaption>
+      </figure>
+    {% endif %}
+
+    <h2 id="videos">The videos, topic by topic</h2>
+    <nav class="lp-topics" aria-label="Topics in this part">
+      {% for s in part.sections %}
+        <a href="#{{ s.code }}"><b>{{ s.code }}</b> {{ s.title }}</a>
+      {% endfor %}
+    </nav>
+
+    {% for s in part.sections %}
+      <section class="lp-section" id="{{ s.code }}">
+        <h3><span class="lp-code">{{ s.code }}</span> {{ s.title }}</h3>
+        {% if page.sections[s.code] %}
+          <p>{{ page.sections[s.code] }}</p>
+        {% endif %}
+        <div class="lp-videos">
+          {% for v in s.videos %}
+            <a class="lp-video" href="https://www.youtube.com/watch?v={{ v.id }}" target="_blank" rel="noopener" data-video="{{ v.id }}">
+              <span class="lp-thumb">
+                <img src="https://i.ytimg.com/vi/{{ v.id }}/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async">
+                <i class="fa-solid fa-play"></i>
+              </span>
+              <span class="lp-name"
+                >{% if v.n %}<b>{{ v.n }}</b>{% endif %}
+                <span>{{ v.title | escape }}</span></span
+              >
+            </a>
+          {% endfor %}
+        </div>
+      </section>
+    {% endfor %}
+
+    <nav class="lp-pager" aria-label="Other parts">
+      {% if prev_part %}
+        <a href="{{ prev_part.url | relative_url }}"><small>&larr; Previous</small>{{ prev_part.title }}</a>
+      {% endif %}
+      {% if next_part %}
+        <a class="lp-next" href="{{ next_part.url | relative_url }}"><small>Next &rarr;</small>{{ next_part.title }}</a>
+      {% endif %}
+    </nav>
+  </article>
+</div>
+
+{% include learning_styles.liquid %}
+<script defer src="{{ '/assets/js/learning-viz.js' | relative_url | bust_file_cache }}"></script>
+<script defer src="{{ '/assets/js/learning-videos.js' | relative_url | bust_file_cache }}"></script>

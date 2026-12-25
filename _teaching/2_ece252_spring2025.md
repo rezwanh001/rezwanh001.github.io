@@ -4,7 +4,7 @@ title: "ECE 252: Systems Programming and Concurrency"
 term: "Spring 2025"
 role: "Teaching Assistant (TA)"
 university: "University of Waterloo"
-enrollment: "120/150"
+enrollment: "210"
 rating: "--.--/5"
 rating_stars: "★★★★☆"
 rating_type: "TA"
@@ -17,7 +17,7 @@ degree: "MASc"
 <div class="card mt-3">
   <div class="p-3">
     <div class="d-flex justify-content-between align-items-center mb-3" style="font-size: 0.95rem;">
-      <div><strong>👥 Enrolled Students:</strong> 120/150</div>
+      <div><strong>👥 Enrolled Students:</strong> 210</div>
       <div>
         <strong>⭐ TA Rating:</strong>
         <span style="color: #f5c518;">★★★★☆</span> (--.--/5)

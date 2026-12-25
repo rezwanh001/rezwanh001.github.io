@@ -4,7 +4,7 @@ title: "ECE 358: Computer Networks"
 term: "Fall 2026"
 role: "Teaching Assistant (TA)"
 university: "University of Waterloo"
-enrollment: "~420"
+enrollment: "430"
 rating: "--.--/5"
 rating_stars: "★★★★★"
 rating_type: "TA"
@@ -17,7 +17,7 @@ degree: "PhD"
 <div class="card mt-3">
   <div class="p-3">
     <div class="d-flex justify-content-between align-items-center mb-3" style="font-size: 0.95rem;">
-      <div><strong>👥 Enrolled Students:</strong> ~420</div>
+      <div><strong>👥 Enrolled Students:</strong> 430</div>
       <div>
         <strong>⭐ TA Rating:</strong>
         <span style="color: #f5c518;">★★★★★</span> (--.--/5)
@@ -52,7 +52,7 @@ degree: "PhD"
     <hr>
 
     <h4><i class="fa-solid fa-chalkboard-user"></i> TA Role</h4>
-    Teaching Assistant for a class of ~420 students — supporting tutorials and labs,
+    Teaching Assistant for a class of 430 students — supporting tutorials and labs,
     grading assignments and exams, and holding office hours.
   </div>
 </div>

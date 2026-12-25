@@ -1377,6 +1377,10 @@ footer.sticky-bottom {
   position: relative;
 }
 
+.pub-chart-bar-thesis {
+  background: linear-gradient(180deg, #fdcb6e, #e17055);
+}
+
 .pub-chart-bar-label {
   position: absolute;
   top: 50%;
@@ -1432,6 +1436,10 @@ footer.sticky-bottom {
 
 .pub-dot-journal {
   background: #00b894;
+}
+
+.pub-dot-thesis {
+  background: #e17055;
 }
 
 .pub-hero-links {

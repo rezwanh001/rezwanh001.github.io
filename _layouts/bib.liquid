@@ -169,6 +169,9 @@
     {% else %}
       {% capture entrytype %}{% endcapture %}
     {% endif %}
+    {%- comment -%} Reset per entry: jekyll-scholar keeps these set, so a missing month showed the previous paper's. {%- endcomment -%}
+    {% assign entrymonth = '' %}
+    {% assign entryyear = '' %}
     {% if entry.month %}
       {% capture entrymonth %}{{ " " }}{{ entry.month | capitalize }}{% endcapture %}
     {% endif %}

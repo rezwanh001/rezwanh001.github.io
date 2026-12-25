@@ -52,6 +52,7 @@ nav_order: 5
   <div class="pub-breakdown-legend">
     <span class="pub-legend-item"><span class="pub-legend-dot pub-dot-conf"></span>Conference</span>
     <span class="pub-legend-item"><span class="pub-legend-dot pub-dot-journal"></span>Journal<span class="pub-journal-icon">&#9733;</span></span>
+    <span class="pub-legend-item"><span class="pub-legend-dot pub-dot-thesis"></span>Thesis</span>
   </div>
 
   <div class="pub-hero-links">
@@ -68,8 +69,12 @@ nav_order: 5
     <h3 class="pub-citation-title"><i class="fas fa-chart-line"></i> Citation Impact</h3>
     {% assign total_citations = 0 %}
     {% assign highly_cited_papers = 0 %}
+    {% assign cited_papers = 0 %}
     {% for pair in site.data.scholar_citations %}
       {% assign total_citations = total_citations | plus: pair[1] %}
+      {% if pair[1] > 0 %}
+        {% assign cited_papers = cited_papers | plus: 1 %}
+      {% endif %}
       {% if pair[1] >= 100 %}
         {% assign highly_cited_papers = highly_cited_papers | plus: 1 %}
       {% endif %}
@@ -82,9 +87,9 @@ nav_order: 5
         <span class="pub-citation-since">Across publications listed on this page</span>
       </div>
       <div class="pub-citation-card">
-        <span class="pub-citation-value">{{ site.data.scholar_citations | size }}</span>
+        <span class="pub-citation-value">{{ cited_papers }}</span>
         <span class="pub-citation-label">Cited Papers</span>
-        <span class="pub-citation-since">Papers with citation data available</span>
+        <span class="pub-citation-since">Papers with at least one citation</span>
       </div>
       <div class="pub-citation-card pub-citation-card-highlight">
         <span class="pub-citation-value">{{ highly_cited_papers }}</span>
@@ -127,11 +132,13 @@ document.addEventListener('DOMContentLoaded', function() {
 
   // Count conference vs journal + build yearly data
   var confCount = 0, journalCount = 0;
-  var yearData = {}; // { year: { conf: N, journal: N } }
+  var yearData = {}; // { year: { conf: N, journal: N, thesis: N } }
   items.forEach(function(li) {
     var periodical = li.querySelector('.periodical');
     var isConf = false, isJournal = false;
-    if (periodical) {
+    var abbr = li.querySelector('.abbr');
+    var isThesis = !!abbr && /thesis/i.test(abbr.textContent);
+    if (periodical && !isThesis) {
       var text = periodical.textContent.trim();
       if (text.match(/^In\s/i)) { confCount++; isConf = true; }
       else if (text.length > 0) { journalCount++; isJournal = true; }
@@ -149,9 +156,10 @@ document.addEventListener('DOMContentLoaded', function() {
       if (all) y = all[all.length - 1];
     }
     if (y) {
-      if (!yearData[y]) yearData[y] = { conf: 0, journal: 0 };
+      if (!yearData[y]) yearData[y] = { conf: 0, journal: 0, thesis: 0 };
       if (isConf) yearData[y].conf++;
       if (isJournal) yearData[y].journal++;
+      if (isThesis) yearData[y].thesis++;
     }
   });
   var confEl = document.getElementById('pub-conf-count');
@@ -171,8 +179,8 @@ document.addEventListener('DOMContentLoaded', function() {
       }
       // Equal contribution: annotation contains "Equal contribution" and user name is in author list
       else {
-        var annotation = li.querySelector('.annotation');
-        if (annotation && annotation.textContent.indexOf('Equal contribution') !== -1) {
+        var annotation = authorDiv.querySelector('[data-content]');
+        if (annotation && annotation.getAttribute('data-content').indexOf('Equal contribution') !== -1) {
           // Check if user's highlighted name (<em>) appears in authors
           if (authorDiv.querySelector('em')) {
             firstAuthor++;
@@ -195,18 +203,22 @@ document.addEventListener('DOMContentLoaded', function() {
     var years = Object.keys(yearData).sort();
     var maxCount = 0;
     years.forEach(function(y) {
-      var t = yearData[y].conf + yearData[y].journal;
+      var t = yearData[y].conf + yearData[y].journal + yearData[y].thesis;
       if (t > maxCount) maxCount = t;
     });
 
     var chartHTML = '<div class="pub-chart-bars">';
     years.forEach(function(y) {
-      var total = yearData[y].conf + yearData[y].journal;
+      var total = yearData[y].conf + yearData[y].journal + yearData[y].thesis;
       var confPct = maxCount > 0 ? (yearData[y].conf / maxCount) * 100 : 0;
       var journalPct = maxCount > 0 ? (yearData[y].journal / maxCount) * 100 : 0;
+      var thesisPct = maxCount > 0 ? (yearData[y].thesis / maxCount) * 100 : 0;
       chartHTML += '<div class="pub-chart-col">';
       chartHTML += '<span class="pub-chart-count">' + total + '</span>';
       chartHTML += '<div class="pub-chart-bar-wrapper">';
+      if (yearData[y].thesis > 0) {
+        chartHTML += '<div class="pub-chart-bar pub-chart-bar-thesis" style="height:' + thesisPct + '%" title="' + yearData[y].thesis + ' thesis"></div>';
+      }
       if (yearData[y].journal > 0) {
         chartHTML += '<div class="pub-chart-bar pub-chart-bar-journal" style="height:' + journalPct + '%" title="' + yearData[y].journal + ' journal paper' + (yearData[y].journal > 1 ? 's' : '') + '"><span class="pub-chart-bar-label">&#9733;</span></div>';
       }

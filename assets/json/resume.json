@@ -184,25 +184,25 @@
   "publications": [
     {
       "name": "Towards Robust Reinforcement Learning for Small-Scale Language Model Agents",
-      "publisher": "In the Proceedings of  2026 IEEE International Conference on Systems, Man, and Cybernetics (SMC)",
-      "releaseDate": "2026-07-27",
-      "url": "https://arxiv.org/abs/2607.25091"
+      "publisher": "2026 IEEE International Conference on Systems, Man, and Cybernetics (SMC)",
+      "releaseDate": "2026-10-04",
+      "url": "https://ieeexplore.ieee.org/abstract/document/11788461"
     },
     {
       "name": "CAST: Channel-Aware Spatial Transfer Learning with Pseudo-Image Radar for Sign Language Recognition",
-      "publisher": "In the Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2026",
+      "publisher": "In the Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) Workshops, 2026",
       "releaseDate": "2026-05-09",
       "url": "https://openaccess.thecvf.com/content/CVPR2026W/MSLR/html/Shujon_CAST_Channel-Aware_Spatial_Transfer_Learning_with_Pseudo-Image_Radar_for_Sign_CVPRW_2026_paper.html"
     },
     {
       "name": "A Signer-Invariant Conformer and Multi-Scale Fusion Transformer for Continuous Sign Language Recognition",
-      "publisher": "In Proceedings of the IEEE/CVF International Conference on Computer Vision (ICCV), 2025",
+      "publisher": "In Proceedings of the IEEE/CVF International Conference on Computer Vision (ICCV) Workshops, 2025",
       "releaseDate": "2025-10-19",
       "url": "https://openaccess.thecvf.com/content/ICCV2025W/MSLR/html/Haque_A_Signer-Invariant_Conformer_and_Multi-Scale_Fusion_Transformer_for_Continuous_Sign_ICCVW_2025_paper.html"
     },
     {
       "name": "FusionEnsemble-Net: An Attention-Based Ensemble of Spatiotemporal Networks for Multimodal Sign Language Recognition",
-      "publisher": "In Proceedings of the IEEE/CVF International Conference on Computer Vision (ICCV), 2025",
+      "publisher": "In Proceedings of the IEEE/CVF International Conference on Computer Vision (ICCV) Workshops, 2025",
       "releaseDate": "2025-10-19",
       "url": "https://openaccess.thecvf.com/content/ICCV2025W/MSLR/html/Islam_FusionEnsemble-Net_An_Attention-Based_Ensemble_of_Spatiotemporal_Networks_for_Multimodal_Sign_ICCVW_2025_paper.html"
     },
@@ -221,11 +221,11 @@
     {
       "name": "GNN-ViTCap: GNN-Enhanced Multiple Instance Learning with Vision Transformers for Whole Slide Image Classification and Captioning",
       "publisher": "2025 International Joint Conference on Neural Networks (IJCNN)",
-      "releaseDate": "2025-11-14",
+      "releaseDate": "2025-06-30",
       "url": "https://ieeexplore.ieee.org/document/11228324"
     },
     {
-      "name": "Badlad: A large multi-domain bengali document layout analysis dataset",
+      "name": "BaDLAD: A Large Multi-Domain Bengali Document Layout Analysis Dataset",
       "publisher": "ICDAR 2023 | Springer",
       "releaseDate": "2023-08-19",
       "url": "https://link.springer.com/chapter/10.1007/978-3-031-41676-7_19"
@@ -244,20 +244,20 @@
     },
     {
       "name": "Breast cancer prediction: a comparative study using machine learning techniques",
-      "publisher": "Springer Nature Computer Science",
-      "releaseDate": "2022-09-01",
+      "publisher": "SN Computer Science, Springer Nature",
+      "releaseDate": "2020-09-01",
       "url": "https://link.springer.com/article/10.1007/s42979-020-00305-w"
     },
     {
       "name": "Performance evaluation of random forests and artificial neural networks for the classification of liver disorder",
       "publisher": "IC4ME2 2018 | IEEE Conference",
-      "releaseDate": "2018-10-20",
+      "releaseDate": "2018-02-08",
       "url": "https://ieeexplore.ieee.org/abstract/document/8465658"
     },
     {
       "name": "Prediction of breast cancer using support vector machine and K-Nearest neighbors",
       "publisher": "R10-HTC 2017 | IEEE Conference",
-      "releaseDate": "2017-02-12",
+      "releaseDate": "2017-12-21",
       "url": "https://ieeexplore.ieee.org/abstract/document/8288944"
     }
   ],

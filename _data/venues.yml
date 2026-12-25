@@ -1,4 +1,16 @@
 # ── User's Venues ──────────────────────────────────────────────────
+"IEEE SMC 2026":
+  url: https://www.ieeesmc2026.org/
+  color: "#0369A1"
+
+"CVPR 2026":
+  url: https://cvpr.thecvf.com/Conferences/2026
+  color: "#9D174D"
+
+"LREC 2026":
+  url: https://lrec2026.info/
+  color: "#B45309"
+
 "ICCV 2025":
   url: https://iccv2025.thecvf.com/
   color: "#6B21A8"

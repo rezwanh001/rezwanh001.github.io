@@ -2,7 +2,7 @@
 #  Repositories page data  (/repositories/)
 #  Native cards render from the baked metadata below — no dependency
 #  on github-readme-stats. Re-bake with: python scripts/fetch_github.py
-#  Last refreshed: 2026-12-24
+#  Last refreshed: 2026-12-25
 # =======================================================================
 
 github_users:
@@ -43,7 +43,7 @@ github_repos:
     unique sentences by 18 signers.
   language: Python
   lang_color: '#3572A5'
-  stars: 15
+  stars: 14
   forks: 3
   homepage: https://arxiv.org/abs/2508.09372
 - repo: rezwanh001/Large-Scale-Multimodal-Depression-Detection

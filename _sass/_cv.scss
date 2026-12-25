@@ -252,7 +252,8 @@ td.list-group-link {
 
 /* ── Location text ── */
 p.location {
-  font-size: 0.72rem;
+  font-size: 0.68rem;
+  letter-spacing: -0.2px;
   white-space: nowrap;
   color: var(--global-text-color-light);
 }

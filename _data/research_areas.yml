@@ -1,0 +1,21 @@
+# Cards on the homepage. A link to /publications/#words opens the list filtered by those words.
+- title: World Models & Embodied AI
+  icon: fa-solid fa-robot
+  text: Agents that share what they see, predict what comes next and act together.
+  link: /blog/world-models/
+  action: Read the series
+- title: Language Model Agents
+  icon: fa-solid fa-diagram-project
+  text: Reinforcement learning that keeps small language models robust as agents.
+  link: /publications/#haque2026towards
+  action: See the paper
+- title: Sign Language Recognition
+  icon: fa-solid fa-hands
+  text: Continuous signing from pose, video and radar, for signers never seen before.
+  link: /publications/#sign%20language
+  action: See the papers
+- title: Multimodal Mental Health
+  icon: fa-solid fa-heart-pulse
+  text: Depression detection from the voice and face in social media videos.
+  link: /publications/#depression
+  action: See the papers

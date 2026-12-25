@@ -4,6 +4,7 @@ permalink: /teaching/
 title: teaching
 nav: true
 nav_order: 7
+seo_description: Courses Md Rezwanul Haque has taught as a teaching assistant and lab instructor at the University of Waterloo.
 ---
 
 <h3 style="margin-bottom: 0.25rem;"><i class="fa-solid fa-graduation-cap"></i> University of Waterloo</h3>
@@ -41,10 +42,12 @@ nav_order: 7
       </div>
       <div class="timeline-meta">
         <span class="timeline-stat">👥 <strong>{{ course.enrollment }}</strong> students</span>
+        {% unless course.rating contains '--' %}
         <span class="timeline-stat">
           <span class="timeline-stars">{{ course.rating_stars }}</span>
           <span>{{ course.rating_type }}: {{ course.rating }}</span>
         </span>
+        {% endunless %}
         <a href="{{ course.url | relative_url }}" class="timeline-arrow-link" style="color: {{ course.color }};">
           View Details <i class="fa-solid fa-arrow-right"></i>
         </a>
@@ -100,10 +103,12 @@ nav_order: 7
       </div>
       <div class="timeline-meta">
         <span class="timeline-stat">👥 <strong>{{ course.enrollment }}</strong> students</span>
+        {% unless course.rating contains '--' %}
         <span class="timeline-stat">
           <span class="timeline-stars">{{ course.rating_stars }}</span>
           <span>{{ course.rating_type }}: {{ course.rating }}</span>
         </span>
+        {% endunless %}
         <a href="{{ course.url | relative_url }}" class="timeline-arrow-link" style="color: {{ course.color }};">
           View Details <i class="fa-solid fa-arrow-right"></i>
         </a>

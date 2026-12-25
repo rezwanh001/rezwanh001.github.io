@@ -2,7 +2,7 @@
 layout: default
 ---
 <div class="post">
-  <header class="post-header about-header-row">
+  <div class="post-header about-header-row">
     {% if page.profile and page.profile.image %}
       <div class="about-header-image">
         {% assign profile_image_path = page.profile.image | prepend: 'assets/img/' %}
@@ -13,7 +13,7 @@ layout: default
         {% endif %}
         {% capture sizes %}(min-width: {{site.max_width}}) 180px, (min-width: 576px) 180px, 160px{% endcapture %}
         {%
-          include figure.liquid loading="eager" path=profile_image_path class=profile_image_class sizes=sizes alt=page.profile.image
+          include figure.liquid loading="eager" path=profile_image_path class=profile_image_class sizes=sizes alt="Portrait of Md Rezwanul Haque"
           cache_bust=true
         %}
       </div>
@@ -62,10 +62,30 @@ layout: default
         </div>
       {% endif %}
     </div>
-  </header>
+  </div>
 
   <article>
     <div class="clearfix">{{ content }}</div>
+
+    <!-- Research areas -->
+    {% if page.research_areas %}
+      <div class="about-section about-research-section">
+        <div class="about-section-header">
+          <i class="fas fa-flask"></i>
+          <h2>Research Areas</h2>
+        </div>
+        <div class="research-grid">
+          {% for area in site.data.research_areas %}
+            <a class="research-card" href="{{ area.link | relative_url }}">
+              <span class="research-icon"><i class="{{ area.icon }}" aria-hidden="true"></i></span>
+              <span class="research-title">{{ area.title }}</span>
+              <span class="research-text">{{ area.text }}</span>
+              <span class="research-action">{{ area.action }} <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
+            </a>
+          {% endfor %}
+        </div>
+      </div>
+    {% endif %}
 
     <!-- News -->
     {% if page.news and site.announcements.enabled %}

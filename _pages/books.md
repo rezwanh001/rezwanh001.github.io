@@ -1410,7 +1410,7 @@ mark.search-highlight {
             <!-- Cover -->
             <div class="book-cover">
               <button type="button" class="cover-zoom-trigger" data-cover-title="{{ book.title | escape }}" data-cover-src="{{ book.image | relative_url }}" onclick="openCoverFromButton(this)" aria-label="View {{ book.title | escape }} cover">
-                <img src="{{ book.image | relative_url }}" loading="lazy" alt="{{ book.title }} cover">
+                <img src="{{ book.image | thumb | relative_url }}" loading="lazy" alt="{{ book.title }} cover">
               </button>
               <div class="cover-overlay"></div>
               <div class="cover-rating">

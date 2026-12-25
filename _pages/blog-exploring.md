@@ -10,11 +10,6 @@ nav: false
 
 <!-- ═══════════════════════════ Exploring ═══════════════════════════ -->
 <section id="exploring" class="blog-section">
-  <h2 class="blog-section-title"><i class="fa-solid fa-compass"></i> Exploring</h2>
-  <p class="blog-section-sub">
-    A visual log — images, demos, and short videos from experiments and things worth sharing.
-  </p>
-
   {% assign exp_locs = "niagara,quebec" | split: "," %}
   <div class="exp-gallery">
     {% for loc in exp_locs %}
@@ -56,7 +51,7 @@ nav: false
                 </button>
               {% elsif ext == '.jpg' or ext == '.jpeg' or ext == '.png' or ext == '.webp' %}
                 <button type="button" class="exp-thumb" data-type="image" data-src="{{ f.path | relative_url }}" onclick="openExp(this)" aria-label="View {{ loc_name }} photo">
-                  <img class="exp-media" src="{{ f.path | relative_url }}" loading="lazy" alt="{{ loc_name }} — photo">
+                  <img class="exp-media" src="{{ f.path | thumb | relative_url }}" loading="lazy" alt="{{ loc_name }} — photo">
                 </button>
               {% endif %}
             {% endfor %}

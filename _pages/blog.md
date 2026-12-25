@@ -2,14 +2,10 @@
 layout: page
 permalink: /blog/
 title: blogs
-description: Longer-form threads — a daily reading collection, deep-dives on world models, and a visual log of places I have explored.
+description: The threads I return to — a daily reading collection, deep-dives on the ideas I work on, and a visual log of places I have explored.
 nav: true
 nav_order: 2
 ---
-
-<div class="blogs-intro">
-  This is where I keep the threads I return to: a daily-reading collection, technical deep-dives on the ideas I work on, and a visual log of places and experiments. Pick a thread below.
-</div>
 
 {% assign wm_posts = site.posts | where_exp: "post", "post.tags contains 'world-models'" %}
 {% assign amal_pages = site.static_files | where_exp: "f", "f.path contains '/assets/img/daily-amal/'" %}

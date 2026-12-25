@@ -18,10 +18,6 @@ degree: "MASc"
   <div class="p-3">
     <div class="d-flex justify-content-between align-items-center mb-3" style="font-size: 0.95rem;">
       <div><strong>👥 Enrolled Students:</strong> 210</div>
-      <div>
-        <strong>⭐ TA Rating:</strong>
-        <span style="color: #f5c518;">★★★★☆</span> (--.--/5)
-      </div>
     </div>
 
     <h4><i class="fa-solid fa-link"></i> Course Description</h4>

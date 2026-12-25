@@ -10,10 +10,7 @@ nav: false
 
 <!-- ═══════════════════════════ World Models ═══════════════════════════ -->
 <section id="world-models" class="blog-section">
-  <h2 class="blog-section-title"><i class="fa-solid fa-globe"></i> World Models</h2>
-  <p class="blog-section-sub">
-    Notes and deep-dives on world models — learned simulators, predictive representations, and visual cognition for embodied agents.
-  </p>
+  <h2 class="blog-section-title"><i class="fa-solid fa-globe"></i> The Series</h2>
 
   {% assign wm_all = site.posts | where_exp: "post", "post.tags contains 'world-models'" | sort: "date" %}
   {% assign wm_parts = wm_all | where_exp: "post", "post.wm_resource != true" %}

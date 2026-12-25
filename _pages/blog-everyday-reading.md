@@ -8,9 +8,11 @@ nav: false
 
 <div class="blog-backlink"><a href="{{ '/blog/' | relative_url }}">&larr; All blogs</a></div>
 
+<!-- The Arabic is set in Amiri (see .amal-ar in _includes/blog_styles.liquid) -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&display=swap">
+
 <!-- ═══════════════════════════ Everyday Reading ═══════════════════════════ -->
 <section id="everyday-reading" class="blog-section">
-  <h2 class="blog-section-title"><i class="fa-solid fa-book-open"></i> Everyday Reading</h2>
   <p class="blog-section-sub">
     A personal <em>daily amal</em> — short surahs, the Names of Allah, and du'as I like to keep close. Presented with Arabic, transliteration, and meaning; the authentic scanned source pages are gathered at the end.
   </p>
@@ -214,7 +216,7 @@ nav: false
       <div class="exp-grid amal-pages" data-location="daily-amal">
         {% for f in amal_files %}
           <button type="button" class="exp-thumb" data-type="image" data-src="{{ f.path | relative_url }}" onclick="openExp(this)" aria-label="Daily Amal source page {{ forloop.index }}">
-            <img class="exp-media" src="{{ f.path | relative_url }}" loading="lazy" alt="Daily Amal — source page {{ forloop.index }}">
+            <img class="exp-media" src="{{ f.path | thumb | relative_url }}" loading="lazy" alt="Daily Amal — source page {{ forloop.index }}">
           </button>
         {% endfor %}
       </div>

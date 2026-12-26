@@ -2,7 +2,7 @@
 #  Repositories page data  (/repositories/)
 #  Native cards render from the baked metadata below — no dependency
 #  on github-readme-stats. Re-bake with: python scripts/fetch_github.py
-#  Last refreshed: 2026-12-25
+#  Last refreshed: 2026-12-26
 # =======================================================================
 
 github_users:
@@ -16,7 +16,7 @@ github_user:
   avatar: /assets/img/github_avatar.jpg
   html_url: https://github.com/rezwanh001
   public_repos: 54
-  followers: 110
+  followers: 111
   following: 238
 github_repos:
 - repo: rezwanh001/SLM-RL-Agents

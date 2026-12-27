@@ -61,6 +61,19 @@ layout: default
         </a>
       {% endfor %}
     </div>
+    {% assign org = site.data.repositories.github_org %}
+    {% assign tool = site.data.repositories.org_repos | first %}
+    {% if org and tool %}
+      <div class="lab-tool">
+        <img src="{{ org.avatar | relative_url }}" alt="" width="56" height="56" loading="lazy">
+        <div class="lab-tool-body">
+          <a class="lab-tool-name" href="https://github.com/{{ tool.repo }}">{{ tool.name }}</a>
+          {% if tool.release %}<span class="lab-tool-tag">{{ tool.release }}</span>{% endif %}
+          <p>{{ tool.description }}</p>
+        </div>
+        <a class="lab-tool-org" href="{{ org.html_url }}"><i class="fa-brands fa-github" aria-hidden="true"></i> Lab on GitHub</a>
+      </div>
+    {% endif %}
   </section>
 
   <!-- News and posts -->

@@ -672,9 +672,71 @@
     border-radius: 18px;
   }
   .repo-card-desc {
-    -webkit-line-clamp: 3;
+    -webkit-line-clamp: 4;
     font-size: 0.9rem;
     opacity: 0.9;
+  }
+}
+
+.repo-profiles .repo-card-user {
+  height: 100%;
+}
+.repo-card-org .repo-user-avatar {
+  border-radius: 18px;
+  border-color: #7d2030;
+  box-shadow: 0 0 0 4px rgba(125, 32, 48, 0.15);
+}
+
+// ── Homepage: the lab's newest tool ──
+.lab-tool {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 1rem;
+  padding: 1rem 1.2rem;
+  border: 1px solid var(--global-divider-color);
+  border-radius: 18px;
+  background: var(--global-card-bg-color);
+
+  img {
+    flex-shrink: 0;
+    border-radius: 14px;
+  }
+  p {
+    margin: 0.2rem 0 0;
+    font-size: 0.9rem;
+    line-height: 1.5;
+  }
+}
+.lab-tool-body {
+  flex: 1;
+  min-width: 0;
+}
+.lab-tool-name {
+  margin-right: 0.4rem;
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+.lab-tool-tag {
+  display: inline-block;
+  padding: 0.1rem 0.5rem;
+  border: 1px solid var(--global-divider-color);
+  border-radius: 999px;
+  font-size: 0.75rem;
+  white-space: nowrap;
+}
+.lab-tool-org {
+  flex-shrink: 0;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+@media (max-width: 599.98px) {
+  .lab-tool {
+    flex-wrap: wrap;
+    align-items: flex-start;
+  }
+  .lab-tool-body {
+    flex-basis: calc(100% - 72px);
   }
 }
 

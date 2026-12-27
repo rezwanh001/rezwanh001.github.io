@@ -14,7 +14,7 @@ Usage:
     GITHUB_TOKEN=<token> python scripts/fetch_github.py   # higher rate limit
 
 The script reads the existing `github_users` and the `repo:` slugs under
-`github_repos`, fetches fresh metadata, and writes the file back. Curated
+`github_repos` and `org_repos`, plus the lab's `github_org`, fetches fresh metadata, and writes the file back. Curated
 descriptions are preserved; empty ones are filled from the API.
 """
 
@@ -79,8 +79,19 @@ def main():
     gu["followers"] = u["followers"]
     gu["following"] = u["following"]
 
-    # --- Repositories ---
-    for entry in data.get("github_repos", []):
+    # --- Lab organization ---
+    org = data.get("github_org")
+    if org:
+        try:
+            o = get(f"/users/{org['login']}")
+            org["html_url"] = o["html_url"]
+            org["public_repos"] = o["public_repos"]
+            org["followers"] = o["followers"]
+        except requests.RequestException as e:
+            print(f"  ! skip organization: {e}", file=sys.stderr)
+
+    # --- Repositories (papers, then the lab's tools) ---
+    for entry in data.get("github_repos", []) + data.get("org_repos", []):
         slug = entry["repo"]
         try:
             r = get(f"/repos/{slug}")
@@ -97,6 +108,11 @@ def main():
         entry["stars"] = r.get("stargazers_count", 0)
         entry["forks"] = r.get("forks_count", 0)
         entry["homepage"] = r.get("homepage") or None
+        if "release" in entry:
+            try:
+                entry["release"] = get(f"/repos/{slug}/releases/latest")["tag_name"]
+            except requests.RequestException:
+                pass  # keep the last known version
         print(f"  {slug}: ★{entry['stars']} ⑂{entry['forks']}")
 
     if data == before:

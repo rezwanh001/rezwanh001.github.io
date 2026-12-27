@@ -4,11 +4,11 @@
   no dependency on github-readme-stats. Counts refresh live in the
   browser and fall back to the baked values.
 {% endcomment %}
-{% assign u = site.data.repositories.github_user %}
+{% assign u = include.user | default: site.data.repositories.github_user %}
 
 <div class="repo repo-user">
   <a
-    class="repo-card repo-card-user"
+    class="repo-card repo-card-user{% if include.org %} repo-card-org{% endif %}"
     href="{{ u.html_url }}"
     target="_blank"
     rel="noopener"
@@ -21,8 +21,8 @@
       {% if u.bio %}<p class="repo-user-bio">{{ u.bio }}</p>{% endif %}
       <div class="repo-user-stats">
         <span data-stat="repos"><strong class="repo-card-num">{{ u.public_repos }}</strong> repositories</span>
-        <span data-stat="followers"><strong class="repo-card-num">{{ u.followers }}</strong> followers</span>
-        <span data-stat="following"><strong class="repo-card-num">{{ u.following }}</strong> following</span>
+        {% unless include.org %}<span data-stat="followers"><strong class="repo-card-num">{{ u.followers }}</strong> followers</span>{% endunless %}
+        {% if u.following %}<span data-stat="following"><strong class="repo-card-num">{{ u.following }}</strong> following</span>{% endif %}
       </div>
     </div>
   </a>

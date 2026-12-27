@@ -42,6 +42,9 @@
       <span class="repo-card-stat" data-stat="forks" title="Forks">
         <i class="fa-solid fa-code-branch"></i> <span class="repo-card-num">{{ r.forks | default: 0 }}</span>
       </span>
+      {% if r.release %}
+      <span class="repo-card-stat" title="Latest release"><i class="fa-solid fa-tag"></i> {{ r.release }}</span>
+      {% endif %}
       {% if r.homepage %}
       <span class="repo-card-link" title="Project page / paper">
         <i class="fa-solid fa-arrow-up-right-from-square"></i>

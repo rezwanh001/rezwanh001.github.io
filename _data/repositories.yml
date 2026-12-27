@@ -15,7 +15,7 @@ github_user:
     Agents.
   avatar: /assets/img/github_avatar.jpg
   html_url: https://github.com/rezwanh001
-  public_repos: 54
+  public_repos: 55
   followers: 111
   following: 238
 github_repos:
@@ -62,3 +62,23 @@ github_repos:
   stars: 11
   forks: 2
   homepage: https://arxiv.org/abs/2508.08093
+github_org:
+  login: UW-CPAMI
+  name: CPAMI Lab, University of Waterloo
+  bio: The lab's research code and tools for embodied AI, world models and multimodal learning. I maintain
+    this organization.
+  avatar: /assets/img/cpami_mark.png
+  html_url: https://github.com/UW-CPAMI
+  public_repos: 7
+  followers: 1
+org_repos:
+- repo: UW-CPAMI/research-paper-writing-skill
+  name: research-paper-writing-skill
+  description: An agent skill, prompts and a LaTeX checker for writing and reviewing research papers
+    with Claude, ChatGPT, Gemini and other assistants.
+  language: Python
+  lang_color: '#3572A5'
+  stars: 0
+  forks: 0
+  homepage: null
+  release: v1.0.1

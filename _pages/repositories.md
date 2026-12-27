@@ -16,6 +16,7 @@ nav_order: 6
 </div>
 <div class="hero-links">
   <a class="hero-link" style="--brand: #24292f; --brand-2: #57606a" href="{{ gh.github_user.html_url }}" target="_blank" rel="noopener"><span class="hero-link-icon"><i class="fa-brands fa-github"></i></span>GitHub</a>
+  <a class="hero-link" style="--brand: #7d2030; --brand-2: #a8324a" href="{{ gh.github_org.html_url }}" target="_blank" rel="noopener"><span class="hero-link-icon"><i class="fa-solid fa-people-group"></i></span>UW-CPAMI lab</a>
   <a class="hero-link" style="--brand: #ffd21e; --brand-2: #ff9d00" href="https://huggingface.co/{{ site.huggingface_username }}" target="_blank" rel="noopener"><span class="hero-link-icon hero-link-emoji">🤗</span>Hugging Face</a>
 </div>
 {% endcapture %}
@@ -25,6 +26,8 @@ nav_order: 6
   <div class="term-body">
     <div class="term-cmd"><b>$</b> ls papers/</div>
     {% for r in gh.github_repos %}<div class="term-row"><span>{{ r.name }}</span><span>{{ r.language }}</span><span>★ {{ r.stars | default: 0 }}</span></div>{% endfor %}
+    <div class="term-cmd"><b>$</b> ls uw-cpami/tools/</div>
+    {% for r in gh.org_repos %}<div class="term-row"><span>{{ r.name }}</span><span>{{ r.language }}</span><span>{{ r.release }}</span></div>{% endfor %}
     <div class="term-cmd"><b>$</b><span class="term-caret"></span></div>
   </div>
 </div>
@@ -35,10 +38,9 @@ nav_order: 6
 
 <!-- ═══════════════════════  GitHub Profile  ═══════════════════════ -->
 <div class="repo-section">
-  <div class="repositories d-flex flex-wrap flex-md-row flex-column justify-content-between align-items-center">
-    {% for user in site.data.repositories.github_users %}
-      {% include repository/repo_user.liquid username=user %}
-    {% endfor %}
+  <div class="repo-grid repo-profiles">
+    {% include repository/repo_user.liquid user=gh.github_user %}
+    {% include repository/repo_user.liquid user=gh.github_org org=true %}
   </div>
 </div>
 
@@ -70,21 +72,29 @@ nav_order: 6
 </div>
 {% endif %}
 
+{% if gh.org_repos %}
+
+<!-- ═══════════════════════  Lab tools  ═══════════════════════ -->
+<div class="repo-section">
+  <div class="page-head"><h2>Tools from the lab</h2></div>
+  <div class="repo-grid">
+    {% for repo in gh.org_repos %}
+      {% include repository/repo.liquid repository=repo %}
+    {% endfor %}
+  </div>
+</div>
+{% endif %}
+
 <!-- ═══════════════════════  Stats + Live-Refresh JS  ═══════════════════════ -->
 <!--
   Cards render from baked data (see _data/repositories.yml), so nothing ever
-  appears broken. This script only *enhances* them: it counts the cards for
-  the hero, and opportunistically refreshes star / fork / follower counts from
+  appears broken. This script only *enhances* them: it opportunistically refreshes star / fork / follower counts from
   the public GitHub API. Every network call fails silently — on rate-limit or
   offline the baked numbers simply stay. No third-party image service involved.
 -->
 <script>
 document.addEventListener('DOMContentLoaded', function () {
   var paperCards = document.querySelectorAll('.repo-card[data-repo]');
-
-  // Hero: number of paper repositories shown on this page.
-  var countEl = document.getElementById('repo-total-count');
-  if (countEl) countEl.textContent = paperCards.length;
 
   // Hero: total public repos — live-refresh over the baked fallback.
   var ghCountEl = document.getElementById('repo-github-count');
@@ -94,12 +104,11 @@ document.addEventListener('DOMContentLoaded', function () {
   }
 
   // --- Live refresh: user profile (repos / followers / following) ---
-  var userCard = document.querySelector('.repo-card-user[data-user]');
-  if (userCard) {
+  document.querySelectorAll('.repo-card-user[data-user]').forEach(function (userCard) {
     fetch('https://api.github.com/users/' + userCard.getAttribute('data-user'))
       .then(function (r) { return r.ok ? r.json() : Promise.reject(); })
       .then(function (d) {
-        setNum(ghCountEl, d.public_repos);
+        if (!userCard.classList.contains('repo-card-org')) setNum(ghCountEl, d.public_repos);
         var map = { repos: d.public_repos, followers: d.followers, following: d.following };
         Object.keys(map).forEach(function (k) {
           var span = userCard.querySelector('[data-stat="' + k + '"] .repo-card-num');
@@ -107,7 +116,7 @@ document.addEventListener('DOMContentLoaded', function () {
         });
       })
       .catch(function () { /* keep baked values */ });
-  }
+  });
 
   // --- Live refresh: each repo card (stars / forks) ---
   paperCards.forEach(function (card) {

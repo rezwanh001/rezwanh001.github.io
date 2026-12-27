@@ -1,127 +1,101 @@
 ---
 layout: default
 ---
-<div class="post">
-  <div class="post-header about-header-row">
-    {% if page.profile and page.profile.image %}
-      <div class="about-header-image">
-        {% assign profile_image_path = page.profile.image | prepend: 'assets/img/' %}
-        {% if page.profile.image_circular %}
-          {% assign profile_image_class = 'img-fluid z-depth-1 rounded-circle' %}
-        {% else %}
-          {% assign profile_image_class = 'img-fluid z-depth-1 rounded' %}
-        {% endif %}
-        {% capture sizes %}(min-width: {{site.max_width}}) 180px, (min-width: 576px) 180px, 160px{% endcapture %}
-        {%
-          include figure.liquid loading="eager" path=profile_image_path class=profile_image_class sizes=sizes alt="Portrait of Md Rezwanul Haque"
-          cache_bust=true
-        %}
-      </div>
-    {% endif %}
-    <div class="about-header-info">
-      <h1 class="post-title">
-        {% if site.title == 'blank' %}
-          {{ site.first_name }} {{ site.middle_name }} {{ site.last_name }}
-        {% else %}
-          {{ site.title }}
-        {% endif %}
-      </h1>
-      <p class="desc">{{ page.subtitle }}</p>
-      {% if page.social %}
-        <div class="about-header-social">
-          <div class="contact-icons">{% include social.liquid %}</div>
-        </div>
-      {% endif %}
-
-      {% assign scholar_stats = site.data.scholar %}
-      {% assign scholar_citation_map = site.data.scholar_citations %}
-      {% assign highly_cited_papers = 0 %}
-      {% if scholar_citation_map %}
-        {% for citation_entry in scholar_citation_map %}
-          {% if citation_entry[1] >= 100 %}
-            {% assign highly_cited_papers = highly_cited_papers | plus: 1 %}
-          {% endif %}
-        {% endfor %}
-      {% endif %}
-      {% if page.citation and scholar_stats and scholar_stats.citations %}
-        <div class="about-header-citations">
-          <a
-            href="https://scholar.google.com/citations?user={{ site.scholar_userid | default: site.data.socials.scholar_userid }}"
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="Google Scholar citation metrics"
-          >
-            <img
-              src="https://img.shields.io/badge/dynamic/yaml?url=https%3A%2F%2Fraw.githubusercontent.com%2Frezwanh001%2Frezwanh001.github.io%2Fmaster%2F_data%2Fscholar.yml&query=citations.all&label=Google%20Scholar%20Citations&color=4285F4&logo=googlescholar&logoColor=white"
-              alt="Google Scholar Citations: {{ scholar_stats.citations.all }}"
-            >
-          </a>
-          <span class="about-header-citation-summary">
-            h-index {{ scholar_stats.h_index.all }} · i10-index {{ scholar_stats.i10_index.all }} · {{ highly_cited_papers }} papers with 100+ citations
-          </span>
-        </div>
-      {% endif %}
+{% capture full_name %}{{ site.first_name }} {{ site.middle_name }} {{ site.last_name }}{% endcapture %}
+<div class="about">
+  <!-- Header -->
+  <section class="hero">
+    <div class="hero-text">
+      <p class="hero-role">{{ page.role }}</p>
+      <h1 class="hero-name">{{ full_name }}</h1>
+      <p class="hero-tagline">{{ page.tagline }} <span class="hero-emoji" aria-hidden="true">{{ page.tagline_emoji }}</span></p>
+      <p class="hero-affiliation">{{ page.affiliation }}</p>
+      {% include about_links.liquid %}
     </div>
+    <div class="hero-photo">
+      <img src="{{ page.photo | thumb | relative_url }}" alt="Portrait of {{ full_name }}" width="640" height="599">
+      <span><i class="fa-solid fa-location-dot" aria-hidden="true"></i> {{ page.location }}</span>
+    </div>
+  </section>
+
+  <div class="about-bio">{{ content }}</div>
+
+  <!-- Research -->
+  <section class="about-block" id="research">
+    <div class="about-head"><h2>Research</h2><a href="{{ '/publications/' | relative_url }}">All publications <i class="fa-solid fa-arrow-right"></i></a></div>
+    <p class="about-lead">Can a robot still do its job with this image? If not, where should it look next?</p>
+    {% include about_view_demo.liquid %}
+    <div class="research-grid">
+      {% for area in site.data.research_areas.now %}
+        <a class="research-card" href="{{ area.link | relative_url }}">
+          <span class="research-icon"><i class="{{ area.icon }}" aria-hidden="true"></i></span>
+          <span class="research-title">{{ area.title }}</span>
+          <span class="research-text">{{ area.text }}</span>
+          <span class="research-action">{{ area.action }} <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
+        </a>
+      {% endfor %}
+    </div>
+    <div class="research-earlier">
+      <span>Earlier work</span>
+      {% for item in site.data.research_areas.earlier %}
+        <a href="{{ item.link | relative_url }}"><span aria-hidden="true">{{ item.emoji }}</span> {{ item.label }}</a>
+      {% endfor %}
+    </div>
+  </section>
+
+  <!-- Newest papers from the lab -->
+  <section class="about-block" id="cpami">
+    <div class="about-head"><h2>Latest from UW-CPAMI</h2><a href="https://uwaterloo.ca/centre-pattern-analysis-machine-intelligence/">Visit the lab <i class="fa-solid fa-arrow-right"></i></a></div>
+    <div class="lab-grid">
+      {% for paper in site.data.lab_papers limit: page.lab_papers %}
+        {% assign preview = '/assets/img/publication_preview/' | append: paper.preview %}
+        <a class="lab-card" href="{{ '/publications/' | relative_url }}#{{ paper.key }}">
+          <span class="lab-figure">
+            {% if paper.preview != '' %}<img src="{{ preview | thumb | relative_url }}" alt="" loading="lazy">{% endif %}
+            {% if paper.award != '' %}<span class="lab-award">🏆 {{ paper.award }}</span>{% endif %}
+          </span>
+          <span class="lab-body">
+            <span class="lab-venue">{{ paper.venue }}</span>
+            <span class="lab-title">{{ paper.title }}</span>
+          </span>
+        </a>
+      {% endfor %}
+    </div>
+  </section>
+
+  <!-- News and posts -->
+  <div class="about-columns">
+    <section class="about-block" id="news">
+      <div class="about-head"><h2>News</h2><a href="{{ '/news/' | relative_url }}">All news <i class="fa-solid fa-arrow-right"></i></a></div>
+      {% include news.liquid count=page.news_items %}
+    </section>
+    <section class="about-block" id="posts">
+      <div class="about-head"><h2>Writing</h2><a href="{{ '/blog/' | relative_url }}">All blogs <i class="fa-solid fa-arrow-right"></i></a></div>
+      {% include latest_posts.liquid count=page.post_items %}
+    </section>
   </div>
 
-  <article>
-    <div class="clearfix">{{ content }}</div>
+  <!-- Journey -->
+  <section class="about-block" id="journey">
+    <div class="about-head"><h2>Journey</h2><a href="{{ '/cv/' | relative_url }}">Full CV <i class="fa-solid fa-arrow-right"></i></a></div>
+    <ol class="journey">
+      {% for step in site.data.journey %}
+        <li>
+          <span class="journey-years">{{ step.years }}</span>
+          <span class="journey-mark">
+            {% if step.logo %}<img src="{{ '/assets/img/' | append: step.logo | relative_url }}" alt="" width="52" height="52" loading="lazy">{% else %}<i class="{{ step.icon }}" aria-hidden="true"></i>{% endif %}
+          </span>
+          <div>
+            <h3>{{ step.title }}</h3>
+            <p class="journey-place">{{ step.place }}</p>
+            <p>{{ step.text }}</p>
+          </div>
+        </li>
+      {% endfor %}
+    </ol>
+  </section>
 
-    <!-- Research areas -->
-    {% if page.research_areas %}
-      <div class="about-section about-research-section">
-        <div class="about-section-header">
-          <i class="fas fa-flask"></i>
-          <h2>Research Areas</h2>
-        </div>
-        <div class="research-grid">
-          {% for area in site.data.research_areas %}
-            <a class="research-card" href="{{ area.link | relative_url }}">
-              <span class="research-icon"><i class="{{ area.icon }}" aria-hidden="true"></i></span>
-              <span class="research-title">{{ area.title }}</span>
-              <span class="research-text">{{ area.text }}</span>
-              <span class="research-action">{{ area.action }} <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
-            </a>
-          {% endfor %}
-        </div>
-      </div>
-    {% endif %}
-
-    <!-- News -->
-    {% if page.news and site.announcements.enabled %}
-      <div class="about-section about-news-section">
-        <div class="about-section-header">
-          <i class="fas fa-bullhorn"></i>
-          <h2><a href="{{ '/news/' | relative_url }}">News</a></h2>
-        </div>
-        {% include news.liquid limit=true %}
-      </div>
-    {% endif %}
-
-    <!-- Latest posts -->
-    {% if site.latest_posts.enabled %}
-      <div class="about-section about-posts-section">
-        <div class="about-section-header">
-          <i class="fas fa-feather-pointed"></i>
-          <h2><a href="{{ '/blog/' | relative_url }}">Latest Posts</a></h2>
-        </div>
-        {% include latest_posts.liquid %}
-      </div>
-    {% endif %}
-
-    <!-- Selected papers -->
-    {% if page.selected_papers %}
-      <div class="about-section about-pubs-section">
-        <div class="about-section-header">
-          <i class="fas fa-award"></i>
-          <h2><a href="{{ '/publications/' | relative_url }}">Selected Publications</a></h2>
-        </div>
-        {% include selected_papers.liquid %}
-      </div>
-    {% endif %}
-
-    {% if site.newsletter.enabled and site.footer_fixed %}
-      {% include scripts/newsletter.liquid center=true %}
-    {% endif %}
-  </article>
+  <div class="about-visitor-badge">
+    <img src="https://hits.sh/rezwanh001.github.io.svg?style=flat-square&label=visitors&color=007ec6&labelColor=555" alt="visitor count">
+  </div>
 </div>

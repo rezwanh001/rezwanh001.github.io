@@ -1,0 +1,42 @@
+{% comment %} Animated figure of task-aware image quality; the motion is in assets/js/about-view.js {% endcomment %}
+<figure class="view-demo" id="view-demo">
+  <div class="view-demo-bar">
+    <span class="view-demo-label">The robot's task</span>
+    <button type="button" class="view-demo-task is-on" data-task="grab" aria-pressed="true">✋ Grab the handle</button>
+    <button type="button" class="view-demo-task" data-task="read" aria-pressed="false">🔎 Read the label</button>
+  </div>
+  <div class="view-demo-panels">
+    <svg viewBox="0 0 360 250" role="img" aria-label="Seen from above: a robot moves around a mug along an arc. The arc is green where the view is good enough for the task.">
+      <g id="vd-arc"></g>
+      <path id="vd-cone" fill="currentColor" opacity="0.13"></path>
+      <g transform="translate(180 58)">
+        <path d="M-20 -13 q-22 -12 -17 5 q4 12 21 3" fill="none" stroke="#e17055" stroke-width="7" stroke-linecap="round"></path>
+        <circle r="24" fill="#f6b093"></circle><circle r="17" fill="#6d3b2a"></circle>
+        <path d="M6.6 23 A24 24 0 0 0 22.8 7.4" fill="none" stroke="#6c5ce7" stroke-width="6" stroke-linecap="round"></path>
+      </g>
+      <g id="vd-robot">
+        <rect x="-17" y="-13" width="34" height="27" rx="8" class="vd-body"></rect>
+        <circle cx="-7" cy="-1" r="4" fill="#fff"></circle><circle cx="7" cy="-1" r="4" fill="#fff"></circle>
+        <path d="M0 -13 v-7" class="vd-stroke"></path><circle cy="-22" r="3.4" class="vd-body"></circle>
+      </g>
+      <text x="180" y="244" text-anchor="middle" class="vd-cap">From above</text>
+    </svg>
+    <svg viewBox="0 0 360 250" role="img" aria-label="What the robot sees: the mug turns and becomes sharp as the robot reaches a better view.">
+      <defs><filter id="vd-blur" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur id="vd-blur-value" stdDeviation="4"></feGaussianBlur></filter>
+      <clipPath id="vd-clip"><rect x="137" y="62" width="86" height="104" rx="12"></rect></clipPath></defs>
+      <rect x="40" y="16" width="280" height="172" rx="16" class="vd-screen"></rect>
+      <g filter="url(#vd-blur)">
+        <ellipse cx="180" cy="170" rx="66" ry="8" opacity="0.16"></ellipse>
+        <path id="vd-handle" fill="none" stroke="#e17055" stroke-width="12" stroke-linecap="round"></path>
+        <rect x="137" y="62" width="86" height="104" rx="12" fill="#f6b093"></rect>
+        <ellipse cx="180" cy="65" rx="43" ry="9" fill="#6d3b2a"></ellipse>
+        <g clip-path="url(#vd-clip)"><g id="vd-label"><rect x="-24" y="-20" width="48" height="40" rx="5" fill="#6c5ce7"></rect><text y="6" text-anchor="middle" fill="#fff" font-size="17" font-weight="700">TEA</text></g></g>
+      </g>
+      <rect x="40" y="203" width="280" height="9" rx="4.5" class="vd-track"></rect><rect id="vd-fill" x="40" y="203" width="40" height="9" rx="4.5"></rect>
+      <text id="vd-status" x="180" y="236" text-anchor="middle" class="vd-status">Not enough to act. Moving.</text>
+    </svg>
+  </div>
+  <label class="view-demo-slider">Move the robot yourself <input type="range" id="vd-range" min="-75" max="75" value="70" aria-label="Robot position"></label>
+  <figcaption>The same picture can be good for one task and useless for another. This is a drawing of the idea, not a result.</figcaption>
+</figure>
+<script defer src="{{ '/assets/js/about-view.js' | relative_url | bust_file_cache }}"></script>

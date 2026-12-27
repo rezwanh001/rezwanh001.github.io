@@ -1,0 +1,29 @@
+# The timeline on the homepage, newest first. "logo" is a file in assets/img, "icon" a Font Awesome icon.
+- years: 2026 – now
+  logo: uw_logo.svg
+  title: PhD, Electrical and Computer Engineering
+  place: University of Waterloo
+  text: >
+    Embodied agents that judge what they see and act on it, with
+    <a href="https://uwaterloo.ca/scholar/karray">Prof. Fakhri Karray</a> and
+    <a href="https://ece.uwaterloo.ca/~z70wang/">Prof. Zhou Wang</a>.
+- years: 2024 – 2026
+  logo: uw_logo.svg
+  title: MASc, Electrical and Computer Engineering
+  place: CPAMI Lab, University of Waterloo
+  text: >
+    <a href="https://hdl.handle.net/10012/23069">Thesis</a> on audio-visual depression screening, with
+    <a href="https://uwaterloo.ca/scholar/karray">Prof. Fakhri Karray</a> and
+    <a href="https://uwaterloo.ca/electrical-computer-engineering/profile/p4ho">Prof. Pin-Han Ho</a>.
+    Along the way: papers at ICCV, IEEE SMC and IJCNN, and the
+    <a href="/publications/#haque2025signer">ICCV 2025 Best Poster Award</a>.
+- years: 2021 – 2024
+  icon: fa-solid fa-laptop-code
+  title: Machine Learning Engineer and Consultant
+  place: Industry
+  text: Built and deployed deep learning systems for real products, including OCR services.
+- years: 2014 – 2019
+  icon: fa-solid fa-graduation-cap
+  title: BSc, Computer Science and Engineering
+  place: Khulna University of Engineering & Technology (KUET), Bangladesh
+  text: First research papers, in computer vision and healthcare.

@@ -1,0 +1,15 @@
+{% comment %} Profile buttons on the homepage: every id comes from _config.yml, an empty id shows no button {% endcomment %}
+<nav class="hero-links" aria-label="Profiles">
+  <a class="hero-link" style="--brand: #b509ac; --brand-2: #6c5ce7" href="{{ '/cv/' | relative_url }}"><span class="hero-link-icon"><i class="fa-solid fa-file-lines"></i></span>CV</a>
+  {% if site.email %}<a class="hero-link" style="--brand: #ea4335; --brand-2: #fb8c00" href="mailto:{{ site.email | encode_email }}"><span class="hero-link-icon"><i class="fa-solid fa-envelope"></i></span>Email</a>{% endif %}
+  {% if site.scholar_userid %}<a class="hero-link" style="--brand: #4285f4; --brand-2: #1a5fd0" href="https://scholar.google.com/citations?user={{ site.scholar_userid }}"><span class="hero-link-icon"><i class="ai ai-google-scholar"></i></span>Scholar</a>{% endif %}
+  {% if site.github_username %}<a class="hero-link" style="--brand: #24292f; --brand-2: #57606a" href="https://github.com/{{ site.github_username }}"><span class="hero-link-icon"><i class="fa-brands fa-github"></i></span>GitHub</a>{% endif %}
+  {% if site.huggingface_username %}<a class="hero-link" style="--brand: #ffd21e; --brand-2: #ff9d00" href="https://huggingface.co/{{ site.huggingface_username }}"><span class="hero-link-icon hero-link-emoji">🤗</span>Hugging Face</a>{% endif %}
+  {% if site.linkedin_username %}<a class="hero-link" style="--brand: #0a66c2; --brand-2: #2f8ff0" href="https://www.linkedin.com/in/{{ site.linkedin_username }}"><span class="hero-link-icon"><i class="fa-brands fa-linkedin-in"></i></span>LinkedIn</a>{% endif %}
+  {% if site.x_username %}<a class="hero-link" style="--brand: #0f1419; --brand-2: #536471" href="https://x.com/{{ site.x_username }}"><span class="hero-link-icon"><i class="fa-brands fa-x-twitter"></i></span>X</a>{% endif %}
+  {% if site.orcid_id %}<a class="hero-link" style="--brand: #7fa81c; --brand-2: #a6ce39" href="https://orcid.org/{{ site.orcid_id }}"><span class="hero-link-icon"><i class="ai ai-orcid"></i></span>ORCID</a>{% endif %}
+  {% if site.research_gate_profile %}<a class="hero-link" style="--brand: #00a99b; --brand-2: #00ccbb" href="https://www.researchgate.net/profile/{{ site.research_gate_profile }}/"><span class="hero-link-icon"><i class="ai ai-researchgate"></i></span>ResearchGate</a>{% endif %}
+  {% if site.kaggle_id %}<a class="hero-link" style="--brand: #0f9bd7; --brand-2: #20beff" href="https://www.kaggle.com/{{ site.kaggle_id }}"><span class="hero-link-icon"><i class="fa-brands fa-kaggle"></i></span>Kaggle</a>{% endif %}
+  {% if site.stackoverflow_id %}<a class="hero-link" style="--brand: #e8700d; --brand-2: #f8a03f" href="https://stackoverflow.com/users/{{ site.stackoverflow_id }}"><span class="hero-link-icon"><i class="fa-brands fa-stack-overflow"></i></span>Stack Overflow</a>{% endif %}
+  {% if site.rss_icon %}<a class="hero-link" style="--brand: #ee6c1f; --brand-2: #ffa94d" href="{{ '/feed.xml' | relative_url }}"><span class="hero-link-icon"><i class="fa-solid fa-square-rss"></i></span>RSS</a>{% endif %}
+</nav>

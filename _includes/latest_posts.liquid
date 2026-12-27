@@ -3,12 +3,14 @@
     {% assign latest_posts_size = site.posts | size %}
     <div
       class="posts-list"
-      {% if site.latest_posts.scrollable and latest_posts_size > 3 %}
+      {% if include.count == nil and site.latest_posts.scrollable and latest_posts_size > 3 %}
         style="max-height: 420px; overflow-y: auto;"
       {% endif %}
     >
       {% assign latest_posts = site.posts %}
-      {% if site.latest_posts.limit %}
+      {% if include.count %}
+        {% assign latest_posts_limit = include.count %}
+      {% elsif site.latest_posts.limit %}
         {% assign latest_posts_limit = site.latest_posts.limit %}
       {% else %}
         {% assign latest_posts_limit = latest_posts_size %}

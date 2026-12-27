@@ -1,21 +1,30 @@
-# Cards on the homepage. A link to /publications/#words opens the list filtered by those words.
-- title: World Models & Embodied AI
-  icon: fa-solid fa-robot
-  text: Agents that share what they see, predict what comes next and act together.
-  link: /blog/world-models/
-  action: Read the series
-- title: Language Model Agents
-  icon: fa-solid fa-diagram-project
-  text: Reinforcement learning that keeps small language models robust as agents.
-  link: /publications/#haque2026towards
-  action: See the paper
-- title: Sign Language Recognition
-  icon: fa-solid fa-hands
-  text: Continuous signing from pose, video and radar, for signers never seen before.
-  link: /publications/#sign%20language
-  action: See the papers
-- title: Multimodal Mental Health
-  icon: fa-solid fa-heart-pulse
-  text: Depression detection from the voice and face in social media videos.
-  link: /publications/#depression
-  action: See the papers
+# The research section on the homepage.
+# "now" is the current PhD direction, "earlier" the published work before it.
+# A link to /publications/#words opens the list filtered by those words.
+now:
+  - title: Image quality for robots
+    icon: fa-solid fa-eye
+    text: More and more images are seen by machines, not people. I want a quality score that follows the task, not human taste.
+    link: /blog/2026/embodied-iqa-plain-guide/
+    action: Read the plain guide
+  - title: Active perception
+    icon: fa-solid fa-compass
+    text: A good quality score can also tell a robot where to look next, so it moves to the view that its task needs.
+    link: /blog/2026/embodied-iqa-active-view-selection-review/
+    action: Read the deep review
+  - title: World models
+    icon: fa-solid fa-globe
+    text: Learned simulators that let an embodied agent predict what happens before it acts.
+    link: /blog/world-models/
+    action: Follow the series
+  - title: Multi-agent embodied AI
+    icon: fa-solid fa-people-group
+    text: Teams of agents that share one visual understanding of the scene and act on it together.
+    link: /blog/world-models/learning/l-multi-agent-systems/
+    action: Learn the background
+earlier:
+  - { label: Sign language, emoji: 🤟, link: /publications/#sign%20language }
+  - { label: Depression detection, emoji: 🧠, link: /publications/#depression }
+  - { label: Small language models, emoji: 🤖, link: /publications/#haque2026towards }
+  - { label: Medical imaging, emoji: 🔬, link: /publications/#raju2025gnn }
+  - { label: Health sensing, emoji: 🩸, link: /publications/#haque2021novel }

@@ -1,12 +1,14 @@
 ---
 layout: page
+hero: true
 permalink: /blog/exploring/
 title: exploring
 description: "A visual log — photos and videos from places I have visited, gathered by spot."
 nav: false
 ---
 
-<div class="blog-backlink"><a href="{{ '/blog/' | relative_url }}">&larr; All blogs</a></div>
+{% capture art %}{% include fan.liquid kind='wide' images='/assets/img/exploring/quebec/IMG_6705.jpg|/assets/img/exploring/niagara/IMG_7252.jpg|/assets/img/exploring/niagara/IMG_7215.jpg' %}{% endcapture %}
+{% include page_hero.liquid title='Exploring' eyebrow='Photo log' icon='fa-solid fa-compass' lead='Photos and short videos from places I have visited, gathered by spot. Tap any picture to open it.' art=art back='/blog/' back_label='All blogs' %}
 
 <!-- ═══════════════════════════ Exploring ═══════════════════════════ -->
 <section id="exploring" class="blog-section">

@@ -39,9 +39,9 @@ a.btncv:hover {
 
 /* ── Section cards ── */
 .cv .card {
-  border: none;
-  border-radius: 12px;
-  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+  border: 1px solid var(--global-divider-color);
+  border-radius: 18px;
+  box-shadow: none;
   transition: box-shadow 0.3s ease, transform 0.3s ease;
   overflow: hidden;
 
@@ -59,7 +59,8 @@ a.btncv:hover {
   position: relative;
   padding-bottom: 0.6rem;
   margin-bottom: 1rem;
-  color: var(--global-theme-color);
+  color: var(--global-text-color);
+  font-weight: 700 !important;
 
   &::after {
     content: '';

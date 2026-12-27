@@ -14,7 +14,12 @@ from PIL import Image, ImageOps
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "assets/thumbs"
 FOLDERS = ["assets/pdf/books", "assets/img/publication_preview", "assets/img/exploring", "assets/img/daily-amal"]
-FILES = ["assets/img/rezwan_profile_pic.jpg"]
+FILES = [
+    "assets/img/rezwan_profile_pic.jpg",
+    "assets/img/cert_2nd_place.png",
+    "assets/img/cert_best_poster.png",
+    "assets/img/IEEE_KW_Scholarship_2026.jpg",
+]
 WIDTH = 640
 
 OUT.mkdir(exist_ok=True)

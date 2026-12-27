@@ -49,23 +49,24 @@ layout: default
   </div>
 {% else %}
   <div class="post">
-    <div class="post-header">
-      <h1 class="post-title">
-        {{ page.title }}
+    {% assign basics = site.data.resume.basics %}
+    {% capture extra %}
+      <div class="hero-links">
         {% if page.cv_pdf %}
-          <a
-            href="{{ page.cv_pdf | prepend: 'assets/pdf/' | relative_url}}"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="float-right"
-            ><i class="fa-solid fa-file-pdf"></i
-          ></a>
+          <a class="hero-link" style="--brand: #d92d20; --brand-2: #f97066" href="{{ page.cv_pdf | prepend: 'assets/pdf/' | relative_url }}" target="_blank" rel="noopener"
+            ><span class="hero-link-icon"><i class="fa-solid fa-file-pdf"></i></span>PDF version</a
+          >
         {% endif %}
-      </h1>
-      {% if page.description %}
-        <p class="post-description">{{ page.description }}</p>
-      {% endif %}
-    </div>
+        <a class="hero-link" style="--brand: #b509ac; --brand-2: #6c5ce7" href="{{ '/publications/' | relative_url }}"
+          ><span class="hero-link-icon"><i class="fa-solid fa-book-open"></i></span>Publications</a
+        >
+        <a class="hero-link" style="--brand: #0f8a7e; --brand-2: #2fc1b2" href="{{ '/teaching/' | relative_url }}"
+          ><span class="hero-link-icon"><i class="fa-solid fa-chalkboard-user"></i></span>Teaching</a
+        >
+      </div>
+    {% endcapture %}
+    {% capture art %}<img src="{{ '/assets/img/rezwan_profile_pic.jpg' | thumb | relative_url }}" alt="Portrait of {{ basics.name }}" width="150" height="172">{% endcapture %}
+    {% include page_hero.liquid class='is-cv' title=basics.name eyebrow=basics.label lead=basics.summary extra=extra art=art %}
 
     <article>
       <div class="cv">
@@ -75,7 +76,7 @@ layout: default
               {% continue %}
             {% endunless %}
           {% endif %}
-          {% if data[0] == 'meta' or data[1].size == 0 %} {% continue %} {% endif %}
+          {% if data[0] == 'meta' or data[0] == 'basics' or data[1].size == 0 %} {% continue %} {% endif %}
           <a class="anchor" id="{{ data[0] }}"></a>
           <div class="card mt-3 p-3">
             <h3 class="card-title font-weight-medium">{{ data[0] | capitalize }}</h3>

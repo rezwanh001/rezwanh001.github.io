@@ -1,5 +1,6 @@
 ---
 layout: page
+hero: true
 permalink: /reading/
 title: books
 description: "A collection of books I have recently completed."
@@ -1349,25 +1350,17 @@ mark.search-highlight {
 {% assign all_categories = all_books | map: "category" | uniq %}
 {% assign total_categories = all_categories | size %}
 
-<div class="reading-hero">
-  <p class="lead">
-    A curated collection of books I have had the pleasure of reading — spanning classic literature, philosophy, thriller, poetry, and more. Each offers a unique window into different worlds and ideas.
-  </p>
-  <div class="reading-stats">
-    <div class="reading-stat">
-      <span class="stat-number">{{ total_books }}</span>
-      <span class="stat-label">Books Read</span>
-    </div>
-    <div class="reading-stat">
-      <span class="stat-number">{{ total_categories }}</span>
-      <span class="stat-label">Categories</span>
-    </div>
-    <div class="reading-stat">
-      <span class="stat-number">7</span>
-      <span class="stat-label">Literatures</span>
-    </div>
-  </div>
+{% assign all_authors = all_books | map: "author" | uniq %}
+
+{% capture extra %}
+<div class="phero-stats">
+  <span><strong>{{ total_books }}</strong> books read</span>
+  <span><strong>{{ all_authors | size }}</strong> authors</span>
+  <span><strong>{{ total_categories }}</strong> literatures</span>
 </div>
+{% endcapture %}
+{% capture art %}{% include fan.liquid images='/assets/pdf/books/book_moby_dick.png|/assets/pdf/books/book_les_miserables.png|/assets/pdf/books/book_crime_and_punishment.jpg|/assets/pdf/books/book_jane_eyre.png|/assets/pdf/books/book_dracula.png' %}{% endcapture %}
+{% include page_hero.liquid title='Books' eyebrow='Reading list' icon='fa-solid fa-book' lead='Classics, philosophy, thrillers and poetry that I have finished. Most come with an audiobook and a PDF, so you can start one now.' extra=extra art=art %}
 
 <!-- ═══ Category Quick-Nav ═══ -->
 {% assign sorted_list = page.reading_list | sort: "category" %}

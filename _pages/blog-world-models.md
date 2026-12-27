@@ -1,12 +1,30 @@
 ---
 layout: page
+hero: true
 permalink: /blog/world-models/
 title: world models
 description: "Notes and deep-dives on world models — learned simulators, predictive representations, and visual cognition for embodied agents."
 nav: false
 ---
 
-<div class="blog-backlink"><a href="{{ '/blog/' | relative_url }}">&larr; All blogs</a></div>
+{% capture extra %}
+<div class="hero-links">
+  <a class="hero-link" style="--brand: #b509ac; --brand-2: #6c5ce7" href="#world-models"><span class="hero-link-icon"><i class="fa-solid fa-globe"></i></span>The series</a>
+  <a class="hero-link" style="--brand: #3d2bb0; --brand-2: #8a35c9" href="#learning-path"><span class="hero-link-icon"><i class="fa-solid fa-graduation-cap"></i></span>Learning path</a>
+</div>
+{% endcapture %}
+{% capture art %}
+<svg class="rollout" viewBox="0 0 440 226" role="img" aria-label="A camera frame with a ball, followed by three imagined frames in which the ball moves on and gets less certain">
+  <defs><filter id="ro-blur1"><feGaussianBlur stdDeviation="0.8"/></filter><filter id="ro-blur2"><feGaussianBlur stdDeviation="2"/></filter><filter id="ro-blur3"><feGaussianBlur stdDeviation="3.6"/></filter></defs>
+  <g><rect class="ro-frame" x="14" y="96" width="118" height="96" rx="12"/><path class="ro-ground" d="M16 172h114v8a10 10 0 0 1-10 10h-94a10 10 0 0 1-10-10z"/><circle cx="44" cy="150" r="13" fill="#f0883e" opacity="1"/></g>
+  <g class="ro-step" style="--k: 1"><rect class="ro-frame ro-dream" x="112" y="72" width="118" height="96" rx="12"/><path class="ro-ground" d="M114 148h114v8a10 10 0 0 1-10 10h-94a10 10 0 0 1-10-10z"/><circle cx="150" cy="104" r="13" fill="#f0883e" opacity="0.85" filter="url(#ro-blur1)"/></g>
+  <g class="ro-step" style="--k: 2"><rect class="ro-frame ro-dream" x="210" y="48" width="118" height="96" rx="12"/><path class="ro-ground" d="M212 124h114v8a10 10 0 0 1-10 10h-94a10 10 0 0 1-10-10z"/><circle cx="262" cy="78" r="13" fill="#f0883e" opacity="0.65" filter="url(#ro-blur2)"/></g>
+  <g class="ro-step" style="--k: 3"><rect class="ro-frame ro-dream" x="308" y="24" width="118" height="96" rx="12"/><path class="ro-ground" d="M310 100h114v8a10 10 0 0 1-10 10h-94a10 10 0 0 1-10-10z"/><circle cx="376" cy="84" r="13" fill="#f0883e" opacity="0.48" filter="url(#ro-blur3)"/></g>
+  <text class="ro-label" x="14" y="214">What it sees</text>
+  <text class="ro-label" x="426" y="166" text-anchor="end">What it imagines</text>
+</svg>
+{% endcapture %}
+{% include page_hero.liquid title='World Models' eyebrow='Series and learning path' icon='fa-solid fa-globe' lead='An agent that can imagine the next moment can plan before it acts. These notes build that idea from scratch: learned simulators, predictive representations, and visual cognition for robots.' extra=extra art=art back='/blog/' back_label='All blogs' %}
 
 <!-- ═══════════════════════════ World Models ═══════════════════════════ -->
 <section id="world-models" class="blog-section">
@@ -82,7 +100,7 @@ nav: false
 
   <h3 class="wm-subhead"><i class="fa-solid fa-scale-balanced"></i> Checking a big claim</h3>
   <div class="lp-feature">
-    <a class="lp-video" href="https://www.youtube.com/watch?v=J0L_Or-IYgE" target="_blank" rel="noopener" data-video="J0L_Or-IYgE">
+    <a class="lp-video" href="https://www.youtube.com/watch?v=J0L_Or-IYgE" target="_blank" rel="noopener" data-video="J0L_Or-IYgE" aria-label="Play the introduction video">
       <span class="lp-thumb">
         <img src="https://i.ytimg.com/vi/J0L_Or-IYgE/hqdefault.jpg" alt="" width="480" height="360" loading="lazy">
         <i class="fa-solid fa-play"></i>

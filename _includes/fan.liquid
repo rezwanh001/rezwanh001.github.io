@@ -1,0 +1,10 @@
+{% comment %} Overlapping pictures, like cards in a hand. images = paths joined by "|" (an odd number), kind = "wide" for landscape pictures {% endcomment %}
+{% assign fan_images = include.images | split: '|' %}
+{% assign fan_middle = fan_images.size | minus: 1 | divided_by: 2 %}
+<div class="fan{% if include.kind %} fan-{{ include.kind }}{% endif %}" aria-hidden="true">
+  {% for image in fan_images %}
+    {% assign fan_i = forloop.index0 | minus: fan_middle %}
+    {% assign fan_z = fan_i | abs | times: -1 | plus: 9 %}
+    <img src="{{ image | thumb | relative_url }}" alt="" style="--i: {{ fan_i }}; z-index: {{ fan_z }}">
+  {% endfor %}
+</div>

@@ -21,21 +21,18 @@ layout: default
 {% endfor %}
 
 <div class="post learning-part">
-  <div class="blog-backlink">
-    <a href="{{ '/blog/world-models/#learning-path' | relative_url }}">&larr; Learning path</a>
-  </div>
-
-  <div class="post-header">
-    <h1 class="post-title">{{ page.title }}</h1>
-    <p class="post-description">{{ page.description }}</p>
-    <p class="lp-facts">
-      <span><i class="fa-solid fa-circle-play"></i> {{ part.count }} short videos</span>
-      <span><i class="fa-solid fa-layer-group"></i> {{ part.sections | size }} topics</span>
-      <a href="https://www.youtube.com/playlist?list={{ part.playlist }}" target="_blank" rel="noopener"
-        ><i class="fa-brands fa-youtube"></i> Playlist on YouTube</a
+  {% capture extra %}
+    <div class="phero-stats">
+      <span><strong>{{ part.count }}</strong> short videos</span>
+      <span><strong>{{ part.sections | size }}</strong> topics</span>
+    </div>
+    <div class="hero-links">
+      <a class="hero-link" style="--brand: #e52d27; --brand-2: #ff6b5e" href="https://www.youtube.com/playlist?list={{ part.playlist }}" target="_blank" rel="noopener"
+        ><span class="hero-link-icon"><i class="fa-brands fa-youtube"></i></span>Playlist on YouTube</a
       >
-    </p>
-  </div>
+    </div>
+  {% endcapture %}
+  {% include page_hero.liquid title=page.title eyebrow='Learning path' icon='fa-solid fa-graduation-cap' lead=page.description extra=extra back='/blog/world-models/#learning-path' back_label='All parts' %}
 
   <article>
     {{ content }}

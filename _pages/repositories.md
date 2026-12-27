@@ -1,5 +1,6 @@
 ---
 layout: page
+hero: true
 permalink: /repositories/
 title: repositories
 description: Open-source projects and research code repositories.
@@ -7,52 +8,39 @@ nav: true
 nav_order: 6
 ---
 
-<!-- ═══════════════════════  Hero Section  ═══════════════════════ -->
-<div class="repo-hero">
-  <div class="repo-hero-icon">
-    <i class="fa-brands fa-github"></i>
-  </div>
-  <h2 class="repo-hero-title">Open Source & Research Code</h2>
-  <p class="repo-hero-subtitle">
-    Publicly available implementations of research papers, tools, and experiments
-  </p>
-  <div class="repo-hero-stats">
-    <div class="repo-stat">
-      <span class="repo-stat-number" id="repo-total-count">{{ site.data.repositories.github_repos | size }}</span>
-      <span class="repo-stat-label">Paper Repositories</span>
-    </div>
-    <div class="repo-stat-divider"></div>
-    <div class="repo-stat">
-      <span class="repo-stat-number" id="repo-github-count">{{ site.data.repositories.github_user.public_repos }}</span>
-      <span class="repo-stat-label">Public Repos on GitHub</span>
-    </div>
-  </div>
-  <div class="repo-hero-btns">
-    <a href="https://github.com/rezwanh001" target="_blank" class="repo-hero-btn">
-      <i class="fa-brands fa-github"></i> View GitHub Profile
-    </a>
-    <a href="https://huggingface.co/mr3haque" target="_blank" class="repo-hero-btn repo-hero-btn-hf">
-      🤗 Hugging Face
-    </a>
+{% assign gh = site.data.repositories %}
+{% capture extra %}
+<div class="phero-stats">
+  <span><strong id="repo-total-count">{{ gh.github_repos | size }}</strong> paper repositories</span>
+  <span><strong id="repo-github-count">{{ gh.github_user.public_repos }}</strong> public repositories</span>
+</div>
+<div class="hero-links">
+  <a class="hero-link" style="--brand: #24292f; --brand-2: #57606a" href="{{ gh.github_user.html_url }}" target="_blank" rel="noopener"><span class="hero-link-icon"><i class="fa-brands fa-github"></i></span>GitHub</a>
+  <a class="hero-link" style="--brand: #ffd21e; --brand-2: #ff9d00" href="https://huggingface.co/{{ site.huggingface_username }}" target="_blank" rel="noopener"><span class="hero-link-icon hero-link-emoji">🤗</span>Hugging Face</a>
+</div>
+{% endcapture %}
+{% capture art %}
+<div class="term" aria-hidden="true">
+  <div class="term-bar"><i></i><i></i><i></i></div>
+  <div class="term-body">
+    <div class="term-cmd"><b>$</b> ls papers/</div>
+    {% for r in gh.github_repos %}<div class="term-row"><span>{{ r.name }}</span><span>{{ r.language }}</span><span>★ {{ r.stars | default: 0 }}</span></div>{% endfor %}
+    <div class="term-cmd"><b>$</b><span class="term-caret"></span></div>
   </div>
 </div>
+{% endcapture %}
+{% include page_hero.liquid title='Repositories' eyebrow='Open source' icon='fa-solid fa-code' lead='Code behind the papers: training scripts, models and experiments that you can run and build on.' extra=extra art=art %}
 
 {% if site.data.repositories.github_users %}
 
 <!-- ═══════════════════════  GitHub Profile  ═══════════════════════ -->
 <div class="repo-section">
-  <div class="repo-section-header">
-    <i class="fas fa-user-circle"></i>
-    <h3>GitHub Profile</h3>
-  </div>
   <div class="repositories d-flex flex-wrap flex-md-row flex-column justify-content-between align-items-center">
     {% for user in site.data.repositories.github_users %}
       {% include repository/repo_user.liquid username=user %}
     {% endfor %}
   </div>
 </div>
-
----
 
 {% if site.repo_trophies.enabled %}
 {% for user in site.data.repositories.github_users %}
@@ -73,11 +61,8 @@ nav_order: 6
 
 <!-- ═══════════════════════  Repositories Grid  ═══════════════════════ -->
 <div class="repo-section">
-  <div class="repo-section-header">
-    <i class="fas fa-code"></i>
-    <h3>Research Paper Repositories</h3>
-  </div>
-  <div class="repositories d-flex flex-wrap flex-md-row flex-column justify-content-between align-items-center">
+  <div class="page-head"><h2>Research code</h2></div>
+  <div class="repo-grid">
     {% for repo in site.data.repositories.github_repos %}
       {% include repository/repo.liquid repository=repo %}
     {% endfor %}
@@ -95,7 +80,6 @@ nav_order: 6
 -->
 <script>
 document.addEventListener('DOMContentLoaded', function () {
-  var repoCards = document.querySelectorAll('.repo');
   var paperCards = document.querySelectorAll('.repo-card[data-repo]');
 
   // Hero: number of paper repositories shown on this page.
@@ -136,22 +120,6 @@ document.addEventListener('DOMContentLoaded', function () {
         setNum(f, d.forks_count);
       })
       .catch(function () { /* keep baked values */ });
-  });
-
-  // --- Fade-in animation ---
-  var observer = new IntersectionObserver(function (entries) {
-    entries.forEach(function (entry) {
-      if (entry.isIntersecting) {
-        entry.target.classList.add('repo-visible');
-        observer.unobserve(entry.target);
-      }
-    });
-  }, { threshold: 0.1 });
-
-  repoCards.forEach(function (card, i) {
-    card.style.transitionDelay = (i % 3) * 0.1 + 's';
-    card.classList.add('repo-animate');
-    observer.observe(card);
   });
 });
 </script>

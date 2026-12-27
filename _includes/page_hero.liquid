@@ -1,0 +1,17 @@
+{% comment %}
+  The banner at the top of a page. Set "hero: true" in the page's front matter so the
+  plain title is left out, then:
+    include page_hero.liquid title= eyebrow= icon= lead= extra= art= back= back_label= class=
+  "extra" (numbers, buttons) and "art" (the picture on the right) are captured HTML.
+  Styles: _sass/_pages.scss
+{% endcomment %}
+<div class="hero phero{% unless include.art %} is-plain{% endunless %}{% if include.class %} {{ include.class }}{% endif %}">
+  <div class="hero-text">
+    {% if include.back %}<a class="phero-back" href="{{ include.back | relative_url }}"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i> {{ include.back_label }}</a>{% endif %}
+    {% if include.eyebrow %}<p class="hero-role">{% if include.icon %}<i class="{{ include.icon }}" aria-hidden="true"></i> {% endif %}{{ include.eyebrow }}</p>{% endif %}
+    <h1 class="hero-name">{{ include.title }}</h1>
+    {% if include.lead %}<p class="hero-tagline">{{ include.lead }}</p>{% endif %}
+    {{ include.extra }}
+  </div>
+  {% if include.art %}<div class="phero-art">{{ include.art }}</div>{% endif %}
+</div>

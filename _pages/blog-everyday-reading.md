@@ -1,22 +1,29 @@
 ---
 layout: page
+hero: true
 permalink: /blog/everyday-reading/
 title: everyday reading
 description: "A daily amal — short surahs, the 99 Names of Allah, and du'as with Arabic, transliteration, English and Bangla, plus the scanned source pages."
 nav: false
 ---
 
-<div class="blog-backlink"><a href="{{ '/blog/' | relative_url }}">&larr; All blogs</a></div>
+{% capture art %}
+<div class="iqra" aria-hidden="true">
+  <svg viewBox="-100 -100 200 200">
+    <g class="iqra-star">{% for i in (0..5) %}{% assign a = i | times: 15 %}<rect x="-66" y="-66" width="132" height="132" transform="rotate({{ a }})"/>{% endfor %}</g>
+    <path class="iqra-core" d="M-41-41H41V41H-41Z M0-58L58 0L0 58L-58 0Z"/>
+    <circle class="iqra-core" r="47"/>
+  </svg>
+  <span lang="ar" dir="rtl">اقْرَأْ</span>
+</div>
+{% endcapture %}
+{% include page_hero.liquid title='Everyday Reading' eyebrow='Daily amal' icon='fa-solid fa-book-open' lead="Short surahs, the 99 Names of Allah and du'as that I like to keep close, in Arabic with transliteration, English and Bangla. The scanned source pages are at the end." art=art back='/blog/' back_label='All blogs' %}
 
 <!-- The Arabic is set in Amiri (see .amal-ar in _includes/blog_styles.liquid) -->
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&display=swap">
 
 <!-- ═══════════════════════════ Everyday Reading ═══════════════════════════ -->
 <section id="everyday-reading" class="blog-section">
-  <p class="blog-section-sub">
-    A personal <em>daily amal</em> — short surahs, the Names of Allah, and du'as I like to keep close. Presented with Arabic, transliteration, and meaning; the authentic scanned source pages are gathered at the end.
-  </p>
-
   <div class="amal">
     <article class="amal-card">
       <h3>Al-Fatiha <span class="amal-sub">The Opening · Surah 1</span></h3>

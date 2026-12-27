@@ -1,5 +1,6 @@
 ---
 layout: page
+hero: true
 permalink: /teaching/
 title: teaching
 nav: true
@@ -7,15 +8,40 @@ nav_order: 7
 seo_description: Courses Md Rezwanul Haque has taught as a teaching assistant and lab instructor at the University of Waterloo.
 ---
 
-<h3 style="margin-bottom: 0.25rem;"><i class="fa-solid fa-graduation-cap"></i> University of Waterloo</h3>
-<p style="color: var(--global-text-color-light, #6c757d); font-size: 0.9rem; margin-bottom: 2rem;">
-  My teaching journey — click any course to see the full details.
-</p>
+{% assign phd_courses = site.teaching | where: "degree", "PhD" | sort: "order" %}
+{% assign masc_courses = site.teaching | where: "degree", "MASc" | sort: "order" %}
+{% assign terms = phd_courses | concat: masc_courses | reverse %}
+{% assign course_names = terms | map: "title" | uniq %}
+{% assign students = 0 %}
+{% assign largest = 0 %}
+{% for c in terms %}
+  {% assign n = c.enrollment | split: '/' | first | plus: 0 %}
+  {% assign students = students | plus: n %}
+  {% if n > largest %}{% assign largest = n %}{% endif %}
+{% endfor %}
+
+{% capture extra %}
+<div class="phero-stats">
+  <span><strong>{{ students }}</strong> students</span>
+  <span><strong>{{ terms | size }}</strong> terms</span>
+  <span><strong>{{ course_names | size }}</strong> different courses</span>
+</div>
+{% endcapture %}
+{% capture art %}
+<div class="phero-panel">
+  <p class="phero-panel-title">Students per term</p>
+  <ul class="bars">
+    {% for c in terms %}
+      {% assign n = c.enrollment | split: '/' | first | plus: 0 %}
+      {% assign when = c.term | split: ' ' %}
+      <li><strong>{{ n }}</strong><i style="--h: {{ n | times: 100 | divided_by: largest }}; --c: {{ c.color }}"></i>{{ when[0] }}<br>{{ when[1] }}</li>
+    {% endfor %}
+  </ul>
+</div>
+{% endcapture %}
+{% include page_hero.liquid title='Teaching' eyebrow='University of Waterloo' icon='fa-solid fa-graduation-cap' lead='Teaching assistant for networks, digital computers, concurrency and high-performance programming. Open a course for its topics and my role.' extra=extra art=art %}
 
 <div class="teaching-timeline">
-
-  {% assign phd_courses = site.teaching | where: "degree", "PhD" | sort: "order" %}
-  {% assign masc_courses = site.teaching | where: "degree", "MASc" | sort: "order" %}
 
   <!-- ═══ PhD Section ═══ -->
   <div class="timeline-degree-section">

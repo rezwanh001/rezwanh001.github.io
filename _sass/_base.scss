@@ -330,6 +330,12 @@ ul.task-list input[type="checkbox"] {
       &:hover::after {
         transform: scaleX(1);
       }
+
+      // Bootstrap draws the dropdown arrow in the same place
+      &.dropdown-toggle::after {
+        margin: 0;
+        border: 0;
+      }
     }
 
     .navbar-nav .nav-item.active > .nav-link {
@@ -401,8 +407,21 @@ ul.task-list input[type="checkbox"] {
   }
 }
 
+// Tablets: only the search icon fits in the menu
+@media (min-width: 576px) and (max-width: 991.98px) {
+  #search-toggle .nav-link {
+    font-size: 0;
+
+    i {
+      font-size: 1rem;
+    }
+  }
+}
+
 #light-toggle,
 #search-toggle {
+  white-space: nowrap;
+
   padding: 0;
   border: 0;
   background-color: inherit;
@@ -965,91 +984,6 @@ footer.sticky-bottom {
   }
 }
 
-// Publications — Hero Section
-
-.pub-hero {
-  text-align: center;
-  padding: 2.5rem 1.5rem 2rem;
-  margin-bottom: 1.5rem;
-  border-radius: 16px;
-  background: linear-gradient(135deg,
-    rgba(var(--global-theme-color-rgb, 78, 115, 223), 0.08) 0%,
-    rgba(var(--global-theme-color-rgb, 78, 115, 223), 0.03) 100%);
-  border: 1px solid rgba(var(--global-theme-color-rgb, 78, 115, 223), 0.12);
-}
-
-.pub-hero-icon {
-  font-size: 2.2rem;
-  color: var(--global-theme-color);
-  margin-bottom: 0.6rem;
-  opacity: 0.85;
-}
-
-.pub-hero-title {
-  font-size: 1.65rem;
-  font-weight: 800;
-  color: var(--global-text-color);
-  margin: 0 0 0.5rem;
-  letter-spacing: -0.3px;
-}
-
-.pub-hero-subtitle {
-  font-size: 0.92rem;
-  color: var(--global-text-color-light);
-  max-width: 600px;
-  margin: 0 auto 1.4rem;
-  line-height: 1.6;
-}
-
-.pub-last-updated {
-  font-size: 0.82rem;
-  color: var(--global-text-color-light);
-  margin: -0.4rem 0 1.2rem;
-  letter-spacing: 0.2px;
-}
-
-.pub-hero-stats {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  gap: 1.8rem;
-  margin-bottom: 1.4rem;
-  flex-wrap: wrap;
-}
-
-.pub-stat {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-}
-
-.pub-stat-number {
-  font-size: 1.8rem;
-  font-weight: 800;
-  color: var(--global-theme-color);
-  line-height: 1;
-}
-
-.pub-stat-label {
-  font-size: 0.72rem;
-  font-weight: 600;
-  color: var(--global-text-color-light);
-  text-transform: uppercase;
-  letter-spacing: 0.8px;
-  margin-top: 0.2rem;
-}
-
-.pub-stat-divider {
-  @media (max-width: 575.98px) {
-    display: none;
-  }
-
-  width: 1px;
-  height: 36px;
-  background: var(--global-divider-color);
-  opacity: 0.5;
-}
-
 // Yearly publication chart
 .pub-yearly-chart {
   max-width: 480px;
@@ -1176,235 +1110,6 @@ footer.sticky-bottom {
   background: #e17055;
 }
 
-.pub-hero-links {
-  display: flex;
-  justify-content: center;
-  gap: 0.75rem;
-  flex-wrap: wrap;
-}
-
-.pub-hero-btn {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.4rem;
-  padding: 0.5rem 1.2rem;
-  border-radius: 24px;
-  font-size: 0.82rem;
-  font-weight: 600;
-  text-decoration: none !important;
-  transition: all 0.25s ease;
-  background: var(--global-theme-color);
-  color: #fff !important;
-  border: 2px solid var(--global-theme-color);
-
-  &:hover {
-    transform: translateY(-2px);
-    box-shadow: 0 4px 16px rgba(var(--global-theme-color-rgb, 78, 115, 223), 0.35);
-  }
-
-  i { font-size: 0.95rem; }
-}
-
-.pub-hero-btn-outline {
-  background: transparent;
-  color: var(--global-theme-color) !important;
-  border-color: var(--global-theme-color);
-
-  &:hover {
-    background: var(--global-theme-color);
-    color: #fff !important;
-  }
-}
-
-// Citation Impact Section
-
-.pub-citation-section {
-  margin-top: 1.6rem;
-  padding-top: 1.4rem;
-  border-top: 1px solid rgba(var(--global-theme-color-rgb, 78, 115, 223), 0.12);
-}
-
-.pub-citation-title {
-  font-size: 0.92rem;
-  font-weight: 700;
-  color: var(--global-text-color);
-  text-transform: uppercase;
-  letter-spacing: 1px;
-  margin: 0 0 1rem;
-
-  i {
-    color: var(--global-theme-color);
-    margin-right: 0.4rem;
-    font-size: 0.85rem;
-  }
-}
-
-.pub-citation-cards {
-  display: flex;
-  justify-content: center;
-  gap: 1.2rem;
-  margin-bottom: 1.4rem;
-  flex-wrap: wrap;
-}
-
-.pub-citation-card {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  padding: 1rem 1.6rem;
-  border-radius: 12px;
-  background: rgba(var(--global-theme-color-rgb, 78, 115, 223), 0.06);
-  border: 1px solid rgba(var(--global-theme-color-rgb, 78, 115, 223), 0.10);
-  min-width: 120px;
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
-
-  &:hover {
-    transform: translateY(-2px);
-    box-shadow: 0 4px 12px rgba(var(--global-theme-color-rgb, 78, 115, 223), 0.12);
-  }
-}
-
-.pub-citation-card-highlight {
-  background: rgba(245, 158, 11, 0.08);
-  border-color: rgba(245, 158, 11, 0.22);
-
-  .pub-citation-value {
-    color: #d97706;
-  }
-}
-
-.pub-citation-value {
-  font-size: 2rem;
-  font-weight: 800;
-  color: var(--global-theme-color);
-  line-height: 1;
-}
-
-.pub-citation-label {
-  font-size: 0.75rem;
-  font-weight: 700;
-  color: var(--global-text-color);
-  text-transform: uppercase;
-  letter-spacing: 0.8px;
-  margin-top: 0.3rem;
-}
-
-.pub-citation-since {
-  font-size: 0.65rem;
-  font-weight: 500;
-  color: var(--global-text-color-light);
-  margin-top: 0.3rem;
-  opacity: 0.75;
-}
-
-// Yearly citation chart
-.pub-cite-chart {
-  max-width: 520px;
-  margin: 0 auto 0.5rem;
-  padding: 0 0.5rem;
-}
-
-.pub-cite-chart-bars {
-  display: flex;
-  align-items: flex-end;
-  justify-content: center;
-  gap: 0.5rem;
-  height: 130px;
-}
-
-.pub-cite-chart-col {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  flex: 1;
-  min-width: 30px;
-  max-width: 52px;
-}
-
-.pub-cite-chart-count {
-  font-size: 0.65rem;
-  font-weight: 700;
-  color: var(--global-theme-color);
-  margin-bottom: 0.15rem;
-}
-
-.pub-cite-chart-bar-wrapper {
-  width: 100%;
-  display: flex;
-  flex-direction: column;
-  align-items: stretch;
-  justify-content: flex-end;
-  height: 100px;
-}
-
-.pub-cite-chart-bar {
-  width: 100%;
-  border-radius: 4px 4px 2px 2px;
-  background: linear-gradient(180deg, var(--global-theme-color), #6c5ce7);
-  min-height: 2px;
-  transition: height 0.7s cubic-bezier(0.25, 0.8, 0.25, 1);
-}
-
-.pub-cite-chart-year {
-  font-size: 0.6rem;
-  font-weight: 600;
-  color: var(--global-text-color-light);
-  margin-top: 0.2rem;
-  white-space: nowrap;
-}
-
-.pub-cite-chart-label {
-  font-size: 0.68rem;
-  font-weight: 500;
-  color: var(--global-text-color-light);
-  text-align: center;
-  margin-bottom: 0.4rem;
-
-  i {
-    font-size: 0.6rem;
-    margin-right: 0.2rem;
-    opacity: 0.6;
-  }
-
-  a {
-    color: var(--global-theme-color);
-    text-decoration: none;
-    font-weight: 600;
-
-    &:hover {
-      text-decoration: underline;
-    }
-  }
-}
-
-@media (max-width: 576px) {
-  .pub-citation-cards {
-    gap: 0.6rem;
-  }
-
-  .pub-citation-card {
-    padding: 0.7rem 1rem;
-    min-width: 90px;
-  }
-
-  .pub-citation-value {
-    font-size: 1.6rem;
-  }
-
-  .pub-cite-chart-bars {
-    gap: 0.3rem;
-    height: 100px;
-  }
-
-  .pub-cite-chart-bar-wrapper {
-    height: 75px;
-  }
-
-  .pub-cite-chart-col {
-    min-width: 22px;
-  }
-}
-
 // Publications — Search Bar
 
 .pub-search-wrapper {
@@ -1529,16 +1234,6 @@ footer.sticky-bottom {
       box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
       position: relative;
       overflow: hidden;
-
-      // Fade-in entrance
-      opacity: 0;
-      transform: translateY(18px);
-      &.pub-visible {
-        opacity: 1;
-        transform: translateY(0);
-        transition: opacity 0.5s ease, transform 0.5s ease,
-                    box-shadow 0.3s ease, border-color 0.3s ease;
-      }
 
       &:hover {
         transform: translateY(-4px);
@@ -1865,149 +1560,6 @@ footer.sticky-bottom {
   }
 }
 
-// Repositories — Hero Section
-
-.repo-hero {
-  text-align: center;
-  padding: 2.5rem 1.5rem 2rem;
-  margin-bottom: 1.5rem;
-  border-radius: 16px;
-  background: linear-gradient(135deg,
-    rgba(var(--global-theme-color-rgb, 78, 115, 223), 0.08) 0%,
-    rgba(var(--global-theme-color-rgb, 78, 115, 223), 0.03) 100%);
-  border: 1px solid rgba(var(--global-theme-color-rgb, 78, 115, 223), 0.12);
-}
-
-.repo-hero-icon {
-  font-size: 2.4rem;
-  color: var(--global-theme-color);
-  margin-bottom: 0.6rem;
-  opacity: 0.85;
-}
-
-.repo-hero-title {
-  font-size: 1.65rem;
-  font-weight: 800;
-  color: var(--global-text-color);
-  margin: 0 0 0.5rem;
-  letter-spacing: -0.3px;
-}
-
-.repo-hero-subtitle {
-  font-size: 0.92rem;
-  color: var(--global-text-color-light);
-  max-width: 550px;
-  margin: 0 auto 1.4rem;
-  line-height: 1.6;
-}
-
-.repo-hero-stats {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  gap: 1.8rem;
-  margin-bottom: 1.4rem;
-  flex-wrap: wrap;
-}
-
-.repo-stat {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-}
-
-.repo-stat-number {
-  font-size: 1.8rem;
-  font-weight: 800;
-  color: var(--global-theme-color);
-  line-height: 1;
-}
-
-.repo-stat-label {
-  font-size: 0.72rem;
-  font-weight: 600;
-  color: var(--global-text-color-light);
-  text-transform: uppercase;
-  letter-spacing: 0.8px;
-  margin-top: 0.2rem;
-}
-
-.repo-stat-divider {
-  @media (max-width: 575.98px) {
-    display: none;
-  }
-
-  width: 1px;
-  height: 36px;
-  background: var(--global-divider-color);
-  opacity: 0.5;
-}
-
-.repo-hero-btn {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.4rem;
-  padding: 0.5rem 1.4rem;
-  border-radius: 24px;
-  font-size: 0.85rem;
-  font-weight: 600;
-  text-decoration: none !important;
-  transition: all 0.25s ease;
-  background: var(--global-theme-color);
-  color: #fff !important;
-  border: 2px solid var(--global-theme-color);
-
-  &:hover {
-    transform: translateY(-2px);
-    box-shadow: 0 4px 16px rgba(var(--global-theme-color-rgb, 78, 115, 223), 0.35);
-  }
-
-  i { font-size: 1rem; }
-}
-
-.repo-hero-btns {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
-  justify-content: center;
-}
-
-// Hugging Face button — amber brand accent
-.repo-hero-btn-hf {
-  background: #ffb000;
-  border-color: #ffb000;
-  color: #1b1b1f !important;
-
-  &:hover {
-    box-shadow: 0 4px 16px rgba(255, 176, 0, 0.4);
-  }
-}
-
-// Repositories — Section Headers
-
-.repo-section {
-  margin-bottom: 1.5rem;
-}
-
-.repo-section-header {
-  display: flex;
-  align-items: center;
-  gap: 0.6rem;
-  margin-bottom: 0.8rem;
-
-  i {
-    font-size: 1.2rem;
-    color: var(--global-theme-color);
-  }
-
-  h3 {
-    font-size: 1.2rem;
-    font-weight: 700;
-    color: var(--global-text-color);
-    margin: 0;
-  }
-}
-
 // Repositories — Card Enhancements
 
 .repo {
@@ -2032,23 +1584,6 @@ footer.sticky-bottom {
 
   &:hover img {
     transform: scale(1.02);
-  }
-
-  // Fade-in animation
-  &.repo-animate {
-    opacity: 0;
-    transform: translateY(18px);
-  }
-
-  &.repo-visible {
-    opacity: 1;
-    transform: translateY(0);
-    transition: opacity 0.5s ease, transform 0.5s ease,
-                box-shadow 0.3s ease;
-  }
-
-  &.repo-visible:hover {
-    transform: translateY(-4px);
   }
 }
 

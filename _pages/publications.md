@@ -1,5 +1,6 @@
 ---
 layout: page
+hero: true
 permalink: /publications/
 title: publications
 description: Research publications across computer vision, deep learning, healthcare AI, and NLP. Also available on <a href='https://scholar.google.com/citations?user=HaI-oFUAAAAJ&hl=en'><b>Google Scholar</b></a>.
@@ -7,116 +8,55 @@ nav: true
 nav_order: 5
 ---
 
-<!-- ═══════════════════════  Hero Section  ═══════════════════════ -->
-<div class="pub-hero">
-  <div class="pub-hero-icon">
-    <i class="fas fa-book-open"></i>
-  </div>
-  <h2 class="pub-hero-title">Research Publications</h2>
-  <p class="pub-hero-subtitle">
-    <!-- Contributions spanning sign language recognition, multimodal depression detection,
-    medical image analysis, and healthcare AI -->
-  </p>
-  <p class="pub-last-updated">
-    Last updated: {{ site.time | date: "%B %-d, %Y" }}
-  </p>
-  <div class="pub-hero-stats">
-    <div class="pub-stat">
-      <span class="pub-stat-number" id="pub-total-count">--</span>
-      <span class="pub-stat-label">Publications</span>
-    </div>
-    <div class="pub-stat-divider"></div>
-    <div class="pub-stat">
-      <span class="pub-stat-number" id="pub-conf-count">--</span>
-      <span class="pub-stat-label">Conference</span>
-    </div>
-    <div class="pub-stat-divider"></div>
-    <div class="pub-stat">
-      <span class="pub-stat-number" id="pub-journal-count">--</span>
-      <span class="pub-stat-label">Journal</span>
-    </div>
-    <div class="pub-stat-divider"></div>
-    <div class="pub-stat">
-      <span class="pub-stat-number" id="pub-first-author">--</span>
-      <span class="pub-stat-label">First / Equal Author</span>
-    </div>
-    <div class="pub-stat-divider"></div>
-    <div class="pub-stat">
-      <span class="pub-stat-number" id="pub-award-count">--</span>
-      <span class="pub-stat-label">Awards</span>
-    </div>
-  </div>
+{% assign total_citations = 0 %}
+{% assign highly_cited_papers = 0 %}
+{% assign cited_papers = 0 %}
+{% assign top_cited = 0 %}
+{% for pair in site.data.scholar_citations %}
+  {% assign total_citations = total_citations | plus: pair[1] %}
+  {% if pair[1] > 0 %}{% assign cited_papers = cited_papers | plus: 1 %}{% endif %}
+  {% if pair[1] >= 100 %}{% assign highly_cited_papers = highly_cited_papers | plus: 1 %}{% endif %}
+  {% if pair[1] > top_cited %}{% assign top_cited = pair[1] %}{% endif %}
+{% endfor %}
 
-  <!-- Yearly publication chart -->
+{% capture extra %}
+<div class="phero-stats">
+  <span><strong id="pub-total-count">--</strong> publications</span>
+  <span><strong id="pub-first-author">--</strong> first / equal author</span>
+  <span><strong>{{ total_citations }}</strong> citations</span>
+  <span><strong>{{ highly_cited_papers }}</strong> cited 100+ times</span>
+</div>
+<p class="phero-note">Most cited paper: {{ top_cited }} citations. Counts come from Google Scholar, checked daily; last updated {{ site.time | date: "%B %-d, %Y" }}.</p>
+<div class="hero-links">
+  <a class="hero-link" style="--brand: #4285f4; --brand-2: #1a5fd0" href="https://scholar.google.com/citations?user={{ site.scholar_userid }}" target="_blank" rel="noopener"><span class="hero-link-icon"><i class="ai ai-google-scholar"></i></span>Google Scholar</a>
+  <a class="hero-link" style="--brand: #00a99b; --brand-2: #00ccbb" href="https://www.researchgate.net/profile/{{ site.research_gate_profile }}/" target="_blank" rel="noopener"><span class="hero-link-icon"><i class="ai ai-researchgate"></i></span>ResearchGate</a>
+</div>
+{% endcapture %}
+{% capture art %}
+<div class="phero-panel">
+  <p class="phero-panel-title">Publications by year</p>
   <div class="pub-yearly-chart" id="pub-yearly-chart"></div>
   <div class="pub-breakdown-legend">
-    <span class="pub-legend-item"><span class="pub-legend-dot pub-dot-conf"></span>Conference</span>
-    <span class="pub-legend-item"><span class="pub-legend-dot pub-dot-journal"></span>Journal<span class="pub-journal-icon">&#9733;</span></span>
+    <span class="pub-legend-item"><span class="pub-legend-dot pub-dot-conf"></span><span id="pub-conf-count">--</span> conference</span>
+    <span class="pub-legend-item"><span class="pub-legend-dot pub-dot-journal"></span><span id="pub-journal-count">--</span> journal<span class="pub-journal-icon">&#9733;</span></span>
     <span class="pub-legend-item"><span class="pub-legend-dot pub-dot-thesis"></span>Thesis</span>
   </div>
-
-  <div class="pub-hero-links">
-    <a href="https://scholar.google.com/citations?user=HaI-oFUAAAAJ&hl=en" target="_blank" class="pub-hero-btn">
-      <i class="ai ai-google-scholar"></i> Google Scholar
-    </a>
-    <a href="https://www.researchgate.net/profile/Md-Haque-66" target="_blank" class="pub-hero-btn pub-hero-btn-outline">
-      <i class="ai ai-researchgate"></i> ResearchGate
-    </a>
-  </div>
-
-  <!-- ─── Citation Impact Section ─── -->
-  <div class="pub-citation-section">
-    <h3 class="pub-citation-title"><i class="fas fa-chart-line"></i> Citation Impact</h3>
-    {% assign total_citations = 0 %}
-    {% assign highly_cited_papers = 0 %}
-    {% assign cited_papers = 0 %}
-    {% for pair in site.data.scholar_citations %}
-      {% assign total_citations = total_citations | plus: pair[1] %}
-      {% if pair[1] > 0 %}
-        {% assign cited_papers = cited_papers | plus: 1 %}
-      {% endif %}
-      {% if pair[1] >= 100 %}
-        {% assign highly_cited_papers = highly_cited_papers | plus: 1 %}
-      {% endif %}
-    {% endfor %}
-
-    <div class="pub-citation-cards">
-      <div class="pub-citation-card">
-        <span class="pub-citation-value">{{ total_citations }}</span>
-        <span class="pub-citation-label">Total Citations</span>
-        <span class="pub-citation-since">Across publications listed on this page</span>
-      </div>
-      <div class="pub-citation-card">
-        <span class="pub-citation-value">{{ cited_papers }}</span>
-        <span class="pub-citation-label">Cited Papers</span>
-        <span class="pub-citation-since">Papers with at least one citation</span>
-      </div>
-      <div class="pub-citation-card pub-citation-card-highlight">
-        <span class="pub-citation-value">{{ highly_cited_papers }}</span>
-        <span class="pub-citation-label">100+ Citation Papers</span>
-        <span class="pub-citation-since">Marked with a star badge in the list below</span>
-      </div>
-      <div class="pub-citation-card">
-        {% assign top_cited = 0 %}
-        {% for pair in site.data.scholar_citations %}
-          {% if pair[1] > top_cited %}
-            {% assign top_cited = pair[1] %}
-          {% endif %}
-        {% endfor %}
-        <span class="pub-citation-value">{{ top_cited }}</span>
-        <span class="pub-citation-label">Top Paper Citations</span>
-        <span class="pub-citation-since">Highest citation count for a listed paper</span>
-      </div>
-    </div>
-
-    <div class="pub-cite-chart-label">
-      <i class="fas fa-quote-left"></i> Citation counts shown per paper below &middot; Source: <a href="https://scholar.google.com/citations?user=HaI-oFUAAAAJ&hl=en" target="_blank">Google Scholar</a>
-    </div>
-  </div>
 </div>
+{% endcapture %}
+{% include page_hero.liquid title='Publications' eyebrow='Research' icon='fa-solid fa-book-open' lead='Papers on sign language recognition, depression detection, medical imaging, health sensing and language model agents, from 2017 to today.' extra=extra art=art %}
 
 <!-- ═══════════════════════  Search  ═══════════════════════ -->
 {% include bib_search.liquid %}
+<nav class="chips is-centered" id="pub-topics" aria-label="Show one topic">
+  <a href="#">All</a>
+  <a href="#sign%20language">Sign language</a>
+  <a href="#depression">Depression</a>
+  <a href="#language%20model">Language models</a>
+  <a href="#whole%20slide">Pathology</a>
+  <a href="#cancer">Cancer</a>
+  <a href="#covid">COVID-19</a>
+  <a href="#fingertip">Fingertip sensing</a>
+</nav>
 
 <!-- ═══════════════════════  Publication List  ═══════════════════════ -->
 <div class="publications">
@@ -192,11 +132,6 @@ document.addEventListener('DOMContentLoaded', function() {
   var firstEl = document.getElementById('pub-first-author');
   if (firstEl) firstEl.textContent = firstAuthor;
 
-  // Count awards
-  var awardCount = document.querySelectorAll('ol.bibliography a.award').length;
-  var awardEl = document.getElementById('pub-award-count');
-  if (awardEl) awardEl.textContent = awardCount;
-
   // Build yearly publication chart
   var chartContainer = document.getElementById('pub-yearly-chart');
   if (chartContainer && Object.keys(yearData).length > 0) {
@@ -256,31 +191,23 @@ document.addEventListener('DOMContentLoaded', function() {
     }
   });
 
-  // Fade-in animation for publication entries
-  var observer = new IntersectionObserver(function(entries) {
-    entries.forEach(function(entry) {
-      if (entry.isIntersecting) {
-        entry.target.classList.add('pub-visible');
-        observer.unobserve(entry.target);
-      }
+  // Topic buttons: bibsearch.js filters by the words after "#"
+  var topics = document.querySelectorAll('#pub-topics a');
+  function markTopic() {
+    var now = decodeURIComponent(window.location.hash);
+    topics.forEach(function(a) {
+      a.classList.toggle('is-on', decodeURIComponent(a.getAttribute('href')) === (now || '#'));
     });
-  }, { threshold: 0.08 });
-
-  items.forEach(function(item, i) {
-    item.style.transitionDelay = (i % 4) * 0.08 + 's';
-    observer.observe(item);
-  });
-
-  // Animate citation chart bars
-  var citeBars = document.querySelectorAll('.pub-cite-chart-bar');
-  if (citeBars.length > 0) {
-    setTimeout(function() {
-      citeBars.forEach(function(bar, idx) {
-        setTimeout(function() {
-          bar.style.height = bar.getAttribute('data-height') + '%';
-        }, idx * 60);
-      });
-    }, 400);
   }
+  topics[0].addEventListener('click', function(e) {
+    e.preventDefault(); // "#" alone would jump to the top
+    history.pushState(null, '', window.location.pathname);
+    window.dispatchEvent(new HashChangeEvent('hashchange'));
+  });
+  window.addEventListener('hashchange', markTopic);
+  document.getElementById('bibsearch').addEventListener('input', function() {
+    topics.forEach(function(a) { a.classList.remove('is-on'); });
+  });
+  markTopic();
 });
 </script>

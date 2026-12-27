@@ -1,12 +1,12 @@
 {
   "basics": {
     "name": "Md Rezwanul Haque",
-    "label": "PhD Student · AI Researcher",
+    "label": "PhD Student \u00b7 AI Researcher",
     "image": "",
     "email": "",
     "phone": "",
     "url": "https://rezwan.xyz/",
-    "summary": "A PhD student in Electrical and Computer Engineering at the University of Waterloo, researching multimodal machine learning, large language models, and agentic AI systems at the CPAMI Lab.",
+    "summary": "A PhD student in Electrical and Computer Engineering at the University of Waterloo, working on embodied AI at the CPAMI Lab: how robots judge the quality of what they see, where they should look next, and how world models and shared visual understanding help teams of agents act. Earlier work covers sign language recognition, multimodal depression detection, medical imaging and small language model agents.",
     "location": {
       "city": "Waterloo",
       "region": "Ontario",
@@ -38,15 +38,15 @@
       "url": "https://uwaterloo.ca/centre-pattern-analysis-machine-intelligence/",
       "startDate": "2024-04-01",
       "endDate": "",
-      "summary": "Conducting advanced research in multimodal machine learning and large language models at the CPAMI Lab, University of Waterloo. Designing transformer-based architectures and multi-agent systems for human-centered AI applications.",
+      "summary": "Researching agentic systems for embodied AI: image quality that follows a robot's task, active perception, world models, and multi-agent systems with shared visual understanding. Earlier in the lab: multimodal transformers for sign language recognition and depression detection, and reinforcement learning for small language model agents.",
       "highlights": [
-        "🧠 Multimodal Machine Learning",
-        "🤖 Large Language Models (LLMs)",
-        "👁️‍🗨️ Vision-Language Models",
-        "🚀 Multimodal AI Agents",
-        "🌐 Embodied Agentic AI Systems",
-        "👤 Human-Centered Machine Intelligence",
-        "🔬 Deep Learning & Computer Vision"
+        "\ud83d\udc41\ufe0f Image Quality for Robots (Embodied IQA)",
+        "\ud83e\udded Active Perception & View Selection",
+        "\ud83c\udf10 World Models & Visual Cognition",
+        "\ud83e\udd1d Multi-Agent Embodied AI",
+        "\ud83e\udd16 Language Model Agents",
+        "\ud83e\udde0 Multimodal Machine Learning",
+        "\ud83d\udd2c Deep Learning & Computer Vision"
       ]
     }
   ],
@@ -61,8 +61,8 @@
       "endDate": "",
       "score": "",
       "courses": [
-        "🔬 Research: Agentic Systems for Embodied AI · Multi-Agent Embodied Systems with Shared Visual Understanding · World Models & Visual Cognitions for Embodied Agents",
-        "👨‍🔬 Supervisor(s): Prof. Fakhri Karray & Prof. Zhou Wang"
+        "\ud83d\udd2c Research: Agentic Systems for Embodied AI \u00b7 Multi-Agent Embodied Systems with Shared Visual Understanding \u00b7 World Models & Visual Cognitions for Embodied Agents \u00b7 Image Quality & Active Perception for Robots",
+        "\ud83d\udc68\u200d\ud83d\udd2c Supervisor(s): Prof. Fakhri Karray & Prof. Zhou Wang"
       ]
     },
     {
@@ -75,8 +75,8 @@
       "endDate": "2026-04-30",
       "score": "",
       "courses": [
-        "📝 Thesis: \u201cAudio-Visual Feature Fusion through Transformers for Automated Depression Screening in Social Media Content.\u201d",
-        "👨\u200d🔬 Supervisor(s): Prof. Fakhri Karray & Prof. Pin-Han Ho",
+        "\ud83d\udcdd Thesis: \u201cAudio-Visual Feature Fusion through Transformers for Automated Depression Screening in Social Media Content.\u201d",
+        "\ud83d\udc68\u200d\ud83d\udd2c Supervisor(s): Prof. Fakhri Karray & Prof. Pin-Han Ho",
         "Link: https://uwspace.uwaterloo.ca/items/27dcb916-d81b-47ab-9ea7-676c054ef194"
       ]
     },
@@ -90,8 +90,8 @@
       "endDate": "2019-02-19",
       "score": "",
       "courses": [
-        "📝 Thesis: \u201cA Study on Non-Invasive Hemoglobin Measurement Techniques and Predictions.\u201d",
-        "👨\u200d🔬 Supervisor: Prof. Dr. M.M.A Hashem"
+        "\ud83d\udcdd Thesis: \u201cA Study on Non-Invasive Hemoglobin Measurement Techniques and Predictions.\u201d",
+        "\ud83d\udc68\u200d\ud83d\udd2c Supervisor: Prof. Dr. M.M.A Hashem"
       ]
     }
   ],
@@ -227,7 +227,7 @@
     },
     {
       "name": "Hemoglobin and glucose level estimation from PPG characteristics features of fingertip video using MGGP-based model",
-      "publisher": "Elsevier — Biomedical Signal Processing and Control",
+      "publisher": "Elsevier \u2014 Biomedical Signal Processing and Control",
       "releaseDate": "2021-03-04",
       "url": "https://www.sciencedirect.com/science/article/pii/S1746809421000756"
     },
@@ -258,52 +258,52 @@
   ],
   "awards": [
     {
-      "title": "🏆 IEEE Kitchener-Waterloo Section Scholarship",
+      "title": "\ud83c\udfc6 IEEE Kitchener-Waterloo Section Scholarship",
       "date": "2026",
       "awarder": "IEEE Kitchener-Waterloo Section, CA",
-      "summary": "🏅 Graduate scholarship recognizing PhD research on world models for embodied AI agents."
+      "summary": "\ud83c\udfc5 Graduate scholarship recognizing PhD research on world models for embodied AI agents."
     },
     {
-      "title": "🏅🌟 Student Term Activity Report (STAR) Award (Spring)",
+      "title": "\ud83c\udfc5\ud83c\udf1f Student Term Activity Report (STAR) Award (Spring)",
       "date": "2026",
       "awarder": "UWaterloo, CA",
-      "summary": "🏅 Awarded for exceptional merit in research and academics. 💰 Valued at CAD $1,500."
+      "summary": "\ud83c\udfc5 Awarded for exceptional merit in research and academics. \ud83d\udcb0 Valued at CAD $1,500."
     },
     {
-      "title": "🏅 Faculty of Engineering (FOE) Award (Spring)",
+      "title": "\ud83c\udfc5 Faculty of Engineering (FOE) Award (Spring)",
       "date": "2025",
       "awarder": "UWaterloo, CA",
-      "summary": "🏅 Awarded for exceptional merit in research and academics. 💰 Valued at CAD $1,500."
+      "summary": "\ud83c\udfc5 Awarded for exceptional merit in research and academics. \ud83d\udcb0 Valued at CAD $1,500."
     },
     {
-      "title": "🏆 Best Poster Award",
+      "title": "\ud83c\udfc6 Best Poster Award",
       "date": "2025",
       "awarder": "ICCV, USA",
-      "summary": "🥇 Awarded at the 1st Multimodal Sign Language Recognition Workshop at ICCV 2025."
+      "summary": "\ud83e\udd47 Awarded at the 1st Multimodal Sign Language Recognition Workshop at ICCV 2025."
     },
     {
-      "title": "🥈 Winner (2nd) of MSLR-2025 Challenge",
+      "title": "\ud83e\udd48 Winner (2nd) of MSLR-2025 Challenge",
       "date": "2025",
       "awarder": "ICCV, USA",
-      "summary": "🎯 Secured 2nd place in The First Multimodal Sign Language Recognition Challenge. 💰 Valued at USD $750."
+      "summary": "\ud83c\udfaf Secured 2nd place in The First Multimodal Sign Language Recognition Challenge. \ud83d\udcb0 Valued at USD $750."
     },
     {
-      "title": "🏅 Faculty of Engineering (FOE) Award (Winter)",
+      "title": "\ud83c\udfc5 Faculty of Engineering (FOE) Award (Winter)",
       "date": "2025",
       "awarder": "UWaterloo, CA",
-      "summary": "🏅 Awarded for exceptional merit in research and academics. 💰 Valued at CAD $1,500."
+      "summary": "\ud83c\udfc5 Awarded for exceptional merit in research and academics. \ud83d\udcb0 Valued at CAD $1,500."
     },
     {
-      "title": "📚 Graduate Student Contingency Bursary",
+      "title": "\ud83d\udcda Graduate Student Contingency Bursary",
       "date": "2025",
       "awarder": "UWaterloo, CA",
-      "summary": "🎓 Competitive bursary for graduate students with strong academic standing. 💰 Valued at CAD $5,000."
+      "summary": "\ud83c\udf93 Competitive bursary for graduate students with strong academic standing. \ud83d\udcb0 Valued at CAD $5,000."
     },
     {
-      "title": "🌟 MASc - Graduate Research Studentship (GRS)",
+      "title": "\ud83c\udf1f MASc - Graduate Research Studentship (GRS)",
       "date": "2024 - 2026",
       "awarder": "UWaterloo, CA",
-      "summary": "🎓 Merit-based studentship supporting full-time thesis research in ECE. 💰 Valued at CAD $18,000/yr."
+      "summary": "\ud83c\udf93 Merit-based studentship supporting full-time thesis research in ECE. \ud83d\udcb0 Valued at CAD $18,000/yr."
     }
   ],
   "volunteer": [
@@ -314,12 +314,12 @@
       "endDate": "",
       "summary": "Serving as an invited peer reviewer for leading AI/ML conferences and journals, evaluating research in computer vision, multimodal learning, and deep learning.",
       "highlights": [
-        "👁️ ICCV 2025 — IEEE/CVF International Conference on Computer Vision",
-        "🧠 NeurIPS 2025 — Workshop on Music and Machine Learning (MusIML)",
-        "⚙️ IEEE SMC 2025 — International Conference on Systems, Man, and Cybernetics",
-        "🫀 IEEE IJCNN 2025 — International Joint Conference on Neural Networks",
-        "📡 IEEE EICT 2025 — Int'l Conference on Electrical Information and Communication Technology",
-        "📚 PLOS One (2023–Present) — Peer-reviewed open access scientific journal"
+        "\ud83d\udc41\ufe0f ICCV 2025 \u2014 IEEE/CVF International Conference on Computer Vision",
+        "\ud83e\udde0 NeurIPS 2025 \u2014 Workshop on Music and Machine Learning (MusIML)",
+        "\u2699\ufe0f IEEE SMC 2025 \u2014 International Conference on Systems, Man, and Cybernetics",
+        "\ud83e\udec0 IEEE IJCNN 2025 \u2014 International Joint Conference on Neural Networks",
+        "\ud83d\udce1 IEEE EICT 2025 \u2014 Int'l Conference on Electrical Information and Communication Technology",
+        "\ud83d\udcda PLOS One (2023\u2013Present) \u2014 Peer-reviewed open access scientific journal"
       ]
     }
   ],
@@ -435,19 +435,43 @@
   ],
   "interests": [
     {
-      "name": "Large Language Models",
-      "icon": "fa-solid fa-robot",
+      "name": "Embodied AI & Active Perception",
+      "icon": "fa-solid fa-eye",
       "keywords": [
-        "Transformer Architectures",
-        "Natural Language Understanding",
-        "GPT / LLaMA / Gemma",
-        "Instruction Tuning & RLHF",
-        "Retrieval-Augmented Generation (RAG)",
-        "Agentic Systems & Tool Use"
+        "Image Quality for Robots (Embodied IQA)",
+        "Task-Aware Quality Assessment",
+        "Active Perception & View Selection",
+        "Embodied AI",
+        "Multi-Agent Systems",
+        "Shared Visual Understanding"
       ]
     },
     {
-      "name": "Multimodal Machine Learning",
+      "name": "World Models & Visual Cognition",
+      "icon": "fa-solid fa-globe",
+      "keywords": [
+        "World Models",
+        "Latent Dynamics & Learned Simulators",
+        "Visual Cognition",
+        "Spatial Intelligence",
+        "Vision-Language-Action Models",
+        "Predictive Representations"
+      ]
+    },
+    {
+      "name": "Language Models & Agents",
+      "icon": "fa-solid fa-robot",
+      "keywords": [
+        "Agentic Systems & Tool Use",
+        "Reinforcement Learning for Language Models",
+        "Small Language Models",
+        "Instruction Tuning & RLHF",
+        "Retrieval-Augmented Generation (RAG)",
+        "Multimodal AI Agents"
+      ]
+    },
+    {
+      "name": "Multimodal Learning & Computer Vision",
       "icon": "fa-solid fa-diagram-project",
       "keywords": [
         "Vision-Language Models",
@@ -456,30 +480,6 @@
         "Sign Language Recognition",
         "Depression Detection (Multimodal)",
         "Medical Image Analysis"
-      ]
-    },
-    {
-      "name": "AI Agents & Embodied Intelligence",
-      "icon": "fa-solid fa-microchip",
-      "keywords": [
-        "Multi-Agent Systems",
-        "Embodied AI",
-        "Visual Cognition & World Models",
-        "Human-Centered Machine Intelligence",
-        "Multimodal AI Agents",
-        "Shared Visual Understanding"
-      ]
-    },
-    {
-      "name": "Deep Learning & Computer Vision",
-      "icon": "fa-solid fa-eye",
-      "keywords": [
-        "Convolutional Neural Networks",
-        "Vision Transformers (ViT)",
-        "Object Detection & Segmentation",
-        "Whole Slide Image Analysis",
-        "Graph Neural Networks",
-        "Self-Supervised & Contrastive Learning"
       ]
     }
   ]

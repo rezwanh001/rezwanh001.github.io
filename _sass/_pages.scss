@@ -1145,3 +1145,37 @@ html[data-theme="dark"] .publications ol.bibliography li {
   .pub-impact-badge { color: #fbc65a; }
   .links a.award.btn { color: #ff9a94; border-color: #ff9a94; i { color: #ff9a94; } }
 }
+
+// ── "Cited by" in Google Scholar's blue ──
+.publications ol.bibliography li .links a.btn-citations {
+  padding-right: 0.3rem;
+  border-color: rgba(26, 115, 232, 0.4);
+  background: rgba(26, 115, 232, 0.07);
+  color: #1558b8;
+
+  i {
+    color: #1a73e8;
+    opacity: 1;
+  }
+  b {
+    margin-left: 0.15rem;
+    padding: 0.08rem 0.5rem;
+    border-radius: 99px;
+    background: #1a6be0;
+    color: #fff;
+    font-weight: 700;
+  }
+  &:hover {
+    border-color: #1a73e8;
+    background: rgba(26, 115, 232, 0.14);
+  }
+}
+html[data-theme="dark"] .publications ol.bibliography li .links a.btn-citations {
+  border-color: rgba(138, 180, 248, 0.45);
+  background: rgba(138, 180, 248, 0.1);
+  color: #a8c7fa;
+
+  i {
+    color: #8ab4f8;
+  }
+}

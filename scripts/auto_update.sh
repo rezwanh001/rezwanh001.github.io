@@ -4,10 +4,11 @@
 #   Google Scholar citations   _data/scholar.yml, _data/scholar_citations.yml
 #   GitHub stars and followers _data/repositories.yml
 #   The Brain Prism videos     _data/brainprism.json
+#   The paid domain            moves the site to rezwanh001.github.io if it is not renewed
 # Anything that changed is committed and pushed to master, which redeploys the site.
 #
 # It works in its own clone, never in the folder you edit, and only ever commits the
-# files listed above. GitHub's runners cannot do this: Google Scholar blocks them.
+# files listed above (and CNAME and _config.yml when it leaves the domain). GitHub's runners cannot do this: Google Scholar blocks them.
 #
 #   scripts/auto_update.sh             update and publish
 #   scripts/auto_update.sh --dry-run   fetch and show the changes, publish nothing
@@ -45,6 +46,8 @@ git reset --quiet --hard origin/master
 
 # Each source fails on its own: one that is blocked today must not hold back the others.
 TOKEN=$(gh auth token --user "$ACCOUNT")
+# If the paid domain is not renewed, move the site to the GitHub address (see check_domain.py).
+GH_TOKEN=$TOKEN "$PYTHON" scripts/check_domain.py ${DRY_RUN:+--dry-run} || echo "! domain check failed"
 [[ $DRY_RUN ]] || "$PYTHON" scripts/scholar_monitor.py || echo "! Scholar monitor failed"
 "$PYTHON" scripts/fetch_citations.py || { echo "! citations failed"; git checkout --quiet -- _data/scholar.yml _data/scholar_citations.yml; }
 GITHUB_TOKEN=$TOKEN "$PYTHON" scripts/fetch_github.py || { echo "! GitHub failed"; git checkout --quiet -- _data/repositories.yml; }

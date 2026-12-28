@@ -11,7 +11,7 @@ featured: false
 
 authors:
   - name: Md Rezwanul Haque
-    url: "https://rezwan.xyz/"
+    url: "https://rezwanh001.github.io/"
     affiliations:
       name: CPAMI Lab, University of Waterloo
 
@@ -545,7 +545,7 @@ If this is useful for your own work, please cite the **primary sources** in the 
   author       = {Md Rezwanul Haque},
   title        = {World Models --- Part 1: Inside the Latent (VAEs, RSSM, and Learning in a Dream)},
   year         = {2026},
-  howpublished = {\url{https://rezwan.xyz/blog/2026/world-models-latent-dynamics/}}
+  howpublished = {\url{https://rezwanh001.github.io/blog/2026/world-models-latent-dynamics/}}
 }
 ```
 

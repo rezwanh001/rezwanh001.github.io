@@ -55,6 +55,6 @@ jobs:
           curl -s \
             -H "Title: Google Scholar updated" \
             -H "Tags: chart_with_upwards_trend,books" \
-            -H "Click: https://rezwan.xyz/publications/" \
+            -H "Click: https://rezwanh001.github.io/publications/" \
             -d "$STATS" \
             "https://ntfy.sh/${TOPIC}" || true

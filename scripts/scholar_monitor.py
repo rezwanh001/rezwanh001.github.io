@@ -47,7 +47,7 @@ STATE_FILE = os.path.expanduser("~/.scholar_monitor_state.json")
 
 SCHOLAR_USER_ID = "HaI-oFUAAAAJ"
 NTFY_TOPIC = os.environ.get("NTFY_TOPIC", "rezwan-scholar-af8aafafff")
-PUBLICATIONS_URL = "https://rezwan.xyz/publications/"
+PUBLICATIONS_URL = "https://rezwanh001.github.io/publications/"
 
 USER_AGENTS = [
     "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "

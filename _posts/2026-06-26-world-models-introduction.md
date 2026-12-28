@@ -11,7 +11,7 @@ featured: false
 
 authors:
   - name: Md Rezwanul Haque
-    url: "https://rezwan.xyz/"
+    url: "https://rezwanh001.github.io/"
     affiliations:
       name: CPAMI Lab, University of Waterloo
 
@@ -547,7 +547,7 @@ If this series is useful for your work, please cite the **primary sources** list
   author = {Md Rezwanul Haque},
   title  = {World Models --- Part 0: From Language Models to World Models},
   year   = {2026},
-  howpublished = {\url{https://rezwan.xyz/blog/2026/world-models-introduction/}},
+  howpublished = {\url{https://rezwanh001.github.io/blog/2026/world-models-introduction/}},
   note   = {Blog post, CPAMI Lab, University of Waterloo}
 }
 ```

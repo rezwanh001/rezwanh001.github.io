@@ -153,3 +153,15 @@ need `requests beautifulsoup4 pyyaml` (`pip install requests beautifulsoup4 pyya
   `~/.git-credentials` on the server — never in a tracked file. `.gitignore` covers
   `__pycache__/`, `*.pyc`, `papers.bib.bak`.
 - Based on [al-folio](https://github.com/alshedivat/al-folio) (MIT).
+
+## If the domain `rezwan.xyz` is given up
+
+Everything is stored in this repository, and the site also works at <https://rezwanh001.github.io>. While the
+domain is set, GitHub forwards that address to `rezwan.xyz`, so switch before the domain expires (25 June 2027):
+
+```bash
+scripts/use_github_address.sh        # show what would change
+scripts/use_github_address.sh --go   # do it
+```
+
+For links that must always work, use `https://rezwanh001.github.io/...`.

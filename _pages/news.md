@@ -3,6 +3,8 @@ layout: page
 hero: true
 title: news
 permalink: /news/
+nav: true
+nav_order: 8
 seo_description: Awards, papers, talks and milestones from Md Rezwanul Haque, PhD student at the University of Waterloo.
 ---
 

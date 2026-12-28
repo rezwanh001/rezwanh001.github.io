@@ -1179,3 +1179,64 @@ html[data-theme="dark"] .publications ol.bibliography li .links a.btn-citations 
     color: #8ab4f8;
   }
 }
+
+// ── Top menu: eleven entries on one line, and a solid drop-down ──
+@media (min-width: 992px) {
+  .navbar.navbar-light .navbar-nav {
+    align-items: center;
+
+    .nav-item .nav-link {
+      padding-right: 0.42rem;
+      padding-left: 0.42rem;
+      white-space: nowrap;
+    }
+  }
+}
+.navbar .dropdown-menu {
+  padding: 0.4rem;
+  border-radius: 14px;
+  background-color: var(--global-card-bg-color);
+  box-shadow: 0 14px 34px rgba(40, 15, 60, 0.16);
+
+  .dropdown-item {
+    padding: 0.5rem 0.85rem;
+    border-radius: 9px;
+    font-weight: 500;
+
+    &:hover,
+    &:focus {
+      background-color: rgba(var(--global-theme-color-rgb), 0.08);
+      color: var(--global-theme-color);
+    }
+    &.active,
+    &:active {
+      background-color: rgba(var(--global-theme-color-rgb), 0.12);
+      color: var(--global-theme-color);
+      font-weight: 700;
+    }
+  }
+}
+// Phones and tablets: a solid menu, and "more" opens in place instead of over the buttons below it
+@media (max-width: 991.98px) {
+  .navbar {
+    background-color: var(--global-bg-color);
+  }
+  .navbar .navbar-collapse {
+    max-height: calc(100vh - 57px); // short screens can scroll to the last button
+    max-height: calc(100dvh - 57px);
+    overflow-y: auto;
+  }
+  .navbar.navbar-light .navbar-nav .nav-item:not(.active) > .nav-link {
+    font-weight: 400;
+  }
+  .navbar .navbar-nav .dropdown-menu {
+    position: static !important; // the drop-down script sets both on the element
+    transform: none !important;
+    float: none;
+    margin: 0.2rem 0 0.5rem;
+    border: 0;
+    background-color: rgba(var(--global-theme-color-rgb), 0.06);
+    box-shadow: none;
+    text-align: right;
+  }
+}

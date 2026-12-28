@@ -246,8 +246,8 @@ ul.task-list input[type="checkbox"] {
 .navbar {
   box-shadow: none;
   border-bottom: 1px solid var(--global-divider-color);
-  background-color: var(--global-bg-color);
-  opacity: 0.95;
+  // Only the bar lets the page shine through, not the drop-down in it
+  background-color: color-mix(in srgb, var(--global-bg-color) 95%, transparent);
 }
 
 .navbar .dropdown-menu {
@@ -307,7 +307,7 @@ ul.task-list input[type="checkbox"] {
   }
 
   // Gorgeous animated gradient underline (desktop navbar only).
-  @media (min-width: 576px) {
+  @media (min-width: 992px) {
     .navbar-nav .nav-item .nav-link {
       position: relative;
       font-weight: 500;
@@ -404,17 +404,6 @@ ul.task-list input[type="checkbox"] {
 
   .bottom-bar {
     transform: rotate(0);
-  }
-}
-
-// Tablets: only the search icon fits in the menu
-@media (min-width: 576px) and (max-width: 991.98px) {
-  #search-toggle .nav-link {
-    font-size: 0;
-
-    i {
-      font-size: 1rem;
-    }
   }
 }
 

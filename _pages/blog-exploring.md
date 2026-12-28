@@ -4,7 +4,8 @@ hero: true
 permalink: /blog/exploring/
 title: exploring
 description: "A visual log — photos and videos from places I have visited, gathered by spot."
-nav: false
+nav: true
+nav_order: 9
 ---
 
 {% capture art %}{% include fan.liquid kind='wide' images='/assets/img/exploring/quebec/IMG_6705.jpg|/assets/img/exploring/niagara/IMG_7252.jpg|/assets/img/exploring/niagara/IMG_7215.jpg' %}{% endcapture %}

@@ -10,10 +10,49 @@
   intro: From the Peace Bridge down through the hills of Pennsylvania to New York City, then home by way of Delaware, Maryland and the Susquehanna. Every picture sits at the place and time it was taken.
   states: [New York, Pennsylvania, New Jersey, Delaware, Maryland]
   map: trips/newyork-2026.svg
+  films: # YouTube videos of the trip; a day points to its films with "films: [1, 2]"
+    title: The trip on film
+    intro: Five short films made from our own pictures and clips. Press play once and they follow one another.
+    summary: 5 films, 11 minutes
+    playlist: PLcROngCXO2I0
+    channel: https://www.youtube.com/@TheBrainPrism
+    channel_name: The Brain Prism
+    list:
+      - id: j58j8atAxrI
+        name: The Road East
+        place: Buffalo to the Delaware Water Gap
+        date: 30 – 31 July
+        length: "2:08"
+        text: From the shore of Lake Erie into Pennsylvania, to a river that cuts a mountain in two, and over the Goethals Bridge into New York City.
+      - id: 6zD1FdEDw70
+        name: The Free Boat Past the Statue of Liberty
+        place: Staten Island Ferry
+        date: 31 July
+        length: "2:09"
+        text: A ferry that costs nothing, the Statue of Liberty twice, a walk through The Battery, and the sail back at sunset.
+      - id: BPWF1Nq_Mhw
+        name: Under the River, Over the Bridge
+        place: Manhattan to Queens
+        date: 1 August
+        length: "2:17"
+        text: Two ways onto the island of Manhattan, the Holland Tunnel and the Brooklyn Bridge, and on to Jackson Heights, where the signs change language.
+      - id: 9qVhThuSZtQ
+        name: From Blue to Neon
+        place: Central Park to Times Square at night
+        date: 1 August
+        length: "2:03"
+        text: Central Park by pedicab, the windows coming on at blue hour, and the evening ending under the lights of Times Square.
+      - id: 8qUwjrWnB2E
+        name: The Long Way Home
+        place: Delaware, Maryland and the Appalachians
+        date: 2 – 3 August
+        length: "2:23"
+        text: Over the Delaware Memorial Bridge, through rainy Baltimore, up Route 15 between the Appalachian ridges, and back to Buffalo.
   days:
     - date: Thursday, 30 July
       title: "Across the border"
       states: "New York"
+      films: [1]
       stops:
         - place: "Peace Bridge, Buffalo"
           area: "New York"
@@ -24,6 +63,7 @@
     - date: Friday, 31 July
       title: "Through the mountains to the harbour"
       states: "Pennsylvania, New Jersey, New York"
+      films: [1, 2]
       stops:
         - place: "Delaware Water Gap"
           area: "Pennsylvania and New Jersey"
@@ -69,6 +109,7 @@
     - date: Saturday, 1 August
       title: "A full day in the city"
       states: "New York"
+      films: [3, 4]
       stops:
         - place: "Holland Tunnel"
           area: "New Jersey to Manhattan"
@@ -137,6 +178,7 @@
     - date: Sunday, 2 August
       title: "Four states and a lot of rain"
       states: "New Jersey, Delaware, Maryland, Pennsylvania"
+      films: [5]
       stops:
         - place: "Delaware Memorial Bridge"
           area: "New Jersey to Delaware"
@@ -161,6 +203,7 @@
     - date: Monday, 3 August
       title: "Home through the hills"
       states: "Pennsylvania, New York"
+      films: [5]
       stops:
         - place: "Susquehanna Valley"
           area: "Pennsylvania"

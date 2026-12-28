@@ -71,3 +71,4 @@ nav_order: 9
 
 {% include blog_styles.liquid %}
 {% include media_lightbox.liquid %}
+<script defer src="{{ '/assets/js/trip-films.js' | relative_url | bust_file_cache }}"></script>

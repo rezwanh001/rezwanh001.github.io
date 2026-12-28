@@ -10,6 +10,7 @@
     <span class="exp-fold-meta">
       <span class="exp-count"><i class="fa-solid fa-image" aria-hidden="true"></i> {{ trip_imgs }}<span class="visually-hidden"> photos</span></span>
       <span class="exp-count"><i class="fa-solid fa-video" aria-hidden="true"></i> {{ trip_vids }}<span class="visually-hidden"> videos</span></span>
+      {% if trip.films %}<span class="exp-count"><i class="fa-solid fa-clapperboard" aria-hidden="true"></i> {{ trip.films.list.size }}<span class="visually-hidden"> films</span></span>{% endif %}
       <i class="fa-solid fa-chevron-down exp-fold-chevron" aria-hidden="true"></i>
     </span>
   </summary>
@@ -19,6 +20,7 @@
         <p class="trip-dates"><i class="fa-regular fa-calendar" aria-hidden="true"></i> {{ trip.dates }}</p>
         <p class="exp-loc-tag">{{ trip.tag }}</p>
         <p class="exp-loc-intro">{{ trip.intro }}</p>
+        {% if trip.films %}{% assign one = trip.films.list | first %}<a class="film-start" href="https://www.youtube.com/watch?v={{ one.id }}&list={{ trip.films.playlist }}" target="_blank" rel="noopener" data-film="0"><i class="fa-solid fa-play" aria-hidden="true"></i> Watch the trip <span>{{ trip.films.summary }}</span></a>{% endif %}
         <ul class="trip-states">{% for s in trip.states %}<li>{{ s }}</li>{% endfor %}</ul>
         <nav class="trip-nav" aria-label="Days of the trip">
           {% for day in trip.days %}<a href="#{{ trip.id }}-day-{{ forloop.index }}"><b>Day {{ forloop.index }}</b> {{ day.title }}</a>{% endfor %}
@@ -26,11 +28,19 @@
       </div>
       {% if trip.map %}<div class="trip-map-box">{% include {{ trip.map }} %}</div>{% endif %}
     </div>
+    {% if trip.films %}{% include trip_films.liquid trip=trip %}{% endif %}
     {% for day in trip.days %}
     <section class="trip-day" id="{{ trip.id }}-day-{{ forloop.index }}">
       <div class="trip-day-head">
         <span class="trip-day-num" aria-hidden="true">{{ forloop.index }}</span>
         <div><h2 class="trip-day-title">{{ day.title }}</h2><p class="trip-day-date">{{ day.date }} <span>{{ day.states }}</span></p></div>
+        {% if day.films %}
+        <div class="film-days">
+          {% for n in day.films %}{% assign i = n | minus: 1 %}{% assign f = trip.films.list[i] %}
+          <a class="film-day" href="https://www.youtube.com/watch?v={{ f.id }}&list={{ trip.films.playlist }}" target="_blank" rel="noopener" data-film="{{ i }}"><i class="fa-solid fa-play" aria-hidden="true"></i><span><small>Watch part {{ n }}, {{ f.length }}</small>{{ f.name }}</span></a>
+          {% endfor %}
+        </div>
+        {% endif %}
       </div>
       <div class="trip-stops">
         {% for stop in day.stops %}

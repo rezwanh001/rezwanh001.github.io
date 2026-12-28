@@ -7,7 +7,7 @@
   dates: 30 July – 3 August 2026
   region: Five states · USA
   tag: Five days, five states, and one long evening in Manhattan.
-  intro: From the Peace Bridge down through the hills of Pennsylvania to New York City, then home by way of Delaware, Maryland and the Susquehanna. Every picture sits at the place and time it was taken.
+  intro: From the Peace Bridge down through the hills of Pennsylvania to New York City, then home to Waterloo by way of Delaware, Maryland and the Susquehanna. Every picture sits at the place and time it was taken.
   states: [New York, Pennsylvania, New Jersey, Delaware, Maryland]
   map: trips/newyork-2026.svg
   films: # YouTube videos of the trip; a day points to its films with "films: [1, 2]"
@@ -239,13 +239,46 @@
   dates: 1 – 6 June 2026
   region: Québec · Canada
   tag: A walled city, a waterfall taller than Niagara, and every colour of evening.
-  intro: From Toronto past Kingston and Montréal, along the St. Lawrence to Québec City, and back again in six days. Every picture sits at the place and time it was taken.
+  intro: From home in Waterloo past Toronto, Kingston and Montréal, along the St. Lawrence to Québec City, and back again in six days. Every picture sits at the place and time it was taken.
   states: [Ontario, Québec]
   map: trips/quebec-2026.svg
+  films:
+    title: The trip on film
+    intro: Four short films made from our own pictures and clips. Press play once and they follow one another.
+    summary: 4 films, 8 minutes
+    playlist: PLcROngCXO2I0
+    channel: https://www.youtube.com/@TheBrainPrism
+    channel_name: The Brain Prism
+    list:
+      - id: hrk_sWid1-U
+        name: Where the River Narrows
+        place: Ontario to Québec City
+        date: 1 – 2 June
+        length: "1:57"
+        text: East along the St. Lawrence, over the longest suspension bridge in Canada, and into the old port of Québec City as the sunset begins.
+      - id: HMBIc4AZaFs
+        name: Taller Than Niagara
+        place: Parliament Hill and Montmorency Falls
+        date: 3 June
+        length: "1:52"
+        text: A waterfall 83 metres high, a footbridge right across the top of it, and a rainbow in the spray below.
+      - id: LlqGTDuYz9k
+        name: Blue Hour in Old Québec
+        place: Petit Champlain to Château Frontenac
+        date: 3 June
+        length: "1:52"
+        text: A street under a roof of umbrellas, the square where the city began in 1608, and the castle on the cliff at night.
+      - id: 6v1ESPlWYY8
+        name: The City Inside the Walls
+        place: Upper Town, Montréal and the road home
+        date: 4 – 6 June
+        length: "2:06"
+        text: In through the city gate to the Plains of Abraham and Dufferin Terrace, a morning at Photonics North, and home through the fog.
   days:
     - date: Monday, 1 June
       title: "Setting off"
       states: "Ontario"
+      films: [1]
       stops:
         - place: "Toronto Pearson"
           area: "Ontario"
@@ -255,6 +288,7 @@
     - date: Tuesday, 2 June
       title: "Along the St. Lawrence to Québec City"
       states: "Québec"
+      films: [1]
       stops:
         - place: "St. Lawrence River"
           area: "Near Salaberry-de-Valleyfield, Québec"
@@ -292,6 +326,7 @@
     - date: Wednesday, 3 June
       title: "A waterfall by day, the old town by night"
       states: "Québec"
+      films: [2, 3]
       stops:
         - place: "Parliament Hill"
           area: "Québec City"
@@ -349,6 +384,7 @@
     - date: Thursday, 4 June
       title: "Upper Town, on foot and by car"
       states: "Québec"
+      films: [4]
       stops:
         - place: "Autoroute by the falls"
           area: "Beauport, Québec City"
@@ -423,6 +459,7 @@
     - date: Friday, 5 June
       title: "Photonics North, then Montréal"
       states: "Québec"
+      films: [4]
       stops:
         - place: "Québec City Convention Centre"
           area: "Québec City"
@@ -442,6 +479,7 @@
     - date: Saturday, 6 June
       title: "Home through the fog"
       states: "Ontario"
+      films: [4]
       stops:
         - place: "Highway 401"
           area: "Near Trenton and Brighton, Ontario"

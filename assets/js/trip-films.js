@@ -1,11 +1,13 @@
 /*
  * Films of a trip on the Exploring page (_includes/trip_films.liquid).
  * Any [data-film] link inside a trip plays on its big screen, and the next film follows by itself.
+ * Only one trip plays at a time.
  * Nothing is loaded from the player host until somebody presses play. Without JavaScript the links open YouTube.
  */
 (() => {
   "use strict";
   const HOST = "https://www.youtube-nocookie.com";
+  const stops = [];
 
   document.querySelectorAll("[data-films]").forEach((box) => {
     const trip = box.closest("details") || document;
@@ -34,8 +36,10 @@
       poster.querySelector("img").src = `https://i.ytimg.com/vi_webp/${films[index].dataset.id}/maxresdefault.webp`;
       screen.replaceChildren(poster);
     };
+    stops.push(stop);
 
     const play = (i) => {
+      stops.forEach((other) => other === stop || other());
       mark(i);
       player = document.createElement("iframe");
       player.src = `${HOST}/embed/${films[i].dataset.id}?autoplay=1&rel=0&playsinline=1&enablejsapi=1&origin=${encodeURIComponent(location.origin)}`;

@@ -2,8 +2,6 @@
 layout: about
 title: about
 permalink: /
-tagline: Teaching robots to judge what they see, and to choose where to look next.
-tagline_emoji: 👁️🤖🧭
 role: PhD Student
 affiliation: >
   <a href="https://uwaterloo.ca/electrical-computer-engineering/">Electrical and Computer Engineering</a>,

@@ -6,7 +6,8 @@ role: PhD Student
 affiliation: >
   <a href="https://uwaterloo.ca/electrical-computer-engineering/">Electrical and Computer Engineering</a>,
   <a href="https://uwaterloo.ca/">University of Waterloo</a> ·
-  <a href="https://uwaterloo.ca/centre-pattern-analysis-machine-intelligence/">CPAMI Lab</a>
+  <a href="https://uwaterloo.ca/centre-pattern-analysis-machine-intelligence/">CPAMI</a> &amp;
+  <a href="https://ivc.uwaterloo.ca/">IVC</a> Labs
 location: Waterloo, Ontario, Canada
 photo: /assets/img/rezwan_profile_pic.jpg
 

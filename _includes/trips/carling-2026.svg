@@ -1,0 +1,17 @@
+<svg class="trip-map" viewBox="0 0 810 640" role="img" aria-label="Map of the route: Waterloo, Barrie, Parry Sound and Carling, then back through Rosseau and Gravenhurst">
+  <path class="tm-state" fill-rule="evenodd" d="M327.7 -54.5L335 -7.8L359 36.3L375.5 62.3L373.7 77.9L395.8 88.3L403.2 103.8L432.6 102.5L434.5 140.2L451 168.7L465.8 192.1L475 225.8L493.4 244L482.3 258.3L460.2 254.4L449.2 241.4L417.9 236.2L421.6 251.8L443.7 290.7L438.1 314.1L401.3 319.3L359 306.3L333.2 290.7L287.2 282.9L268.8 301.1L266.9 264.8L235.6 254.4L248.5 223.2L211.7 192.1L189.6 145.4L136.2 124.6L123.3 140.2L156.5 184.3L187.8 210.3L206.2 282.9L187.8 321.9L147.3 366L139.9 404.9L125.2 519.1L117.8 630.8L92 685.3L625.9 711.2L613 643.7L552.3 664.5L480.5 635.9L504.4 597L556 547.7L589.1 526.9L625.9 501L681.1 482.8L810 464.6L846.8 456.8L846.8 -54.5ZM500.7 353L515.5 342.6L539.4 337.4L550.4 301.1L579.9 314.1L596.5 340L589.1 366L561.5 368.6L539.4 397.1L526.5 394.5L532 363.4L519.1 355.6Z"/>
+  <path class="tm-state" d="M-36.8 -67.5L-36.8 23.4L36.8 54.5L110.5 54.5L119.7 -2.6L101.3 -67.5Z"/>
+  <path class="tm-state" d="M616.7 711.2L616.7 643.7L718 615.2L883.6 643.7L883.6 711.2Z"/>
+  <text class="tm-abbr" x="79.2" y="257.0">LAKE HURON</text>
+  <text class="tm-abbr" x="298.2" y="179.1">GEORGIAN BAY</text>
+  <text class="tm-abbr" x="677.5" y="555.5">LAKE ONTARIO</text>
+  <text class="tm-abbr" x="708.8" y="257.0">ONTARIO</text>
+  <path class="tm-route" d="M346.1 590.8L356.6 557.6L382.9 519.1L423.4 472.4L436.3 454.2L452.9 441.3L467.6 420.5L487.8 407.5L509.9 397.1L497 353L495.4 324.5L490.6 244L484.2 181.7L463.9 114.2L451.8 109L439.2 98.6L431.1 89.3L423.4 81.8L412 80.5L395.8 81.5L381.1 77.9"/>
+  <path class="tm-route" d="M463.9 114.2L486 122L508.1 126.2L523.2 134.5L541.2 134.5L570.7 142.8L568.8 181.7L557.8 212.8L565.2 257L548.6 293.3L511.8 334.8L497 353L509.9 397.1L521 464.6L526.5 511.3L478.6 557.6L451 581.4L405 591.8L346.1 590.8"/>
+  <circle class="tm-dot" cx="346.1" cy="590.8" r="5.5"/><text class="tm-label" x="332.1" y="598.8" text-anchor="end">Waterloo</text>
+  <circle class="tm-dot" cx="497.0" cy="353.0" r="5.5"/><text class="tm-label" x="483.0" y="361.0" text-anchor="end">Barrie</text>
+  <circle class="tm-dot" cx="439.2" cy="98.6" r="5.5"/><text class="tm-label" x="451.2" y="86.6" text-anchor="start">Parry Sound</text>
+  <circle class="tm-dot" cx="508.1" cy="126.2" r="5.5"/><text class="tm-label" x="516.1" y="112.2" text-anchor="start">Rosseau</text>
+  <circle class="tm-dot" cx="557.8" cy="212.8" r="5.5"/><text class="tm-label" x="571.8" y="220.8" text-anchor="start">Gravenhurst</text>
+  <circle class="tm-dot" cx="381.1" cy="77.9" r="8"/><text class="tm-label is-big" x="365.1" y="75.9" text-anchor="end">Carling</text>
+</svg>

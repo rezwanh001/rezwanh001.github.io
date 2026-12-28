@@ -8,7 +8,7 @@ nav: true
 nav_order: 9
 ---
 
-{% capture art %}{% include fan.liquid kind='wide' images='/assets/img/exploring/quebec/qc26-seminary-at-sunset.jpg|/assets/img/exploring/newyork/ny26-lower-manhattan.jpg|/assets/img/exploring/niagara/IMG_7252.jpg' %}{% endcapture %}
+{% capture art %}{% include fan.liquid kind='wide' images='/assets/img/exploring/carling/ca26-morning-road.jpg|/assets/img/exploring/quebec/qc26-seminary-at-sunset.jpg|/assets/img/exploring/newyork/ny26-lower-manhattan.jpg' %}{% endcapture %}
 {% include page_hero.liquid title='Exploring' eyebrow='Photo log' icon='fa-solid fa-compass' lead='Photos and short videos from places I have visited, gathered by spot. Tap any picture to open it.' art=art back='/blog/' back_label='All blogs' %}
 
 <!-- ═══════════════════════════ Exploring ═══════════════════════════ -->

@@ -1,6 +1,140 @@
 # Trips on the Exploring page, newest first. Each photo or clip is a file in
 # assets/img/exploring/<folder>/ (.mp4 = clip). w and h are its size in pixels, "at" is the local time.
 # After adding files run: python3 scripts/make_thumbs.py
+- id: carling-2026
+  folder: carling
+  name: Carling cottage trip
+  dates: 10 – 12 October 2026
+  region: Georgian Bay · Canada
+  tag: Three days of red maples, pink granite and a fire by the water.
+  intro: Thanksgiving weekend at a cottage in Carling, on the shore of Georgian Bay. North from home in Waterloo past Parry Sound, a full day by the water, and back through the lakes of Muskoka. Every picture sits at the place and time it was taken.
+  states: [Carling, Parry Sound, Muskoka]
+  map: trips/carling-2026.svg
+  days:
+    - date: Saturday, 10 October
+      title: "North to Georgian Bay"
+      states: "Ontario"
+      stops:
+        - place: "Hockley Valley"
+          area: "Near Orangeville"
+          time: "12:34 pm"
+          media:
+            - { file: ca26-hockley-road-drive.mp4, at: "12:34 pm", w: 640, h: 956, text: "Winding down through the Hockley Valley" }
+        - place: "Highway 400"
+          area: "Just south of Parry Sound"
+          time: "4:58 – 5:00 pm"
+          media:
+            - { file: ca26-highway-400-rock-cut.mp4, at: "4:58 pm", w: 640, h: 360, text: "Straight through the rock of the Canadian Shield" }
+            - { file: ca26-parry-sound-exit.jpg, at: "5:00 pm", w: 2000, h: 1380, text: "The turn-off for Parry Sound, under a sky full of small clouds" }
+        - place: "Mill Lake"
+          area: "Parry Sound"
+          time: "5:01 – 5:02 pm"
+          media:
+            - { file: ca26-mill-lake.jpg, at: "5:01 pm", w: 2000, h: 866, text: "Mill Lake and its islands, from the highway bridge" }
+            - { file: ca26-granite-and-maples.jpg, at: "5:02 pm", w: 2000, h: 1110, text: "Red maples growing on bare granite" }
+        - place: "Near Nobel"
+          area: "North of Parry Sound"
+          time: "5:04 pm"
+          media:
+            - { file: ca26-golden-birch.jpg, at: "5:04 pm", w: 2000, h: 1020, text: "One golden birch in the marsh" }
+        - place: "The road to Carling"
+          area: "Township of Carling"
+          time: "5:16 – 5:18 pm"
+          media:
+            - { file: ca26-maple-road-drive.mp4, at: "5:16 pm", w: 640, h: 360, text: "The last stretch, between walls of maple" }
+            - { file: ca26-carling-road-gold.jpg, at: "5:17 pm", w: 2000, h: 1162, text: "Orange on both sides of the road" }
+            - { file: ca26-carling-road-tall.jpg, at: "5:18 pm", w: 1974, h: 2000, text: "Leaves already on the shoulder" }
+    - date: Sunday, 11 October
+      title: "A whole day by the water"
+      states: "Ontario"
+      stops:
+        - place: "Morning drive"
+          area: "Township of Carling"
+          time: "11:00 – 11:12 am"
+          media:
+            - { file: ca26-tunnel-of-maples.mp4, at: "11:00 am", w: 640, h: 360, text: "A tunnel of maples in the morning sun" }
+            - { file: ca26-morning-road.jpg, at: "11:05 am", w: 2000, h: 1447, text: "Blue sky after a grey evening" }
+            - { file: ca26-sunlit-maples.jpg, at: "11:09 am", w: 2000, h: 1125, text: "Every tree a different colour" }
+            - { file: ca26-rock-and-gold-drive.mp4, at: "11:11 am", w: 640, h: 360, text: "Gold leaves and pink rock" }
+            - { file: ca26-blue-sky-road.jpg, at: "11:12 am", w: 2000, h: 1125, text: "A bend in the road, with granite on both sides" }
+        - place: "On the rocks"
+          area: "Carling, Georgian Bay"
+          time: "12:16 – 12:51 pm"
+          media:
+            - { file: ca26-georgian-bay-pan.mp4, at: "12:16 pm", w: 640, h: 360, text: "A slow look around the bay" }
+            - { file: ca26-canoe-on-the-rock.jpg, at: "12:19 pm", w: 1834, h: 2000, text: "The canoe, pulled up on the shore" }
+            - { file: ca26-georgian-bay-blue.jpg, at: "12:51 pm", w: 2000, h: 1500, text: "Deep blue water and smooth old rock" }
+        - place: "A guest for lunch"
+          area: "At the cottage"
+          time: "1:25 pm"
+          media:
+            - { file: ca26-chipmunk-lunch.mp4, at: "1:25 pm", w: 640, h: 796, text: "A chipmunk helping itself to a banana peel" }
+        - place: "The point before sunset"
+          area: "Carling, Georgian Bay"
+          time: "5:56 – 5:58 pm"
+          media:
+            - { file: ca26-windswept-pine.jpg, at: "5:56 pm", w: 1500, h: 2000, text: "A pine shaped by the wind off the bay" }
+            - { file: ca26-flag-on-the-rock.jpg, at: "5:57 pm", w: 1500, h: 2000, text: "A flag on a dome of rock" }
+            - { file: ca26-flag-low-sun-still.jpg, at: "5:58 pm", w: 1459, h: 1080, text: "The low sun behind the flag" }
+            - { file: ca26-flag-and-low-sun.mp4, at: "5:58 pm", w: 640, h: 360, text: "From the setting sun, around to the reeds" }
+            - { file: ca26-cottage-on-the-rock.jpg, at: "5:58 pm", w: 2000, h: 1125, text: "A cottage on the rock in the last light" }
+        - place: "Campfire"
+          area: "Carling, Georgian Bay"
+          time: "6:41 – 6:57 pm"
+          media:
+            - { file: ca26-campfire.mp4, at: "6:41 pm", w: 640, h: 1002, text: "The fire catching" }
+            - { file: ca26-fire-by-the-bay.mp4, at: "6:57 pm", w: 640, h: 1138, text: "Firelight in front, sunset behind" }
+        - place: "After dark"
+          area: "Carling, Georgian Bay"
+          time: "8:18 – 8:33 pm"
+          media:
+            - { file: ca26-stars-over-the-cottage.jpg, at: "8:18 pm", w: 1500, h: 2000, text: "More stars than we ever see in the city" }
+            - { file: ca26-embers.jpg, at: "8:33 pm", w: 1800, h: 2000, text: "What was left of the fire" }
+    - date: Monday, 12 October
+      title: "Home through Muskoka"
+      states: "Ontario"
+      stops:
+        - place: "Leaving Carling"
+          area: "Township of Carling"
+          time: "11:50 am"
+          media:
+            - { file: ca26-misty-morning-road.mp4, at: "11:50 am", w: 640, h: 332, text: "Grey sky, red trees, wet road" }
+        - place: "Rosseau"
+          area: "North end of Lake Rosseau"
+          time: "12:31 – 12:33 pm"
+          media:
+            - { file: ca26-pauline-johnson-sign.jpg, at: "12:31 pm", w: 2000, h: 1500, text: "E. Pauline Johnson, the poet who wrote “Shadow River” about this place" }
+            - { file: ca26-lake-rosseau-pan.mp4, at: "12:32 pm", w: 640, h: 360, text: "Across Lake Rosseau to the village docks" }
+            - { file: ca26-rosseau-colours.jpg, at: "12:33 pm", w: 2000, h: 1500, text: "Autumn doubled in the lake" }
+            - { file: ca26-boathouse.jpg, at: "12:33 pm", w: 2000, h: 1500, text: "A boathouse on the still water" }
+        - place: "Highway 141"
+          area: "Lake Rosseau, near Skeleton Bay"
+          time: "1:08 pm"
+          media:
+            - { file: ca26-skeleton-bay-cliff.jpg, at: "1:08 pm", w: 2000, h: 1760, text: "A cliff at the edge of the lake, through the rain" }
+        - place: "Skeleton Lake"
+          area: "Muskoka"
+          time: "1:17 pm"
+          media:
+            - { file: ca26-skeleton-lake-maples.jpg, at: "1:17 pm", w: 2000, h: 1493, text: "The brightest trees of the trip" }
+        - place: "Muskoka Wharf"
+          area: "Gravenhurst"
+          time: "2:08 – 2:13 pm"
+          media:
+            - { file: ca26-steamships-reflection.jpg, at: "2:08 pm", w: 2000, h: 1500, text: "RMS Segwun, launched in 1887, beside Wenonah II" }
+            - { file: ca26-steamships-at-the-wharf.jpg, at: "2:12 pm", w: 2000, h: 1500, text: "Passengers waiting to board" }
+            - { file: ca26-muskoka-bay.jpg, at: "2:13 pm", w: 2000, h: 1500, text: "Muskoka Bay from the wharf" }
+        - place: "Gravenhurst gateway"
+          area: "Gravenhurst"
+          time: "2:37 pm"
+          media:
+            - { file: ca26-gravenhurst-gateway.jpg, at: "2:37 pm", w: 2000, h: 1290, text: "Under the town gateway and on to the highway" }
+        - place: "Highway 401"
+          area: "Between Mississauga and Milton"
+          time: "6:24 – 6:25 pm"
+          media:
+            - { file: ca26-sunset-under-the-bridge.jpg, at: "6:24 pm", w: 1744, h: 2000, text: "The sun slipping under a bridge" }
+            - { file: ca26-last-light.jpg, at: "6:25 pm", w: 1500, h: 2000, text: "Last light, almost home" }
 - id: newyork-2026
   folder: newyork
   name: New York road trip

@@ -100,7 +100,7 @@ layout: default
           <div>
             <h3>{{ step.title }}</h3>
             <p class="journey-place">{{ step.place }}</p>
-            <p>{{ step.text }}</p>
+            {% if step.text %}<p>{{ step.text }}</p>{% endif %}
           </div>
         </li>
       {% endfor %}

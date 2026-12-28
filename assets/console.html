@@ -78,12 +78,12 @@ a{color:var(--m)}
 
     <!-- LIVE SITE -->
     <section id="t-site" class="card">
-      <h3>Your live portfolio <span class="live"><span class="dot"></span>rezwan.xyz</span></h3>
+      <h3>Your live portfolio <span class="live"><span class="dot"></span><span id="siteHost">live site</span></span></h3>
       <div style="display:flex;gap:8px">
         <button class="ghost" onclick="reloadSite()">↻ Refresh</button>
-        <button class="ghost" onclick="window.open('https://rezwan.xyz/','_blank')">Open ↗</button>
+        <button class="ghost" onclick="window.open('/','_blank')">Open ↗</button>
       </div>
-      <iframe id="siteframe" class="frame" src="https://rezwan.xyz/" loading="lazy" style="margin-top:10px"></iframe>
+      <iframe id="siteframe" class="frame" src="/" loading="lazy" style="margin-top:10px"></iframe>
       <small id="deployHint"></small>
     </section>
 
@@ -172,7 +172,8 @@ async function ghDel(path,sha,message){const p=await gh("contents/"+path,{method
 function afterCommit(){const h=document.getElementById("deployHint");if(h)h.textContent="Last change committed — site rebuilds in ~2–3 min. Use Live site ↻ to watch.";setTimeout(reloadSite,150000)}
 
 // live site
-function reloadSite(){const f=document.getElementById("siteframe");if(f)f.src="https://rezwan.xyz/?t="+Date.now()}
+function reloadSite(){const f=document.getElementById("siteframe");if(f)f.src="/?t="+Date.now()}
+(function(){const h=document.getElementById("siteHost");if(h&&location.host)h.textContent=location.host})()
 
 // markdown preview via GitHub API
 async function renderMd(text){try{const r=await fetch("https://api.github.com/markdown",{method:"POST",headers:{"Authorization":"Bearer "+tok(),"Accept":"application/vnd.github+json"},body:JSON.stringify({text,mode:"gfm",context:OWNER+"/"+REPO})});return r.ok?await r.text():"(preview unavailable)"}catch(e){return "(preview error)"}}

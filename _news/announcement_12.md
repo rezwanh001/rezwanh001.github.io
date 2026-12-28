@@ -4,6 +4,9 @@ title: Proud Achievement – STAR (Student Term Activity Report) Award, Spring 2
 date: 2026-10-27 10:00:00-0400
 inline: false
 related_posts: false
+brief:
+  title: STAR Award, Spring 2026, University of Waterloo
+  text: Student Term Activity Report award, for exceptional merit in research and academics.
 ---
 
 <h3>University of Waterloo Faculty of Engineering — STAR Award Highlight</h3>

@@ -242,7 +242,7 @@
   display: flex;
   gap: 6px;
   padding: 0.7rem 0.9rem;
-  background: rgba(255, 255, 255, 0.06);
+  background: color-mix(in srgb, #fff 6%, transparent);
 
   i {
     width: 10px;

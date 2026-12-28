@@ -1,0 +1,91 @@
+{% comment %}
+  Terminal window with the newest news items (homepage). It fills itself from _news.
+  An item may carry a short version for this window in its front matter:
+    brief: { title: ..., text: ..., image: /assets/img/... }
+{% endcomment %}
+{% assign count = include.count | default: 2 %}
+{% assign items = site.news | reverse %}
+{% assign now = site.time | date: '%s' | plus: 0 %}
+<section class="nterm" id="latest" aria-labelledby="latest-title">
+  <div class="nterm-bar">
+    <span class="nterm-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+    <h2 class="nterm-title" id="latest-title">Latest achievements</h2>
+    <a href="{{ '/news/' | relative_url }}">All news <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+  </div>
+  <div class="nterm-body">
+    <p class="nterm-line" aria-hidden="true"><b>rezwan@waterloo</b>:<em>~</em>$ <span class="nterm-cmd">news --latest {{ count }}</span></p>
+    <ul class="nterm-list">
+      {% for item in items limit: count %}
+        {% assign words = item.title | downcase %}
+        {% assign kind = 'news' %}{% assign icon = 'fa-solid fa-bullhorn' %}
+        {% if words contains 'accepted' or words contains 'published' %}
+          {% assign kind = 'paper' %}{% assign icon = 'fa-solid fa-file-lines' %}
+        {% elsif words contains 'achievement' or words contains 'award –' or words contains 'scholarship' %}
+          {% assign kind = 'award' %}{% assign icon = 'fa-solid fa-trophy' %}
+        {% endif %}
+        {% assign then = item.date | date: '%s' | plus: 0 %}
+        {% assign age = now | minus: then | divided_by: 86400 %}
+        <li>
+          <a class="nterm-item is-{{ kind }}" href="{{ item.url | relative_url }}">
+            <span class="nterm-pic" aria-hidden="true">{% if item.brief.image %}<img src="{{ item.brief.image | thumb | relative_url }}" alt="" width="92" height="92" loading="lazy">{% else %}<i class="{{ icon }}"></i>{% endif %}</span>
+            <span class="nterm-text">
+              <span class="nterm-meta"><span class="nterm-kind">{{ kind }}</span> <time datetime="{{ item.date | date: '%Y-%m-%d' }}">{{ item.date | date: '%-d %b %Y' }}</time>{% if age < 60 %} <span class="nterm-new">new</span>{% endif %}</span>
+              <span class="nterm-name">{{ item.brief.title | default: item.title }}</span>
+              {% if item.brief.text %}<span class="nterm-note">{{ item.brief.text }}</span>{% endif %}
+            </span>
+            <span class="nterm-go">Details <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
+          </a>
+        </li>
+      {% endfor %}
+    </ul>
+    <p class="nterm-line nterm-end" aria-hidden="true"><b>rezwan@waterloo</b>:<em>~</em>$ <span class="nterm-cursor"></span></p>
+    <button class="nterm-pause" type="button" aria-label="Pause the animation" hidden><i class="fa-solid fa-pause" aria-hidden="true"></i></button>
+  </div>
+</section>
+<script>
+  // Plays like a GIF: type a command, print the news, wait 15 seconds, clear and type again.
+  // It waits while the pointer or the keyboard is on it, while it is off screen, and after "pause".
+  // Without this script, or when the visitor prefers less motion, the news is simply there.
+  (function () {
+    var box = document.getElementById('latest');
+    if (!window.IntersectionObserver || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    var HOLD = 15000, TICK = 250;
+    var cmd = box.querySelector('.nterm-cmd'), button = box.querySelector('.nterm-pause');
+    var commands = [cmd.textContent, 'cat whats-new.md', './achievements.sh --recent'];
+    var turn = 0, waited = 0, started = false, visible = false, hovered = false, paused = false;
+
+    function state(name) { box.classList.remove('is-clear', 'is-printed'); box.classList.add(name); }
+    function type(text, n) {
+      cmd.textContent = text.slice(0, n);
+      if (n < text.length) setTimeout(type, 55 + Math.random() * 60, text, n + 1);
+      else setTimeout(function () { state('is-printed'); waited = 0; setTimeout(wait, TICK); }, 350);
+    }
+    function play() {
+      state('is-clear');
+      cmd.textContent = '';
+      setTimeout(type, 600, commands[turn++ % commands.length], 1);
+    }
+    function wait() {
+      var busy = paused || hovered || !visible || document.hidden || box.querySelector(':focus-visible');
+      if (!busy) waited += TICK;
+      if (waited >= HOLD) play();
+      else setTimeout(wait, TICK);
+    }
+    box.addEventListener('pointerenter', function (e) { hovered = e.pointerType === 'mouse'; });
+    box.addEventListener('pointerleave', function () { hovered = false; });
+    button.hidden = false;
+    button.addEventListener('click', function () {
+      paused = !paused;
+      box.classList.toggle('is-paused', paused);
+      button.setAttribute('aria-label', paused ? 'Play the animation' : 'Pause the animation');
+      button.firstElementChild.className = 'fa-solid fa-' + (paused ? 'play' : 'pause');
+    });
+    box.classList.add('is-live');
+    state('is-clear');
+    cmd.textContent = '';
+    new IntersectionObserver(function (seen) {
+      visible = seen[seen.length - 1].isIntersecting;
+      if (visible && !started) { started = true; play(); }
+    }, { threshold: 0.25 }).observe(box);
+  })();
+</script>

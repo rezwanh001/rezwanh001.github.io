@@ -19,6 +19,9 @@ layout: default
 
   <div class="about-bio">{{ content }}</div>
 
+  <!-- Newest achievements -->
+  {% include latest_terminal.liquid count=page.latest_items %}
+
   <!-- Research -->
   <section class="about-block" id="research">
     <div class="about-head"><h2>Research</h2><a href="{{ '/publications/' | relative_url }}">All publications <i class="fa-solid fa-arrow-right"></i></a></div>

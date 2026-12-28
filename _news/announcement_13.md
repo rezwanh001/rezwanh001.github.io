@@ -4,6 +4,10 @@ title: Proud Achievement – IEEE Kitchener-Waterloo Section Scholarship 2026! �
 date: 2026-12-06 18:17:00-0500
 inline: false
 related_posts: false
+brief:
+  title: IEEE Kitchener-Waterloo Section Scholarship 2026
+  text: One of three graduate recipients, for academic excellence and contributions to the community.
+  image: /assets/img/IEEE_KW_Scholarship_2026.jpg
 ---
 
 <h3>IEEE Kitchener-Waterloo Section — Graduate Scholarship Highlight</h3>

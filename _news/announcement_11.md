@@ -4,6 +4,9 @@ title: Exciting News – Our Paper Accepted at SMC 2026! 🇺🇸
 date: 2026-06-16 20:48:00-0400
 inline: false
 related_posts: false
+brief:
+  title: Paper accepted at IEEE SMC 2026
+  text: Towards Robust Reinforcement Learning for Small-Scale Language Model Agents.
 ---
 
 <h3>IEEE SMC 2026 Conference Highlights</h3>

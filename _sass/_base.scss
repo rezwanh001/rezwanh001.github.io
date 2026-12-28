@@ -1044,7 +1044,7 @@ footer.sticky-bottom {
   left: 50%;
   transform: translate(-50%, -50%);
   font-size: 0.55rem;
-  color: rgba(255, 255, 255, 0.9);
+  color: color-mix(in srgb, #fff 90%, transparent);
   pointer-events: none;
 }
 

@@ -12,10 +12,12 @@ location: Waterloo, Ontario, Canada
 photo: /assets/img/rezwan_profile_pic.jpg
 
 # The sections below fill themselves:
+#   latest      the newest items of _news, in the terminal window (short text: "brief" in the item)
 #   research    _data/research_areas.yml
 #   lab papers  _bibliography/papers.bib (newest papers written with the CPAMI director)
 #   news        _news, posts from _posts
 #   journey     _data/journey.yml
+latest_items: 2
 lab_papers: 6
 news_items: 5
 post_items: 5

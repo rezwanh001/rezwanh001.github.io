@@ -1240,3 +1240,13 @@ html[data-theme="dark"] .publications ol.bibliography li .links a.btn-citations 
     text-align: right;
   }
 }
+
+// Nickname in the top bar
+.navbar.navbar-light .navbar-brand.title {
+  font-weight: 700;
+  letter-spacing: -0.02em;
+
+  &:hover {
+    color: var(--global-theme-color);
+  }
+}

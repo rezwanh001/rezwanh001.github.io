@@ -1,0 +1,192 @@
+# Trips on the Exploring page, newest first. Each photo or clip is a file in
+# assets/img/exploring/<folder>/ (.mp4 = clip). w and h are its size in pixels, "at" is the local time.
+# After adding files run: python3 scripts/make_thumbs.py
+- id: newyork-2026
+  folder: newyork
+  name: New York road trip
+  dates: 30 July – 3 August 2026
+  region: Five states · USA
+  tag: Five days, five states, and one long evening in Manhattan.
+  intro: From the Peace Bridge down through the hills of Pennsylvania to New York City, then home by way of Delaware, Maryland and the Susquehanna. Every picture sits at the place and time it was taken.
+  states: [New York, Pennsylvania, New Jersey, Delaware, Maryland]
+  map: trips/newyork-2026.svg
+  days:
+    - date: Thursday, 30 July
+      title: "Across the border"
+      states: "New York"
+      stops:
+        - place: "Peace Bridge, Buffalo"
+          area: "New York"
+          time: "6:52 – 7:29 pm"
+          media:
+            - { file: ny26-peace-bridge-drive.mp4, at: "6:52 pm", w: 640, h: 864, text: "Driving over the Peace Bridge from Canada" }
+            - { file: ny26-lake-erie-buffalo.jpg, at: "7:29 pm", w: 2000, h: 1320, text: "Lake Erie from the Buffalo side" }
+    - date: Friday, 31 July
+      title: "Through the mountains to the harbour"
+      states: "Pennsylvania, New Jersey, New York"
+      stops:
+        - place: "Delaware Water Gap"
+          area: "Pennsylvania and New Jersey"
+          time: "12:00 pm"
+          media:
+            - { file: ny26-delaware-water-gap.jpg, at: "12:00 pm", w: 2000, h: 1920, text: "A wooded ridge above the Delaware River" }
+        - place: "Newark"
+          area: "New Jersey"
+          time: "12:58 pm"
+          media:
+            - { file: ny26-newark-essex-county.jpg, at: "12:58 pm", w: 2000, h: 1840, text: "Essex County offices bridging the street" }
+        - place: "Goethals Bridge"
+          area: "New Jersey to Staten Island"
+          time: "1:18 pm"
+          media:
+            - { file: ny26-goethals-bridge.jpg, at: "1:18 pm", w: 1818, h: 2000, text: "Under the towers of the Goethals Bridge" }
+        - place: "Staten Island Ferry"
+          area: "New York Harbor"
+          time: "4:54 – 5:11 pm"
+          media:
+            - { file: ny26-liberty-between-skylines.jpg, at: "4:54 pm", w: 2000, h: 968, text: "The Statue of Liberty between Jersey City and Manhattan" }
+            - { file: ny26-statue-of-liberty-day.jpg, at: "5:04 pm", w: 1324, h: 2000, text: "The Statue of Liberty from the ferry" }
+            - { file: ny26-liberty-zoom.mp4, at: "5:05 pm", w: 640, h: 360, text: "Closing in on the statue from the deck" }
+            - { file: ny26-ferry-jersey-city.jpg, at: "5:08 pm", w: 1613, h: 2000, text: "An orange ferry in front of Jersey City" }
+            - { file: ny26-lower-manhattan.jpg, at: "5:09 pm", w: 2000, h: 1425, text: "Lower Manhattan and One World Trade Center" }
+            - { file: ny26-whitehall-terminal.jpg, at: "5:11 pm", w: 1500, h: 2000, text: "Coming in to the Whitehall terminal" }
+        - place: "The Battery"
+          area: "Lower Manhattan"
+          time: "6:20 – 6:40 pm"
+          media:
+            - { file: ny26-seton-shrine.jpg, at: "6:20 pm", w: 1714, h: 2000, text: "The Seton Shrine, small among the towers of State Street" }
+            - { file: ny26-seaglass-carousel.jpg, at: "6:23 pm", w: 1500, h: 2000, text: "Inside the SeaGlass Carousel" }
+            - { file: ny26-state-street-tower.jpg, at: "6:28 pm", w: 1500, h: 2000, text: "17 State Street, with One World Trade Center behind the trees" }
+            - { file: ny26-east-coast-memorial.jpg, at: "6:40 pm", w: 1500, h: 2000, text: "The bronze eagle of the East Coast Memorial" }
+        - place: "The ferry back at sunset"
+          area: "New York Harbor"
+          time: "7:13 – 7:16 pm"
+          media:
+            - { file: ny26-wake-and-gulls.mp4, at: "7:13 pm", w: 640, h: 1138, text: "Gulls over the wake as Manhattan falls behind" }
+            - { file: ny26-ferry-wake.jpg, at: "7:14 pm", w: 1613, h: 2000, text: "Leaving Manhattan" }
+            - { file: ny26-liberty-sunset-close.jpg, at: "7:15 pm", w: 1500, h: 2000, text: "The Statue of Liberty against a gold sky" }
+            - { file: ny26-liberty-sunset.jpg, at: "7:16 pm", w: 1500, h: 2000, text: "Sunset behind Liberty Island" }
+    - date: Saturday, 1 August
+      title: "A full day in the city"
+      states: "New York"
+      stops:
+        - place: "Holland Tunnel"
+          area: "New Jersey to Manhattan"
+          time: "1:35 pm"
+          media:
+            - { file: ny26-holland-tunnel.mp4, at: "1:35 pm", w: 640, h: 1024, text: "Into the Holland Tunnel, under the Hudson" }
+        - place: "Lower Manhattan"
+          area: "Manhattan"
+          time: "1:55 – 2:20 pm"
+          media:
+            - { file: ny26-sixth-avenue-taxi.jpg, at: "1:55 pm", w: 1630, h: 2000, text: "A yellow cab near Canal Street" }
+            - { file: ny26-municipal-building.jpg, at: "2:20 pm", w: 2000, h: 1350, text: "The Manhattan Municipal Building" }
+            - { file: ny26-civic-fame.jpg, at: "2:20 pm", w: 1500, h: 2000, text: "Its gilded statue, Civic Fame" }
+        - place: "Brooklyn Bridge"
+          area: "Manhattan to Brooklyn"
+          time: "2:23 pm"
+          media:
+            - { file: ny26-brooklyn-bridge-drive.mp4, at: "2:23 pm", w: 640, h: 360, text: "Passing the first tower" }
+            - { file: ny26-brooklyn-bridge-tower.jpg, at: "2:23 pm", w: 2000, h: 1125, text: "The stone arches and the web of cables" }
+        - place: "Brooklyn to Queens"
+          area: "Brooklyn"
+          time: "2:34 – 2:58 pm"
+          media:
+            - { file: ny26-flatbush-avenue.jpg, at: "2:34 pm", w: 1613, h: 2000, text: "Miss Brooklyn and Miss Manhattan above Flatbush Avenue" }
+            - { file: ny26-kosciuszko-bridge.jpg, at: "2:58 pm", w: 2000, h: 1500, text: "The Kosciuszko Bridge" }
+        - place: "Jackson Heights"
+          area: "Queens"
+          time: "4:09 – 6:14 pm"
+          media:
+            - { file: ny26-jackson-heights.jpg, at: "4:09 pm", w: 1829, h: 2000, text: "Bangla shop signs in Jackson Heights" }
+            - { file: ny26-diversity-plaza.jpg, at: "6:14 pm", w: 1704, h: 2000, text: "Late afternoon at Diversity Plaza" }
+        - place: "Midtown"
+          area: "Manhattan"
+          time: "7:02 – 7:29 pm"
+          media:
+            - { file: ny26-west-57th-street.jpg, at: "7:02 pm", w: 1667, h: 2000, text: "The sloping front of 9 West 57th Street" }
+            - { file: ny26-carriages.jpg, at: "7:26 pm", w: 2000, h: 1813, text: "Horse carriages at the edge of Central Park" }
+            - { file: ny26-billionaires-row.jpg, at: "7:29 pm", w: 1500, h: 2000, text: "The very thin 111 West 57th Street" }
+        - place: "Central Park"
+          area: "Manhattan"
+          time: "7:42 – 8:07 pm"
+          media:
+            - { file: ny26-bethesda-terrace.jpg, at: "7:42 pm", w: 2000, h: 1395, text: "Bethesda Terrace" }
+            - { file: ny26-bethesda-fountain.jpg, at: "7:47 pm", w: 1500, h: 2000, text: "The Angel of the Waters on Bethesda Fountain" }
+            - { file: ny26-the-lake-boathouse.jpg, at: "7:52 pm", w: 2000, h: 1500, text: "The Lake and the boathouse" }
+            - { file: ny26-san-remo.jpg, at: "8:01 pm", w: 1500, h: 2000, text: "The twin towers of the San Remo" }
+            - { file: ny26-bow-bridge-pan.mp4, at: "8:04 pm", w: 640, h: 1138, text: "From Bow Bridge around to the West Side skyline" }
+            - { file: ny26-rowing-boat.jpg, at: "8:06 pm", w: 2000, h: 1532, text: "A rowing boat on the Lake" }
+            - { file: ny26-lake-at-dusk.jpg, at: "8:07 pm", w: 1500, h: 2000, text: "The Lake at dusk" }
+        - place: "Down Seventh Avenue at blue hour"
+          area: "Manhattan"
+          time: "8:22 – 8:34 pm"
+          media:
+            - { file: ny26-central-park-south.jpg, at: "8:22 pm", w: 1500, h: 2000, text: "Curved balconies on Central Park South" }
+            - { file: ny26-pedicab-seventh-avenue.jpg, at: "8:24 pm", w: 1630, h: 2000, text: "By pedicab, with Carnegie Hall lit up on the left" }
+            - { file: ny26-seventh-avenue-dusk.jpg, at: "8:27 pm", w: 1579, h: 2000, text: "Times Square glowing at the end of the avenue" }
+            - { file: ny26-seventh-avenue-lights.mp4, at: "8:27 pm", w: 640, h: 978, text: "The lights coming closer" }
+            - { file: ny26-broadway-blue-hour.jpg, at: "8:34 pm", w: 1613, h: 2000, text: "Broadway just after sunset" }
+        - place: "Times Square"
+          area: "Manhattan"
+          time: "9:03 – 9:19 pm"
+          media:
+            - { file: ny26-times-square-pan.mp4, at: "9:03 pm", w: 640, h: 956, text: "A look around Times Square" }
+            - { file: ny26-paramount-clock.jpg, at: "9:13 pm", w: 1500, h: 2000, text: "The clock of the Paramount Building" }
+            - { file: ny26-times-square-neon.jpg, at: "9:19 pm", w: 2000, h: 1500, text: "Neon and the Paramount Building" }
+    - date: Sunday, 2 August
+      title: "Four states and a lot of rain"
+      states: "New Jersey, Delaware, Maryland, Pennsylvania"
+      stops:
+        - place: "Delaware Memorial Bridge"
+          area: "New Jersey to Delaware"
+          time: "1:32 pm"
+          media:
+            - { file: ny26-delaware-memorial-bridge.mp4, at: "1:32 pm", w: 640, h: 932, text: "Crossing the Delaware River" }
+        - place: "Susquehanna River"
+          area: "Maryland"
+          time: "2:22 pm"
+          media:
+            - { file: ny26-susquehanna-maryland.jpg, at: "2:22 pm", w: 2000, h: 1787, text: "The wide Susquehanna, just above Chesapeake Bay" }
+        - place: "Baltimore"
+          area: "Maryland"
+          time: "5:14 pm"
+          media:
+            - { file: ny26-baltimore-rain.jpg, at: "5:14 pm", w: 2000, h: 1600, text: "Downtown Baltimore through a wet windshield" }
+        - place: "Near Harrisburg"
+          area: "Pennsylvania"
+          time: "8:06 pm"
+          media:
+            - { file: ny26-susquehanna-harrisburg.jpg, at: "8:06 pm", w: 1974, h: 2000, text: "The Susquehanna again, at nightfall" }
+    - date: Monday, 3 August
+      title: "Home through the hills"
+      states: "Pennsylvania, New York"
+      stops:
+        - place: "Susquehanna Valley"
+          area: "Pennsylvania"
+          time: "12:38 pm"
+          media:
+            - { file: ny26-susquehanna-thruway-bridge.jpg, at: "12:38 pm", w: 2000, h: 1320, text: "High above the river near Northumberland" }
+        - place: "US Route 15"
+          area: "Lycoming County, Pennsylvania"
+          time: "1:18 – 1:28 pm"
+          media:
+            - { file: ny26-us15-valley.jpg, at: "1:18 pm", w: 2000, h: 1125, text: "The valley opens north of Williamsport" }
+            - { file: ny26-us15-drive.mp4, at: "1:20 pm", w: 640, h: 360, text: "Between the green hills" }
+            - { file: ny26-us15-bend.jpg, at: "1:22 pm", w: 2000, h: 1470, text: "A bend under a big sky" }
+            - { file: ny26-us15-two-hills.jpg, at: "1:28 pm", w: 2000, h: 1440, text: "Hill after hill" }
+        - place: "Mansfield"
+          area: "Pennsylvania"
+          time: "1:46 pm"
+          media:
+            - { file: ny26-mansfield.jpg, at: "1:46 pm", w: 2000, h: 1500, text: "The university town of Mansfield from the highway" }
+        - place: "Southern Tier"
+          area: "New York"
+          time: "4:21 pm"
+          media:
+            - { file: ny26-cohocton-turbines.jpg, at: "4:21 pm", w: 2000, h: 1125, text: "Wind turbines on the far ridge near Cohocton" }
+        - place: "Peace Bridge, Buffalo"
+          area: "New York"
+          time: "6:56 pm"
+          media:
+            - { file: ny26-niagara-river-peace-bridge.jpg, at: "6:56 pm", w: 2000, h: 1395, text: "The Niagara River on the way back to Canada" }

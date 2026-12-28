@@ -81,7 +81,7 @@ nav_order: 2
     <span class="shelf-cover" aria-hidden="true"><img src="{{ '/assets/img/exploring/quebec/IMG_6707.jpg' | thumb | relative_url }}" alt=""></span>
     <span class="shelf-body">
       <span class="shelf-title">Exploring</span>
-      <span class="shelf-desc">Photos and short videos from the places I have visited, from the mist at Niagara to sunset over Québec.</span>
+      <span class="shelf-desc">Photos and short videos from the places I have visited, from Niagara and Québec to a road trip through New York.</span>
       <span class="shelf-meta">{{ exp_media.size }} photos and videos <i class="fa-solid fa-arrow-right"></i></span>
     </span>
   </a>

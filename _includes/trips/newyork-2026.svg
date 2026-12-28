@@ -1,0 +1,22 @@
+<svg class="trip-map" viewBox="0 0 810 640" role="img" aria-label="Map of the route: Buffalo, Delaware Water Gap, New York City, Delaware Memorial Bridge, Baltimore, Harrisburg, Mansfield and back to Buffalo">
+  <path class="tm-state" d="M-1.1 164.3L69.1 104.4L94.6 83.5L87.2 69.6L74.4 26.5L132.9 11.1L228.5 26.5L302.9 22.3L356.1 -7L377.3 -13.9L377.3 -62.7L356.1 -90.5L419.9 -139.2L504.9 -208.9L536.8 -215.8L680.3 -217.2L675 -76.6L690.9 -20.9L687.7 97.5L664.3 194.9L665.4 313.3L639.9 327.2L647.3 342.5L632.4 367.6L618.6 370.4L609.1 382.9L621.8 341.1L537.8 291L516.6 278.5L497.5 233.9L467.7 201.9L-1.1 201.9Z"/>
+  <path class="tm-state" d="M608 394.1L616.5 376L637.8 360.6L706.9 346.7L760 343.9L794 320.3L770.6 350.9L837.6 331.4L781.3 362L685.6 392.7L616.5 401Z"/>
+  <path class="tm-state" d="M584.6 410.8L589.9 391.3L603.7 389.9L604.8 398.2Z"/>
+  <path class="tm-state" d="M-81.8 204.7L-1.1 164.3L-1.1 201.9L467.7 201.9L497.5 233.9L516.6 278.5L537.8 291L508.1 327.2L491.1 345.3L483.6 385.7L497.5 405.2L534.7 459.5L491.1 495.7L460.3 508.2L441.1 502.7L420.9 519.4L-81.8 519.4Z"/>
+  <path class="tm-state" d="M537.8 291L621.8 341.1L609.1 380.1L589.9 392.7L583.6 410.8L611.2 417.7L613.3 452.5L600.6 515.2L568.7 563.9L526.2 621L509.1 629.4L516.6 596L483.6 583.4L448.6 550L449.6 531.9L460.3 508.2L491.1 495.7L534.7 459.5L497.5 405.2L483.6 385.7L491.1 345.3L508.1 327.2Z"/>
+  <path class="tm-state" d="M420.9 519.4L441.1 502.7L460.3 508.2L445.4 531.9L441.1 557L462.4 605.7L494.3 647.5L499.6 696.2L431.6 694.8Z"/>
+  <path class="tm-state" d="M28.7 519.4L420.9 519.4L431.6 694.8L499.6 696.2L479.4 754.7L409.2 765.8L398.6 717.1L366.7 675.3L377.3 619.6L388 568.1L396.5 543.1L356.1 591.8L345.5 647.5L356.1 717.1L363.5 751.9L302.9 719.9L265.7 703.2L288.1 647.5L239.2 605.7L212.6 575.1L164.8 525L101 536.1L28.7 591.8Z"/>
+  <text class="tm-abbr" x="441.1" y="97.5">NEW YORK</text>
+  <text class="tm-abbr" x="148.8" y="341.1">PENNSYLVANIA</text>
+  <text class="tm-abbr" x="552.7" y="473.4">N.J.</text>
+  <text class="tm-abbr" x="292.3" y="543.1">MD.</text>
+  <text class="tm-abbr" x="460.3" y="626.6">DEL.</text>
+  <path class="tm-route" d="M89.2 75.5L186.2 82.5L205.5 91.1L415.6 306.1L490.5 344.5L582.4 369.2L592.1 376.7L589.1 390.9L601.1 395.4L603.7 390.5L607.3 385.9L607.3 378.8L611.6 382.2L618 379.5L623.1 376.6L613.6 374L452.2 524.7L388.1 538.3L333.7 579.2L304.3 449L294.2 440.3L302.6 436.9L291.3 424.6L309.5 354.5L287.3 304.1L282.9 294.1L285.9 287.8L277.8 275.9L278.8 269.4L281.8 251.3L285 246.3L283.1 230.6L279.7 219.6L279.9 212L255.3 152L247.3 143.6L114.6 87.8L90.2 75.7"/>
+  <circle class="tm-dot" cx="90.3" cy="76.6" r="5.5"/><text class="tm-label" x="102.3" y="68.6" text-anchor="start">Buffalo</text>
+  <circle class="tm-dot" cx="492.1" cy="345.3" r="5.5"/><text class="tm-label" x="482.1" y="335.3" text-anchor="end">Delaware Water Gap</text>
+  <circle class="tm-dot" cx="611.2" cy="381.5" r="8"/><text class="tm-label is-big" x="625.2" y="369.5" text-anchor="start">New York City</text>
+  <circle class="tm-dot" cx="450.7" cy="523.6" r="5.5"/><text class="tm-label" x="462.7" y="541.6" text-anchor="start">Delaware Memorial Bridge</text>
+  <circle class="tm-dot" cx="333.8" cy="579.3" r="5.5"/><text class="tm-label" x="322.8" y="595.3" text-anchor="end">Baltimore</text>
+  <circle class="tm-dot" cx="302.9" cy="437.2" r="5.5"/><text class="tm-label" x="290.9" y="442.2" text-anchor="end">Harrisburg</text>
+  <circle class="tm-dot" cx="283.8" cy="229.8" r="5.5"/><text class="tm-label" x="271.8" y="234.8" text-anchor="end">Mansfield</text>
+</svg>

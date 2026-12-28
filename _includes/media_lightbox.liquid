@@ -4,15 +4,19 @@
   <button class="exp-lb-nav exp-lb-prev" onclick="expNav(-1)" aria-label="Previous">&#10094;</button>
   <div class="exp-lb-stage" id="expStage"></div>
   <button class="exp-lb-nav exp-lb-next" onclick="expNav(1)" aria-label="Next">&#10095;</button>
-  <div class="exp-lb-counter" id="expCounter"></div>
+  <div class="exp-lb-foot">
+    <div class="exp-lb-caption" id="expCaption" aria-live="polite" hidden></div>
+    <div class="exp-lb-counter" id="expCounter"></div>
+  </div>
 </div>
 
 <script>
 (function () {
-  var items = [], idx = 0;
+  var items = [], idx = 0, opener = null;
   var lb = document.getElementById('expLightbox');
   var stage = document.getElementById('expStage');
   var counter = document.getElementById('expCounter');
+  var caption = document.getElementById('expCaption');
   function render() {
     var b = items[idx];
     var type = b.getAttribute('data-type'), src = b.getAttribute('data-src');
@@ -23,25 +27,44 @@
       stage.appendChild(v);
     } else {
       var im = document.createElement('img');
-      im.src = src; im.alt = ''; im.className = 'exp-lb-media';
+      im.src = src; im.alt = b.getAttribute('data-caption') || ''; im.className = 'exp-lb-media';
       stage.appendChild(im);
+    }
+    var text = b.getAttribute('data-caption');
+    caption.hidden = !text;
+    caption.textContent = '';
+    if (text) {
+      var strong = document.createElement('strong'), small = document.createElement('span');
+      strong.textContent = text; small.textContent = b.getAttribute('data-place') || '';
+      caption.appendChild(strong); caption.appendChild(small);
     }
     counter.textContent = (idx + 1) + ' / ' + items.length;
   }
   window.openExp = function (btn) {
-    var grid = btn.closest('.exp-grid');
+    var grid = btn.closest('[data-gallery]') || btn.closest('.exp-grid');
+    opener = btn;
     items = Array.prototype.slice.call(grid.querySelectorAll('.exp-thumb'));
     idx = items.indexOf(btn); if (idx < 0) idx = 0;
     render();
     lb.classList.add('open'); lb.setAttribute('aria-hidden', 'false');
     document.body.style.overflow = 'hidden';
+    lb.querySelector('.exp-lb-close').focus();
   };
   window.closeExp = function () {
     lb.classList.remove('open'); lb.setAttribute('aria-hidden', 'true');
     stage.innerHTML = ''; document.body.style.overflow = '';
+    if (opener) opener.focus({ preventScroll: true });
   };
   window.expNav = function (d) { if (!items.length) return; idx = (idx + d + items.length) % items.length; render(); };
   lb.addEventListener('click', function (e) { if (e.target === lb) closeExp(); });
+  // Swipe left or right on a phone
+  var startX = null;
+  stage.addEventListener('touchstart', function (e) { startX = e.touches.length === 1 && e.target.tagName !== 'VIDEO' ? e.touches[0].clientX : null; }, { passive: true });
+  stage.addEventListener('touchend', function (e) {
+    if (startX === null) return;
+    var d = e.changedTouches[0].clientX - startX; startX = null;
+    if (Math.abs(d) > 50) expNav(d < 0 ? 1 : -1);
+  });
   document.addEventListener('keydown', function (e) {
     if (!lb.classList.contains('open')) return;
     if (e.key === 'Escape') closeExp();

@@ -8,13 +8,14 @@ nav: true
 nav_order: 9
 ---
 
-{% capture art %}{% include fan.liquid kind='wide' images='/assets/img/exploring/quebec/IMG_6705.jpg|/assets/img/exploring/niagara/IMG_7252.jpg|/assets/img/exploring/niagara/IMG_7215.jpg' %}{% endcapture %}
+{% capture art %}{% include fan.liquid kind='wide' images='/assets/img/exploring/quebec/IMG_6705.jpg|/assets/img/exploring/newyork/ny26-lower-manhattan.jpg|/assets/img/exploring/niagara/IMG_7252.jpg' %}{% endcapture %}
 {% include page_hero.liquid title='Exploring' eyebrow='Photo log' icon='fa-solid fa-compass' lead='Photos and short videos from places I have visited, gathered by spot. Tap any picture to open it.' art=art back='/blog/' back_label='All blogs' %}
 
 <!-- ═══════════════════════════ Exploring ═══════════════════════════ -->
 <section id="exploring" class="blog-section">
   {% assign exp_locs = "niagara,quebec" | split: "," %}
   <div class="exp-gallery">
+    {% for trip in site.data.trips %}{% include trip.liquid trip=trip %}{% endfor %}
     {% for loc in exp_locs %}
       {% assign needle = "/assets/img/exploring/" | append: loc | append: "/" %}
       {% assign loc_files = site.static_files | where_exp: "f", "f.path contains needle" | sort: "path" %}

@@ -1,0 +1,65 @@
+{% comment %} One trip from _data/trips.yml: route map, then every day with its stops, times and captioned photos. Styles: blog_styles.liquid {% endcomment %}
+{% assign trip = include.trip %}
+{% assign trip_dir = '/assets/img/exploring/' | append: trip.folder | append: '/' %}
+{% assign trip_files = site.static_files | where_exp: "f", "f.path contains trip_dir" %}
+{% assign trip_vids = trip_files | where: "extname", ".mp4" | size %}
+{% assign trip_imgs = trip_files.size | minus: trip_vids %}
+<details class="exp-fold trip" id="{{ trip.id }}" open>
+  <summary class="exp-fold-summary">
+    <span class="exp-fold-title"><i class="fa-solid fa-route" aria-hidden="true"></i> {{ trip.name }} <span class="exp-loc-region">{{ trip.region }}</span></span>
+    <span class="exp-fold-meta">
+      <span class="exp-count"><i class="fa-solid fa-image" aria-hidden="true"></i> {{ trip_imgs }}<span class="visually-hidden"> photos</span></span>
+      <span class="exp-count"><i class="fa-solid fa-video" aria-hidden="true"></i> {{ trip_vids }}<span class="visually-hidden"> videos</span></span>
+      <i class="fa-solid fa-chevron-down exp-fold-chevron" aria-hidden="true"></i>
+    </span>
+  </summary>
+  <div class="exp-fold-body" data-gallery>
+    <div class="trip-top">
+      <div>
+        <p class="trip-dates"><i class="fa-regular fa-calendar" aria-hidden="true"></i> {{ trip.dates }}</p>
+        <p class="exp-loc-tag">{{ trip.tag }}</p>
+        <p class="exp-loc-intro">{{ trip.intro }}</p>
+        <ul class="trip-states">{% for s in trip.states %}<li>{{ s }}</li>{% endfor %}</ul>
+        <nav class="trip-nav" aria-label="Days of the trip">
+          {% for day in trip.days %}<a href="#{{ trip.id }}-day-{{ forloop.index }}"><b>Day {{ forloop.index }}</b> {{ day.title }}</a>{% endfor %}
+        </nav>
+      </div>
+      {% if trip.map %}<div class="trip-map-box">{% include {{ trip.map }} %}</div>{% endif %}
+    </div>
+    {% for day in trip.days %}
+    <section class="trip-day" id="{{ trip.id }}-day-{{ forloop.index }}">
+      <div class="trip-day-head">
+        <span class="trip-day-num" aria-hidden="true">{{ forloop.index }}</span>
+        <div><h2 class="trip-day-title">{{ day.title }}</h2><p class="trip-day-date">{{ day.date }} <span>{{ day.states }}</span></p></div>
+      </div>
+      <div class="trip-stops">
+        {% for stop in day.stops %}
+        {% assign wide = 0.0 %}
+        {% for m in stop.media %}{% assign r = m.w | times: 1.0 | divided_by: m.h %}{% assign wide = wide | plus: r %}{% endfor %}
+        <div class="trip-stop" style="--r: {{ wide | round: 3 }}{% if stop.media.size < 4 %}; --g: 12px{% endif %}">
+          <h3 class="trip-place"><i class="fa-solid fa-location-dot" aria-hidden="true"></i> {{ stop.place }}</h3>
+          <p class="trip-when"><time>{{ stop.time }}</time> <span>{{ stop.area }}</span></p>
+          <div class="trip-row">
+            {% for m in stop.media %}
+            {% assign src = trip_dir | append: m.file %}
+            {% assign r = m.w | times: 1.0 | divided_by: m.h | round: 3 %}
+            {% assign ext = m.file | split: '.' | last %}
+            {% if ext == 'mp4' %}
+              {% assign pic = m.file | replace: '.mp4', '.webp' | prepend: '/assets/img/exploring-posters/' %}
+            {% else %}
+              {% assign pic = src | thumb %}
+            {% endif %}
+            <button type="button" class="exp-thumb trip-shot{% if ext == 'mp4' %} is-video{% endif %}" style="--r: {{ r }}" data-type="{% if ext == 'mp4' %}video{% else %}image{% endif %}" data-src="{{ src | relative_url }}" data-caption="{{ m.text | escape }}" data-place="{{ stop.place | escape }} · {{ day.date }}, {{ m.at }}" onclick="openExp(this)" aria-label="{% if ext == 'mp4' %}Play video{% else %}Open photo{% endif %}: {{ m.text | escape }}">
+              <img class="exp-media" src="{{ pic | relative_url }}" width="{{ m.w }}" height="{{ m.h }}" loading="lazy" decoding="async" alt="">
+              {% if ext == 'mp4' %}<span class="exp-play" aria-hidden="true"><i class="fa-solid fa-play"></i></span>{% endif %}
+              <span class="trip-cap" aria-hidden="true"><b>{{ m.at }}</b><span>{{ m.text }}</span></span>
+            </button>
+            {% endfor %}
+          </div>
+        </div>
+        {% endfor %}
+      </div>
+    </section>
+    {% endfor %}
+  </div>
+</details>

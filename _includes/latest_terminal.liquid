@@ -3,7 +3,7 @@
   An item may carry a short version for this window in its front matter:
     brief: { title: ..., text: ..., image: /assets/img/... }
 {% endcomment %}
-{% assign count = include.count | default: 2 %}
+{% assign count = include.count | default: 3 %}
 {% assign items = site.news | reverse %}
 {% assign now = site.time | date: '%s' | plus: 0 %}
 <section class="nterm" id="latest" aria-labelledby="latest-title">
@@ -13,7 +13,8 @@
     <a href="{{ '/news/' | relative_url }}">All news <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
   </div>
   <div class="nterm-body">
-    <p class="nterm-line" aria-hidden="true"><b>rezwan@waterloo</b>:<em>~</em>$ <span class="nterm-cmd">news --latest {{ count }}</span></p>
+    <div class="nterm-step">
+    <p class="nterm-line" aria-hidden="true"><b>rezwan@uwaterloo</b>:<em>~</em>$ <span class="nterm-cmd">news --latest {{ count }}</span></p>
     <ul class="nterm-list">
       {% for item in items limit: count %}
         {% assign words = item.title | downcase %}
@@ -25,45 +26,104 @@
         {% endif %}
         {% assign then = item.date | date: '%s' | plus: 0 %}
         {% assign age = now | minus: then | divided_by: 86400 %}
-        <li>
+        <li data-kind="{{ kind }}">
           <a class="nterm-item is-{{ kind }}" href="{{ item.url | relative_url }}">
-            <span class="nterm-pic" aria-hidden="true">{% if item.brief.image %}<img src="{{ item.brief.image | thumb | relative_url }}" alt="" width="92" height="92" loading="lazy">{% else %}<i class="{{ icon }}"></i>{% endif %}</span>
+            <span class="nterm-pic" aria-hidden="true">{% if item.brief.image %}<img src="{{ item.brief.image | thumb | relative_url }}" alt="" width="48" height="48" loading="lazy">{% else %}<i class="{{ icon }}"></i>{% endif %}</span>
             <span class="nterm-text">
               <span class="nterm-meta"><span class="nterm-kind">{{ kind }}</span> <time datetime="{{ item.date | date: '%Y-%m-%d' }}">{{ item.date | date: '%-d %b %Y' }}</time>{% if age < 60 %} <span class="nterm-new">new</span>{% endif %}</span>
               <span class="nterm-name">{{ item.brief.title | default: item.title }}</span>
               {% if item.brief.text %}<span class="nterm-note">{{ item.brief.text }}</span>{% endif %}
             </span>
-            <span class="nterm-go">Details <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
+            <span class="nterm-go"><span>Details</span> <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
           </a>
         </li>
       {% endfor %}
     </ul>
-    <p class="nterm-line nterm-end" aria-hidden="true"><b>rezwan@waterloo</b>:<em>~</em>$ <span class="nterm-cursor"></span></p>
+    </div>
+    <p class="nterm-line nterm-end" aria-hidden="true"><b>rezwan@uwaterloo</b>:<em>~</em>$ <span class="nterm-cursor"></span></p>
     <button class="nterm-pause" type="button" aria-label="Pause the animation" hidden><i class="fa-solid fa-pause" aria-hidden="true"></i></button>
   </div>
 </section>
 <script>
-  // Plays like a GIF: type a command, print the news, wait 15 seconds, clear and type again.
+  // Plays like a GIF: type a command, print what it asks for, wait 15 seconds, clear and type the next one.
+  // The commands are made from the items above: "news --latest 1", "awards --latest 2" and so on.
   // It waits while the pointer or the keyboard is on it, while it is off screen, and after "pause".
   // Without this script, or when the visitor prefers less motion, the news is simply there.
   (function () {
     var box = document.getElementById('latest');
     if (!window.IntersectionObserver || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
     var HOLD = 15000, TICK = 250;
-    var cmd = box.querySelector('.nterm-cmd'), button = box.querySelector('.nterm-pause');
-    var commands = [cmd.textContent, 'cat whats-new.md', './achievements.sh --recent'];
-    var turn = 0, waited = 0, started = false, visible = false, hovered = false, paused = false;
+    var body = box.querySelector('.nterm-body'), button = box.querySelector('.nterm-pause');
+    var items = Array.prototype.slice.call(box.querySelectorAll('.nterm-list li'));
+    var turn = 0, waited = 0, started = false, visible = false, hovered = false, paused = false, screen = [];
 
-    function state(name) { box.classList.remove('is-clear', 'is-printed'); box.classList.add(name); }
-    function type(text, n) {
-      cmd.textContent = text.slice(0, n);
-      if (n < text.length) setTimeout(type, 55 + Math.random() * 60, text, n + 1);
-      else setTimeout(function () { state('is-printed'); waited = 0; setTimeout(wait, TICK); }, 350);
+    // A screen can hold two commands, one under the other
+    var steps = [box.querySelector('.nterm-step')];
+    steps.push(steps[0].cloneNode(true));
+    steps[1].querySelector('.nterm-list').textContent = '';
+    steps[1].hidden = true;
+    steps[0].after(steps[1]);
+
+    function ask(name, kind, n) {
+      var found = items.filter(function (li) { return !kind || li.dataset.kind === kind; });
+      n = Math.min(n || found.length, found.length);
+      return { text: name + ' --latest ' + n, show: found.slice(0, n) };
+    }
+    var one = [ask('news', '', 1)], paper = ask('papers', 'paper', 1);
+    if (paper.show.length && paper.show[0] !== one[0].show[0]) one.push(paper);
+    var screens = [[ask('news', '', 2)], one, [ask('news', '', 3)], [ask('awards', 'award')]].filter(function (s) { return s[0].show.length; });
+
+    // Put every item under the command that prints it
+    function arrange(list) {
+      screen = list;
+      items.forEach(function (li) { li.hidden = true; steps[0].lastElementChild.appendChild(li); });
+      steps[1].hidden = list.length < 2;
+      list.forEach(function (command, s) {
+        command.show.forEach(function (li, i) {
+          li.hidden = false;
+          li.style.setProperty('--i', i);
+          steps[s].lastElementChild.appendChild(li);
+        });
+      });
+    }
+    // The window keeps the height its fullest screen needs, so the page below never moves
+    function fit() {
+      var now = screen, most = 0;
+      body.style.minHeight = '';
+      screens.forEach(function (s) { arrange(s); most = Math.max(most, body.getBoundingClientRect().height); });
+      body.style.minHeight = Math.ceil(most) + 'px';
+      if (now.length) arrange(now);
+    }
+    function clear() {
+      box.classList.remove('is-done');
+      steps.forEach(function (step) {
+        step.classList.remove('is-open', 'is-printed');
+        step.querySelector('.nterm-cmd').textContent = '';
+      });
+      steps[0].classList.add('is-open');
+    }
+    function type(s, n) {
+      var text = screen[s].text;
+      steps[s].querySelector('.nterm-cmd').textContent = text.slice(0, n);
+      if (n < text.length) return setTimeout(type, 55 + Math.random() * 60, s, n + 1);
+      setTimeout(print, 350, s);
+    }
+    function print(s) {
+      steps[s].classList.add('is-printed');
+      setTimeout(function () {
+        if (screen[s + 1]) {
+          steps[s + 1].classList.add('is-open');
+          setTimeout(type, 900, s + 1, 1);
+        } else {
+          box.classList.add('is-done');
+          waited = 0;
+          setTimeout(wait, TICK);
+        }
+      }, 250 * screen[s].show.length + 150);
     }
     function play() {
-      state('is-clear');
-      cmd.textContent = '';
-      setTimeout(type, 600, commands[turn++ % commands.length], 1);
+      clear();
+      setTimeout(function () { arrange(screens[turn++ % screens.length]); setTimeout(type, 300, 0, 1); }, 300);
     }
     function wait() {
       var busy = paused || hovered || !visible || document.hidden || box.querySelector(':focus-visible');
@@ -80,9 +140,11 @@
       button.setAttribute('aria-label', paused ? 'Play the animation' : 'Pause the animation');
       button.firstElementChild.className = 'fa-solid fa-' + (paused ? 'play' : 'pause');
     });
+    fit();
+    addEventListener('resize', fit);
+    addEventListener('load', fit);
     box.classList.add('is-live');
-    state('is-clear');
-    cmd.textContent = '';
+    clear();
     new IntersectionObserver(function (seen) {
       visible = seen[seen.length - 1].isIntersecting;
       if (visible && !started) { started = true; play(); }

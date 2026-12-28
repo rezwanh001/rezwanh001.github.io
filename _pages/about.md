@@ -17,7 +17,7 @@ photo: /assets/img/rezwan_profile_pic.jpg
 #   lab papers  _bibliography/papers.bib (newest papers written with the CPAMI director)
 #   news        _news, posts from _posts
 #   journey     _data/journey.yml
-latest_items: 2
+latest_items: 3
 lab_papers: 6
 news_items: 5
 post_items: 5

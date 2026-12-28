@@ -8,12 +8,12 @@ nav: true
 nav_order: 9
 ---
 
-{% capture art %}{% include fan.liquid kind='wide' images='/assets/img/exploring/quebec/IMG_6705.jpg|/assets/img/exploring/newyork/ny26-lower-manhattan.jpg|/assets/img/exploring/niagara/IMG_7252.jpg' %}{% endcapture %}
+{% capture art %}{% include fan.liquid kind='wide' images='/assets/img/exploring/quebec/qc26-seminary-at-sunset.jpg|/assets/img/exploring/newyork/ny26-lower-manhattan.jpg|/assets/img/exploring/niagara/IMG_7252.jpg' %}{% endcapture %}
 {% include page_hero.liquid title='Exploring' eyebrow='Photo log' icon='fa-solid fa-compass' lead='Photos and short videos from places I have visited, gathered by spot. Tap any picture to open it.' art=art back='/blog/' back_label='All blogs' %}
 
 <!-- ═══════════════════════════ Exploring ═══════════════════════════ -->
 <section id="exploring" class="blog-section">
-  {% assign exp_locs = "niagara,quebec" | split: "," %}
+  {% assign exp_locs = "niagara" | split: "," %}
   <div class="exp-gallery">
     {% for trip in site.data.trips %}{% include trip.liquid trip=trip %}{% endfor %}
     {% for loc in exp_locs %}
@@ -24,10 +24,6 @@ nav_order: 9
           {% assign loc_name = "Niagara" %}{% assign loc_region = "Ontario · Canada" %}
           {% assign loc_tag = "Where the river falls off the edge of the world." %}
           {% assign loc_intro = "On the Canadian side the Horseshoe Falls curve in a thundering crescent — millions of litres a minute plunging into a canyon of rising mist that catches the sun in sudden rainbows, and glows in shifting colour after dark." %}
-        {% when 'quebec' %}
-          {% assign loc_name = "Québec" %}{% assign loc_region = "Québec · Canada" %}
-          {% assign loc_tag = "Old-World Europe on the banks of the St. Lawrence." %}
-          {% assign loc_intro = "Inside the stone ramparts of Vieux-Québec — the only walled city north of Mexico and a UNESCO World Heritage site — cobblestone lanes climb past the copper-roofed Château Frontenac through four centuries of French-Canadian history." %}
       {% endcase %}
       {% if loc_files.size > 0 %}
       {% assign vids = loc_files | where_exp: "f", "f.extname == '.mp4'" %}

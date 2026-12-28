@@ -190,3 +190,219 @@
           time: "6:56 pm"
           media:
             - { file: ny26-niagara-river-peace-bridge.jpg, at: "6:56 pm", w: 2000, h: 1395, text: "The Niagara River on the way back to Canada" }
+- id: quebec-2026
+  folder: quebec
+  name: Québec road trip
+  dates: 1 – 6 June 2026
+  region: Québec · Canada
+  tag: A walled city, a waterfall taller than Niagara, and every colour of evening.
+  intro: From Toronto past Kingston and Montréal, along the St. Lawrence to Québec City, and back again in six days. Every picture sits at the place and time it was taken.
+  states: [Ontario, Québec]
+  map: trips/quebec-2026.svg
+  days:
+    - date: Monday, 1 June
+      title: "Setting off"
+      states: "Ontario"
+      stops:
+        - place: "Toronto Pearson"
+          area: "Ontario"
+          time: "1:36 pm"
+          media:
+            - { file: qc26-pearson-landing.jpg, at: "1:36 pm", w: 1811, h: 2000, text: "A plane coming in low over the road near Pearson Airport" }
+    - date: Tuesday, 2 June
+      title: "Along the St. Lawrence to Québec City"
+      states: "Québec"
+      stops:
+        - place: "St. Lawrence River"
+          area: "Near Salaberry-de-Valleyfield, Québec"
+          time: "11:15 am"
+          media:
+            - { file: qc26-st-lawrence-valleyfield.jpg, at: "11:15 am", w: 2000, h: 1600, text: "The first look at the St. Lawrence" }
+        - place: "Mont Saint-Bruno"
+          area: "East of Montréal, Québec"
+          time: "12:12 pm"
+          media:
+            - { file: qc26-mont-saint-bruno.jpg, at: "12:12 pm", w: 1808, h: 2000, text: "The wooded hill of Mont Saint-Bruno above the fields" }
+        - place: "The two bridges"
+          area: "Coming into Québec City"
+          time: "2:47 pm"
+          media:
+            - { file: qc26-quebec-bridge.jpg, at: "2:47 pm", w: 2000, h: 1573, text: "The steel lattice of the Québec Bridge" }
+            - { file: qc26-pierre-laporte-drive.mp4, at: "2:47 pm", w: 640, h: 888, text: "Crossing the river on the Pierre Laporte Bridge" }
+        - place: "Louise Basin at sunset"
+          area: "Old Port, Québec City"
+          time: "8:28 – 8:41 pm"
+          media:
+            - { file: qc26-louise-basin-footbridge.jpg, at: "8:28 pm", w: 1546, h: 2000, text: "The footbridge at the mouth of the basin" }
+            - { file: qc26-seminary-at-sunset.jpg, at: "8:29 pm", w: 2000, h: 1500, text: "The Séminaire de Québec catching the last sun on the hill" }
+            - { file: qc26-grain-silos-mirror.jpg, at: "8:37 pm", w: 2000, h: 1380, text: "The grain silos doubled in still water" }
+            - { file: qc26-masts-at-dusk.jpg, at: "8:41 pm", w: 2000, h: 1500, text: "Masts against the last light" }
+            - { file: qc26-sailboats-louise-basin.jpg, at: "8:41 pm", w: 2000, h: 1500, text: "Sailboats at rest in the basin" }
+        - place: "Gare du Palais"
+          area: "Québec City"
+          time: "9:14 – 9:24 pm"
+          media:
+            - { file: qc26-gare-du-palais.jpg, at: "9:14 pm", w: 1500, h: 2000, text: "The old railway station, built like a castle" }
+            - { file: qc26-fountain-gare-du-palais.jpg, at: "9:15 pm", w: 1500, h: 2000, text: "Éclatement II, the fountain by Charles Daudelin" }
+            - { file: qc26-quebec-cite-sign.jpg, at: "9:23 pm", w: 2000, h: 1500, text: "The Québec sign in front of the fountain" }
+            - { file: qc26-tulips-place-de-la-gare.jpg, at: "9:24 pm", w: 1596, h: 2000, text: "Yellow tulips on Place de la Gare" }
+    - date: Wednesday, 3 June
+      title: "A waterfall by day, the old town by night"
+      states: "Québec"
+      stops:
+        - place: "Parliament Hill"
+          area: "Québec City"
+          time: "11:07 am – 1:04 pm"
+          media:
+            - { file: qc26-jaime-quebec.jpg, at: "11:07 am", w: 2000, h: 1601, text: "J’aime Québec, in tall white letters" }
+            - { file: qc26-parliament-tower.jpg, at: "1:04 pm", w: 1500, h: 2000, text: "A corner tower of the Parliament Building" }
+        - place: "Montmorency Falls"
+          area: "Just east of Québec City"
+          time: "2:17 – 2:54 pm"
+          media:
+            - { file: qc26-montmorency-brink.jpg, at: "2:17 pm", w: 2000, h: 1500, text: "The river just before it drops" }
+            - { file: qc26-montmorency-rainbow.jpg, at: "2:17 pm", w: 2000, h: 1500, text: "A rainbow in the spray, seen from above" }
+            - { file: qc26-montmorency-river-view.jpg, at: "2:20 pm", w: 2000, h: 1500, text: "From the falls out to the St. Lawrence and the bridge to Île d’Orléans" }
+            - { file: qc26-montmorency-over-the-edge.mp4, at: "2:24 pm", w: 640, h: 360, text: "Straight over the edge" }
+            - { file: qc26-montmorency-bridge.jpg, at: "2:26 pm", w: 1500, h: 2000, text: "Walking onto the suspension bridge" }
+            - { file: qc26-montmorency-bridge-side.jpg, at: "2:28 pm", w: 1500, h: 2000, text: "The bridge above the trees" }
+            - { file: qc26-montmorency-pan.mp4, at: "2:52 pm", w: 640, h: 1138, text: "A slow look over the whole waterfall" }
+            - { file: qc26-montmorency-falls.jpg, at: "2:53 pm", w: 1500, h: 2000, text: "The falls with the bridge across the top" }
+            - { file: qc26-montmorency-falls-gorge.jpg, at: "2:54 pm", w: 1500, h: 2000, text: "Down into the gorge, with a faint rainbow" }
+        - place: "Lower Town at dusk"
+          area: "Québec City"
+          time: "8:35 – 8:45 pm"
+          media:
+            - { file: qc26-chateau-from-lower-town.jpg, at: "8:35 pm", w: 1667, h: 2000, text: "Château Frontenac above the Lower Town" }
+            - { file: qc26-ship-on-st-lawrence.jpg, at: "8:40 pm", w: 2000, h: 1275, text: "A red cargo ship heading along the St. Lawrence" }
+            - { file: qc26-quebec-sign-riverside.jpg, at: "8:45 pm", w: 2000, h: 1500, text: "The Québec sign by the river" }
+        - place: "Petit Champlain"
+          area: "Québec City"
+          time: "9:00 – 9:06 pm"
+          media:
+            - { file: qc26-petit-champlain-dusk.jpg, at: "9:00 pm", w: 1613, h: 1950, text: "Lights coming on in Petit Champlain" }
+            - { file: qc26-umbrellas-petit-champlain.jpg, at: "9:01 pm", w: 1613, h: 2000, text: "A roof of umbrellas" }
+            - { file: qc26-petit-champlain-funicular.jpg, at: "9:05 pm", w: 1500, h: 2000, text: "The street that leads to the funicular" }
+            - { file: qc26-breakneck-steps.jpg, at: "9:06 pm", w: 1500, h: 1600, text: "The Breakneck Stairs" }
+        - place: "Place Royale"
+          area: "Québec City"
+          time: "9:12 – 9:31 pm"
+          media:
+            - { file: qc26-notre-dame-des-victoires.jpg, at: "9:12 pm", w: 1500, h: 2000, text: "Notre-Dame-des-Victoires at the end of the lane" }
+            - { file: qc26-place-royale.jpg, at: "9:12 pm", w: 1500, h: 2000, text: "Place Royale, where the city began" }
+            - { file: qc26-fresque-des-quebecois.jpg, at: "9:20 pm", w: 1500, h: 2000, text: "The Fresque des Québécois, a painted wall full of history" }
+            - { file: qc26-stone-houses-night.jpg, at: "9:31 pm", w: 1500, h: 2000, text: "Old stone houses near the river" }
+        - place: "Château Frontenac by night"
+          area: "Québec City"
+          time: "9:47 – 9:49 pm"
+          media:
+            - { file: qc26-chateau-by-night.jpg, at: "9:47 pm", w: 1500, h: 2000, text: "The castle lit up on the cliff" }
+            - { file: qc26-chateau-night-wide.jpg, at: "9:49 pm", w: 2000, h: 1500, text: "The Lower Town and the castle at night" }
+        - place: "Grain silos in the Old Port"
+          area: "Québec City"
+          time: "10:06 pm"
+          media:
+            - { file: qc26-silos-green-light.jpg, at: "10:06 pm", w: 2000, h: 1920, text: "The silos washed in green, like northern lights" }
+    - date: Thursday, 4 June
+      title: "Upper Town, on foot and by car"
+      states: "Québec"
+      stops:
+        - place: "Autoroute by the falls"
+          area: "Beauport, Québec City"
+          time: "1:20 pm"
+          media:
+            - { file: qc26-falls-from-highway.mp4, at: "1:20 pm", w: 640, h: 864, text: "Montmorency Falls passing by the highway" }
+        - place: "Parliament Building"
+          area: "Québec City"
+          time: "4:51 pm"
+          media:
+            - { file: qc26-parliament-building.jpg, at: "4:51 pm", w: 2000, h: 1546, text: "The Parliament Building of Québec" }
+        - place: "Plains of Abraham"
+          area: "Québec City"
+          time: "5:01 – 5:02 pm"
+          media:
+            - { file: qc26-plains-of-abraham-flag.jpg, at: "5:01 pm", w: 1500, h: 2000, text: "The flag on the Plains of Abraham" }
+            - { file: qc26-st-lawrence-from-plains.jpg, at: "5:02 pm", w: 2000, h: 1500, text: "The St. Lawrence from the top of the cliff" }
+        - place: "Grande Allée"
+          area: "Québec City"
+          time: "5:12 – 5:16 pm"
+          media:
+            - { file: qc26-saint-dominique-church.jpg, at: "5:12 pm", w: 1765, h: 2000, text: "The door of Saint-Dominique Church" }
+            - { file: qc26-voltigeurs-armoury.jpg, at: "5:16 pm", w: 2000, h: 1500, text: "The Voltigeurs de Québec Armoury" }
+        - place: "Rue Saint-Louis"
+          area: "Old Québec"
+          time: "5:20 pm"
+          media:
+            - { file: qc26-rue-saint-louis-drive.mp4, at: "5:20 pm", w: 640, h: 1002, text: "Down Rue Saint-Louis" }
+        - place: "Dufferin Terrace"
+          area: "Old Québec"
+          time: "5:39 – 5:41 pm"
+          media:
+            - { file: qc26-chateau-frontenac.jpg, at: "5:39 pm", w: 2000, h: 1425, text: "Château Frontenac up close" }
+            - { file: qc26-dufferin-terrace.jpg, at: "5:40 pm", w: 1500, h: 2000, text: "The long boardwalk beside the castle" }
+            - { file: qc26-chateau-terrace-pan.mp4, at: "5:41 pm", w: 640, h: 978, text: "Looking up from the terrace" }
+        - place: "Across the river"
+          area: "From Dufferin Terrace"
+          time: "5:42 pm"
+          media:
+            - { file: qc26-levis-across-river.jpg, at: "5:42 pm", w: 2000, h: 1500, text: "Lévis on the other side of the St. Lawrence" }
+        - place: "Champlain Monument"
+          area: "Old Québec"
+          time: "5:52 – 5:58 pm"
+          media:
+            - { file: qc26-champlain-monument.jpg, at: "5:52 pm", w: 1667, h: 2000, text: "Samuel de Champlain, who founded the city in 1608" }
+            - { file: qc26-old-post-office.jpg, at: "5:58 pm", w: 1380, h: 2000, text: "The dome of the old post office" }
+        - place: "Place d’Armes"
+          area: "Old Québec"
+          time: "6:03 – 6:06 pm"
+          media:
+            - { file: qc26-place-darmes-fountain.jpg, at: "6:03 pm", w: 1500, h: 2000, text: "The fountain in the middle of Place d’Armes" }
+            - { file: qc26-chateau-from-place-darmes.jpg, at: "6:06 pm", w: 2000, h: 1500, text: "The castle from Place d’Armes" }
+            - { file: qc26-place-darmes-pan.mp4, at: "6:06 pm", w: 640, h: 360, text: "A look around the square" }
+        - place: "The castle gate"
+          area: "Old Québec"
+          time: "6:18 – 6:20 pm"
+          media:
+            - { file: qc26-horse-carriage.jpg, at: "6:18 pm", w: 1724, h: 2000, text: "A horse carriage waiting by the castle" }
+            - { file: qc26-chateau-gateway.jpg, at: "6:18 pm", w: 1765, h: 2000, text: "Flags over the gateway" }
+            - { file: qc26-chateau-clock.jpg, at: "6:20 pm", w: 1500, h: 2000, text: "The clock on the copper roof of the courtyard" }
+        - place: "Porte Saint-Louis"
+          area: "Old Québec"
+          time: "6:29 pm"
+          media:
+            - { file: qc26-porte-saint-louis.jpg, at: "6:29 pm", w: 1724, h: 2000, text: "The Saint-Louis Gate in the city walls" }
+            - { file: qc26-porte-saint-louis-drive.mp4, at: "6:29 pm", w: 640, h: 956, text: "Out through the gate" }
+        - place: "The ramparts at dusk"
+          area: "Old Québec"
+          time: "8:10 pm"
+          media:
+            - { file: qc26-price-building-dusk.jpg, at: "8:10 pm", w: 1667, h: 2000, text: "The Price Building looking over the wall" }
+    - date: Friday, 5 June
+      title: "Photonics North, then Montréal"
+      states: "Québec"
+      stops:
+        - place: "Québec City Convention Centre"
+          area: "Québec City"
+          time: "10:57 am"
+          media:
+            - { file: qc26-photonics-north.jpg, at: "10:57 am", w: 1080, h: 690, text: "The Photonics North 2026 conference" }
+        - place: "Beauport"
+          area: "Québec City"
+          time: "12:19 pm"
+          media:
+            - { file: qc26-beauport-dome.jpg, at: "12:19 pm", w: 2000, h: 1500, text: "A domed brick landmark above the road" }
+        - place: "Villeray"
+          area: "Montréal"
+          time: "3:14 pm"
+          media:
+            - { file: qc26-saint-vincent-ferrier.jpg, at: "3:14 pm", w: 1500, h: 2000, text: "Saint-Vincent-Ferrier Church" }
+    - date: Saturday, 6 June
+      title: "Home through the fog"
+      states: "Ontario"
+      stops:
+        - place: "Highway 401"
+          area: "Near Trenton and Brighton, Ontario"
+          time: "8:48 – 8:51 am"
+          media:
+            - { file: qc26-highway-401-mist.mp4, at: "8:48 am", w: 640, h: 360, text: "Driving into the mist" }
+            - { file: qc26-highway-401-fog.jpg, at: "8:51 am", w: 2000, h: 1500, text: "Low cloud over the trees" }

@@ -78,7 +78,7 @@ nav_order: 2
   </a>
 
   <a class="shelf-card" href="{{ '/blog/exploring/' | relative_url }}">
-    <span class="shelf-cover" aria-hidden="true"><img src="{{ '/assets/img/exploring/quebec/IMG_6707.jpg' | thumb | relative_url }}" alt=""></span>
+    <span class="shelf-cover" aria-hidden="true"><img src="{{ '/assets/img/exploring/quebec/qc26-chateau-from-place-darmes.jpg' | thumb | relative_url }}" alt=""></span>
     <span class="shelf-body">
       <span class="shelf-title">Exploring</span>
       <span class="shelf-desc">Photos and short videos from the places I have visited, from Niagara and Québec to a road trip through New York.</span>

@@ -321,7 +321,7 @@ ul.task-list input[type="checkbox"] {
         bottom: 0;
         height: 2px;
         border-radius: 2px;
-        background: linear-gradient(90deg, var(--global-theme-color), #ff7bd5);
+        background: linear-gradient(90deg, var(--global-theme-fill), #ff7bd5);
         transform: scaleX(0);
         transform-origin: center;
         transition: transform 0.28s cubic-bezier(0.25, 0.8, 0.25, 1);
@@ -463,7 +463,7 @@ ul.task-list input[type="checkbox"] {
   font-weight: 700;
   letter-spacing: 0.03em;
   color: #fff;
-  background: var(--global-theme-color);
+  background: var(--global-theme-fill);
 }
 
 .social {
@@ -683,7 +683,7 @@ ul.task-list input[type="checkbox"] {
   margin-top: 0.1rem;
 }
 
-.post-content {
+.post-item .post-content { // not the articles, which use the same class
   flex: 1;
   font-size: 0.88rem;
   line-height: 1.5;
@@ -811,8 +811,8 @@ footer.sticky-bottom {
       border-color: var(--global-divider-color);
 
       .badge {
-        color: var(--global-card-bg-color) !important;
-        background-color: var(--global-theme-color) !important;
+        color: #fff !important;
+        background-color: var(--global-theme-fill) !important;
       }
     }
   }
@@ -927,10 +927,10 @@ footer.sticky-bottom {
 
     &.active .page-link {
       color: $white-color;
-      background-color: var(--global-theme-color);
+      background-color: var(--global-theme-fill);
 
       &:hover {
-        background-color: var(--global-theme-color);
+        background-color: var(--global-theme-fill);
       }
     }
   }
@@ -1037,7 +1037,7 @@ footer.sticky-bottom {
 }
 
 .pub-chart-bar-conf {
-  background: linear-gradient(180deg, var(--global-theme-color), #6c5ce7);
+  background: linear-gradient(180deg, var(--global-theme-fill), #6c5ce7);
 }
 
 .pub-chart-bar-journal {
@@ -1099,7 +1099,7 @@ footer.sticky-bottom {
 }
 
 .pub-dot-conf {
-  background: var(--global-theme-color);
+  background: var(--global-theme-fill);
 }
 
 .pub-dot-journal {
@@ -1197,7 +1197,7 @@ footer.sticky-bottom {
       background: linear-gradient(
         90deg,
         transparent,
-        var(--global-theme-color),
+        var(--global-theme-fill),
         transparent
       );
       opacity: 0.3;
@@ -1207,7 +1207,7 @@ footer.sticky-bottom {
       font-size: 0.7rem;
       font-weight: 600;
       color: #fff;
-      background: linear-gradient(135deg, var(--global-theme-color), #6c5ce7);
+      background: linear-gradient(135deg, var(--global-theme-fill), #6c5ce7);
       padding: 0.15rem 0.55rem;
       border-radius: 20px;
       letter-spacing: 0.03em;
@@ -1249,7 +1249,7 @@ footer.sticky-bottom {
         top: 0;
         bottom: 0;
         width: 4px;
-        background: var(--global-theme-color);
+        background: var(--global-theme-fill);
         border-radius: 14px 0 0 14px;
         opacity: 0;
         transition: opacity 0.3s ease;
@@ -1272,7 +1272,7 @@ footer.sticky-bottom {
 
         abbr {
           display: inline-block;
-          background-color: var(--global-theme-color);
+          background-color: var(--global-theme-fill);
           margin-bottom: 0.5rem;
           border-radius: 8px;
           font-size: 0.72rem;
@@ -1505,8 +1505,9 @@ footer.sticky-bottom {
         font-size: 0.875rem;
         max-height: 0px;
         overflow: hidden;
-        text-align: justify;
+        visibility: hidden; // keeps closed boxes out of the Tab order
         transition: max-height 0.4s cubic-bezier(0.4, 0, 0.2, 1),
+                    visibility 0.4s,
                     padding 0.3s ease,
                     border-color 0.3s ease;
 
@@ -1523,8 +1524,14 @@ footer.sticky-bottom {
         }
       }
 
+      div.hidden:not(.open) {
+        margin: 0;
+        border: 0;
+      }
+
       .hidden.open {
         max-height: 100em;
+        visibility: visible;
         transition: max-height 0.6s cubic-bezier(0.4, 0, 0.2, 1),
                     padding 0.3s ease;
       }
@@ -1609,7 +1616,7 @@ footer.sticky-bottom {
     left: 0;
     right: 0;
     height: 3px;
-    background: linear-gradient(90deg, var(--global-theme-color), #ff7bd5);
+    background: linear-gradient(90deg, var(--global-theme-fill), #ff7bd5);
     transform: scaleX(0);
     transform-origin: left;
     transition: transform 0.3s ease;
@@ -1875,11 +1882,11 @@ progress::-webkit-progress-bar {
 }
 
 progress::-webkit-progress-value {
-  background-color: var(--global-theme-color);
+  background-color: var(--global-theme-fill);
 }
 
 progress::-moz-progress-bar {
-  background-color: var(--global-theme-color);
+  background-color: var(--global-theme-fill);
 }
 
 .progress-container {
@@ -1893,7 +1900,7 @@ progress::-moz-progress-bar {
 }
 
 .progress-bar {
-  background-color: var(--global-theme-color);
+  background-color: var(--global-theme-fill);
   width: 0%;
   display: block;
   height: inherit;
@@ -2121,7 +2128,7 @@ swiper-container {
 }
 
 .newsletter-form-button {
-  background: var(--global-theme-color);
+  background: var(--global-theme-fill);
   color: var(--global-bg-color);
   display: flex;
   width: min-content;
@@ -2142,7 +2149,7 @@ swiper-container {
 }
 
 .newsletter-loading-button {
-  background: var(--global-theme-color);
+  background: var(--global-theme-fill);
   color: var(--global-bg-color);
   display: none;
   width: min-content;
@@ -2242,7 +2249,7 @@ swiper-container {
 
 // highlight-search-term
 ::highlight(search) {
-  background-color: var(--global-theme-color);
+  background-color: var(--global-theme-fill);
   color: var(--global-text-color);
 }
 
@@ -2266,7 +2273,7 @@ swiper-container {
     width: 3px;
     background: linear-gradient(
       to bottom,
-      var(--global-theme-color),
+      var(--global-theme-fill),
       var(--global-theme-color) 70%,
       transparent 100%
     );
@@ -2281,7 +2288,7 @@ swiper-container {
     top: -6px;
     width: 19px;
     height: 19px;
-    background: var(--global-theme-color);
+    background: var(--global-theme-fill);
     border-radius: 50%;
     border: 3px solid var(--global-bg-color);
     box-shadow: 0 0 0 3px var(--global-theme-color);
@@ -2325,13 +2332,13 @@ swiper-container {
     top: 27px;
     width: 25px;
     height: 3px;
-    background: var(--global-theme-color);
+    background: var(--global-theme-fill);
     opacity: 0.5;
     transition: opacity 0.3s ease;
   }
 
   &:hover::before {
-    background: var(--global-theme-color);
+    background: var(--global-theme-fill);
     transform: scale(1.4);
     box-shadow: 0 0 12px rgba(var(--global-theme-color-rgb, 78, 115, 223), 0.5);
   }
@@ -2469,7 +2476,7 @@ swiper-container {
     width: 13px;
     height: 13px;
     border-radius: 50%;
-    background: var(--global-theme-color);
+    background: var(--global-theme-fill);
     opacity: 0.5;
   }
 }

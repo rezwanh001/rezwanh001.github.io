@@ -21,11 +21,11 @@
 
 "IJCNN 2025":
   url: https://2025.ijcnn.org/
-  color: "#0D9488"
+  color: "#0F766E"
 
 "ICCIT 2023":
   url: https://iccit.org.bd/
-  color: "#EA580C"
+  color: "#C2410C"
 
 "ATC 2023":
   url: https://atc-conf.org/
@@ -45,7 +45,7 @@
 
 "Elsevier":
   url: https://www.elsevier.com/
-  color: "#D97706"
+  color: "#A16207"
 
 "MECS Press":
   url: https://www.mecs-press.org/

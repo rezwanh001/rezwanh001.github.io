@@ -1,6 +1,6 @@
 ---
 ---
-<div class="row" data-year="{{ entry.year }}">
+<div class="row pub-row" data-year="{{ entry.year }}">
   {% if site.enable_publication_thumbnails %}
     <div class="col col-sm-2 abbr">
       {%- if entry.abbr -%}
@@ -32,12 +32,12 @@
           {% assign entry_path = entry.preview | prepend: '/assets/img/publication_preview/' %}
           {%
             include figure.liquid
-            loading="eager"
+            loading="lazy"
             path=entry_path
-            sizes = "200px"
+            sizes = "220px"
             class="preview z-depth-1 rounded"
             zoomable=true
-            alt=entry.preview
+            alt=entry.title
           %}
         {% endif %}
       {% endif %}
@@ -199,7 +199,7 @@
 
     <!-- Links/Buttons -->
     <div class="links">
-      {% if entry.google_scholar_id and site.data.scholar_citations[entry.google_scholar_id] != nil %}
+      {% if entry_citation_count > 0 %}
         <a
           href="https://scholar.google.com/citations?view_op=view_citation&hl=en&user={{ site.data.socials.scholar_userid }}&citation_for_view={{ site.data.socials.scholar_userid }}:{{ entry.google_scholar_id }}"
           class="btn btn-sm z-depth-0 btn-citations"
@@ -208,7 +208,7 @@
           rel="noopener noreferrer"
           aria-label="Google Scholar citations for {{ entry.title | escape_once }}"
         >
-          <i class="ai ai-google-scholar"></i> Cited by {{ site.data.scholar_citations[entry.google_scholar_id] }}
+          <i class="ai ai-google-scholar"></i> Cited by {{ entry_citation_count }}
         </a>
       {% endif %}
       {% if entry.award %}
@@ -217,13 +217,13 @@
         </a>
       {% endif %}
       {% if entry.abstract %}
-        <a class="abstract btn btn-sm z-depth-0 btn-abs" role="button"><i class="fas fa-file-lines"></i> Abs</a>
+        <a class="abstract btn btn-sm z-depth-0 btn-abs" role="button"><i class="fas fa-file-lines"></i> Abstract</a>
       {% endif %}
       {% if entry.arxiv %}
         <a href="http://arxiv.org/abs/{{ entry.arxiv }}" class="btn btn-sm z-depth-0 btn-arxiv" role="button"><i class="ai ai-arxiv"></i> arXiv</a>
       {% endif %}
       {% if entry.bibtex_show %}
-        <a class="bibtex btn btn-sm z-depth-0 btn-bib" role="button"><i class="fas fa-quote-right"></i> Bib</a>
+        <a class="bibtex btn btn-sm z-depth-0 btn-bib" role="button"><i class="fas fa-quote-right"></i> BibTeX</a>
       {% endif %}
       {% if entry.html %}
         {% if entry.html contains '://' %}

@@ -1,0 +1,60 @@
+{% comment %}
+  A drawn cover for one of the site's own articles: include post_cover.liquid slug=post.slug
+  Add a "when" for a new article; without one it gets the plain cover at the end.
+  Styles: .cover in _sass/_pages.scss. No ids inside, because a page can show a cover twice.
+{% endcomment %}
+{% case include.slug %}
+{% when 'world-models-introduction' %}
+<svg class="cover cover-night" viewBox="0 0 400 200" preserveAspectRatio="xMidYMid slice" fill="none" aria-hidden="true">
+  <g fill="#fff" fill-opacity=".9"><rect x="52" y="60" width="70" height="17" rx="8.5"/><rect x="52" y="85" width="46" height="17" rx="8.5" fill-opacity=".6"/><rect x="104" y="85" width="32" height="17" rx="8.5" fill-opacity=".6"/><rect x="52" y="110" width="58" height="17" rx="8.5" fill-opacity=".35"/></g>
+  <rect x="116" y="110" width="26" height="17" rx="8.5" stroke="#ffd36b" stroke-width="2" stroke-dasharray="4 4"/>
+  <path d="M160 94H214" stroke="#ffd36b" stroke-width="3" stroke-linecap="round" stroke-dasharray="1 9"/><path d="m214 85 11 9-11 9" stroke="#ffd36b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <g stroke="#fff" stroke-width="2"><circle cx="292" cy="96" r="50" fill="#fff" fill-opacity=".12"/><ellipse cx="292" cy="96" rx="21" ry="50"/><path d="M242 96H342M249 71H335M249 121H335"/></g>
+  <circle cx="331" cy="62" r="8" fill="#ffd36b"/>
+</svg>
+{% when 'world-models-latent-dynamics' %}
+<svg class="cover cover-blue" viewBox="0 0 400 200" preserveAspectRatio="xMidYMid slice" fill="none" aria-hidden="true">
+  <g fill="#fff"><rect x="42" y="56" width="88" height="88" rx="12" fill-opacity=".16"/><circle cx="106" cy="80" r="10" fill="#ffd36b"/><path d="M42 126l26-28 20 20 14-14 28 28v0a12 12 0 0 1-12 12H54a12 12 0 0 1-12-12z" fill-opacity=".85"/></g>
+  <path d="M142 58 182 84V116L142 142Z" fill="#fff" fill-opacity=".28"/><path d="M258 58 218 84V116L258 142Z" fill="#fff" fill-opacity=".28"/>
+  <g><rect x="192" y="76" width="16" height="10" rx="3" fill="#ffd36b"/><rect x="192" y="89" width="16" height="10" rx="3" fill="#ff9ad5"/><rect x="192" y="102" width="16" height="10" rx="3" fill="#8ff0d0"/><rect x="192" y="115" width="16" height="10" rx="3" fill="#fff"/></g>
+  <g fill="#fff"><rect x="270" y="56" width="88" height="88" rx="12" fill-opacity=".08" stroke="#fff" stroke-width="2" stroke-dasharray="5 6"/><circle cx="318" cy="74" r="10" fill="#ffd36b" fill-opacity=".7"/><path d="M272 126l26-28 20 20 14-14 24 26v2a12 12 0 0 1-12 12h-60a12 12 0 0 1-12-12z" fill-opacity=".45"/></g>
+  <path d="M200 66C200 34 300 30 312 46" stroke="#fff" stroke-opacity=".6" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="1 7"/>
+</svg>
+{% when 'world-models-reading-and-resources' %}
+<svg class="cover cover-plum" viewBox="0 0 400 200" preserveAspectRatio="xMidYMid slice" fill="none" aria-hidden="true">
+  <path d="M200 104 92 58M200 104 88 140M200 104 308 56M200 104 316 142M92 58 88 140M308 56 316 142M92 58 200 34 308 56" stroke="#fff" stroke-opacity=".4" stroke-width="2"/>
+  <g fill="#fff"><circle cx="92" cy="58" r="13"/><circle cx="88" cy="140" r="9" fill-opacity=".75"/><circle cx="308" cy="56" r="10" fill-opacity=".85"/><circle cx="316" cy="142" r="14"/><circle cx="200" cy="34" r="8" fill="#ffd36b"/></g>
+  <path d="M200 92C186 80 164 78 148 82V138C164 134 186 136 200 148C214 136 236 134 252 138V82C236 78 214 80 200 92Z" fill="#fff"/><path d="M200 92V148" stroke="#a3279f" stroke-width="2.5"/><path d="M160 96C170 95 180 97 188 101M160 108C170 107 180 109 188 113M160 120C170 119 180 121 188 125M240 96C230 95 220 97 212 101M240 108C230 107 220 109 212 113" stroke="#a3279f" stroke-opacity=".55" stroke-width="2.5" stroke-linecap="round"/>
+</svg>
+{% when 'embodied-iqa-active-view-selection-review' %}
+<svg class="cover cover-teal" viewBox="0 0 400 200" preserveAspectRatio="xMidYMid slice" fill="none" aria-hidden="true">
+  <path d="M84 150A124 124 0 0 1 316 150" stroke="#fff" stroke-opacity=".45" stroke-width="2.4" stroke-dasharray="2 8" stroke-linecap="round"/>
+  <path d="M278 66 188 118 224 158Z" fill="#ffd36b" fill-opacity=".38"/>
+  <g transform="translate(200 142)"><path d="M0-24 26-10V18L0 32-26 18V-10Z" fill="#fff"/><path d="M0 4V32L26 18V-10Z" fill="#0b5a5e" fill-opacity=".28"/><path d="M0 4-26-10V18L0 32Z" fill="#0b5a5e" fill-opacity=".14"/></g>
+  <g stroke="#fff" stroke-width="2.4" stroke-opacity=".75"><g transform="translate(98 112) rotate(28)"><rect x="-13" y="-9" width="26" height="18" rx="4"/><circle r="4.5"/></g><g transform="translate(144 60) rotate(62)"><rect x="-13" y="-9" width="26" height="18" rx="4"/><circle r="4.5"/></g><g transform="translate(212 44) rotate(94)"><rect x="-13" y="-9" width="26" height="18" rx="4"/><circle r="4.5"/></g></g>
+  <g transform="translate(284 62) rotate(136)"><rect x="-17" y="-12" width="34" height="24" rx="5" fill="#ffd36b"/><circle r="6.5" fill="#0b5a5e"/></g>
+</svg>
+{% when 'embodied-iqa-plain-guide' %}
+<svg class="cover cover-coral" viewBox="0 0 400 200" preserveAspectRatio="xMidYMid slice" fill="none" aria-hidden="true">
+  <g stroke="#fff" stroke-width="4" stroke-linecap="round"><path d="M112 62V44H130M218 44H236V62M236 138V156H218M130 156H112V138"/></g>
+  <path d="M150 80h-8a18 18 0 0 0 0 40h8" stroke="#fff" stroke-width="9"/><path d="M148 66h56v58a12 12 0 0 1-12 12h-32a12 12 0 0 1-12-12z" fill="#fff"/><ellipse cx="176" cy="66" rx="28" ry="7" fill="#7a2b1c"/>
+  <g transform="translate(266 62)"><rect width="78" height="11" rx="5.5" fill="#fff" fill-opacity=".3"/><rect width="70" height="11" rx="5.5" fill="#8ff0b4"/><rect y="28" width="78" height="11" rx="5.5" fill="#fff" fill-opacity=".3"/><rect y="28" width="44" height="11" rx="5.5" fill="#ffd36b"/><rect y="56" width="78" height="11" rx="5.5" fill="#fff" fill-opacity=".3"/><rect y="56" width="20" height="11" rx="5.5" fill="#fff"/></g>
+  <g transform="translate(66 96)"><path d="M0-24V-34" stroke="#fff" stroke-width="3"/><circle cy="-37" r="4" fill="#ffd36b"/><rect x="-24" y="-24" width="48" height="38" rx="10" fill="#5a1a4a"/><circle cx="-9" cy="-5" r="5" fill="#fff"/><circle cx="9" cy="-5" r="5" fill="#fff"/></g>
+</svg>
+{% when 'robust-rl-small-language-models' %}
+<svg class="cover cover-indigo" viewBox="0 0 400 200" preserveAspectRatio="xMidYMid slice" fill="none" aria-hidden="true">
+  <path d="M62 44V156H342" stroke="#fff" stroke-opacity=".55" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M62 128H342M62 100H342M62 72H342" stroke="#fff" stroke-opacity=".14"/>
+  <path d="M66 142C98 128 118 92 146 84S178 96 192 78 212 112 224 140 246 154 262 154" stroke="#ff8f8f" stroke-width="4" stroke-linecap="round"/><path d="m256 147 13 13m0-13-13 13" stroke="#ff8f8f" stroke-width="4" stroke-linecap="round"/>
+  <path d="M66 146C120 138 150 112 196 90S290 58 330 54" stroke="#7ff0c0" stroke-width="5" stroke-linecap="round"/><circle cx="330" cy="54" r="8" fill="#7ff0c0"/>
+</svg>
+{% when 'brain-prism-learning-path' %}
+<svg class="cover cover-path" viewBox="0 0 400 200" preserveAspectRatio="xMidYMid slice" fill="none" aria-hidden="true">
+  <path d="M36 150C90 150 84 62 140 62S200 144 254 138S312 52 364 52" stroke="#fff" stroke-opacity=".5" stroke-width="3" stroke-dasharray="1 9" stroke-linecap="round"/>
+  <g fill="#fff"><circle cx="36" cy="150" r="9"/><circle cx="90" cy="102" r="9"/><circle cx="140" cy="62" r="9"/><circle cx="196" cy="104" r="9"/><circle cx="254" cy="138" r="9"/><circle cx="310" cy="96" r="9"/></g>
+  <circle cx="364" cy="52" r="15" fill="#ffd36b"/><path d="m364 43 2.8 5.9 6.4.8-4.7 4.4 1.2 6.4-5.7-3.1-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8z" fill="#7a2bb8"/>
+</svg>
+{% else %}
+<svg class="cover cover-night" viewBox="0 0 400 200" preserveAspectRatio="xMidYMid slice" fill="none" aria-hidden="true">
+  <g fill="#fff"><rect x="130" y="52" width="140" height="12" rx="6"/><rect x="130" y="78" width="112" height="9" rx="4.5" fill-opacity=".6"/><rect x="130" y="98" width="128" height="9" rx="4.5" fill-opacity=".6"/><rect x="130" y="118" width="84" height="9" rx="4.5" fill-opacity=".6"/></g><circle cx="262" cy="136" r="16" fill="#ffd36b"/>
+</svg>
+{% endcase %}

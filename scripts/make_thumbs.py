@@ -7,6 +7,8 @@ Used by the "thumb" filter in _plugins/thumb.rb.
 """
 import hashlib
 import re
+import shutil
+import subprocess
 from pathlib import Path
 
 from PIL import Image, ImageOps
@@ -50,3 +52,16 @@ for src in sources:
 for old in set(OUT.glob("*.webp")) - keep:
     old.unlink()
 print(f"{len(keep)} copies, {before / 1e6:.1f} MB -> {after / 1e6:.1f} MB")
+
+# First frame of every travel video, so the Exploring page need not load the videos themselves
+posters = ROOT / "assets/img/exploring-posters"
+if shutil.which("ffmpeg"):
+    posters.mkdir(exist_ok=True)
+    for video in sorted((ROOT / "assets/img/exploring").rglob("*.mp4")):
+        out = posters / f"{video.stem}.webp"
+        if not out.exists():
+            subprocess.run(
+                ["ffmpeg", "-v", "error", "-ss", "0.1", "-i", str(video), "-frames:v", "1",
+                 "-vf", "scale='min(640,iw)':-2", "-c:v", "libwebp", "-quality", "80", str(out)],
+                check=True,
+            )

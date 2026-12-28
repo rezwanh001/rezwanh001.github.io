@@ -17,10 +17,7 @@
       {% endif %}
       {% for item in latest_posts limit: latest_posts_limit %}
         <div class="post-item">
-          <div class="post-date">
-            <span class="post-date-day">{{ item.date | date: '%d' }}</span>
-            <span class="post-date-month">{{ item.date | date: '%b %Y' }}</span>
-          </div>
+          <span class="post-cover">{% include post_cover.liquid slug=item.slug %}</span>
           <div class="post-content">
             {% if item.redirect == blank %}
               <a class="post-link" href="{{ item.url | relative_url }}">{{ item.title }}</a>
@@ -32,6 +29,7 @@
             {% else %}
               <a class="post-link" href="{{ item.redirect | relative_url }}">{{ item.title }}</a>
             {% endif %}
+            <span class="post-when">{{ item.date | date: '%b %-d, %Y' }}</span>
           </div>
         </div>
       {% endfor %}

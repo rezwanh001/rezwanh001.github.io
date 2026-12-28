@@ -10,6 +10,7 @@
   --global-text-color: #{$black-color};
   --global-text-color-light: #666;
   --global-theme-color: #{$purple-color};
+  --global-theme-fill: #{$purple-color}; // behind white text
   --global-theme-color-rgb: 181, 9, 172; // the same colour, for rgba()
   --global-hover-color: #{$purple-color};
   --global-hover-text-color: #{$white-color};
@@ -80,8 +81,9 @@ html[data-theme="dark"] {
   --global-code-bg-color: #{$code-bg-color-dark};
   --global-text-color: #{$grey-color-light};
   --global-text-color-light: #a5a5ab;
-  --global-theme-color: #{$cyan-color};
-  --global-theme-color-rgb: 38, 152, 186;
+  --global-theme-color: #46b4d6;
+  --global-theme-color-rgb: 70, 180, 214;
+  --global-theme-fill: #19748f; // behind white text
   --global-hover-color: #{$cyan-color};
   --global-hover-text-color: #{$white-color};
   --global-footer-bg-color: #{$grey-color-light};

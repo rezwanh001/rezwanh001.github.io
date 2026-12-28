@@ -993,7 +993,7 @@ reading_list:
 }
 .category-nav a:hover,
 .category-nav a.active {
-  background: var(--global-theme-color);
+  background: var(--global-theme-fill);
   color: #fff;
   border-color: var(--global-theme-color);
   transform: translateY(-1px);
@@ -1007,7 +1007,11 @@ reading_list:
 }
 .category-nav a:hover .nav-count,
 .category-nav a.active .nav-count {
-  background: rgba(255,255,255,0.25);
+  background: rgba(0,0,0,0.22);
+  color: #fff;
+}
+@media (prefers-reduced-motion: reduce) {
+  .book-item { animation: none !important; opacity: 1 !important; }
 }
 
 /* ── Search Bar ───────────────────────────────────────────────────── */
@@ -1067,7 +1071,7 @@ reading_list:
   color: var(--global-theme-color);
 }
 .lang-toggle-btn.active {
-  background: var(--global-theme-color);
+  background: var(--global-theme-fill);
   color: #fff;
   border-color: var(--global-theme-color);
 }
@@ -1096,7 +1100,7 @@ reading_list:
   font-weight: 700;
   padding: 0.2rem 0.6rem;
   border-radius: 12px;
-  background: var(--global-theme-color);
+  background: var(--global-theme-fill);
   color: #fff;
 }
 
@@ -1124,7 +1128,7 @@ reading_list:
 .book-cover {
   position: relative;
   overflow: hidden;
-  height: 380px;
+  aspect-ratio: 2 / 3; /* the shape of a book, so titles are not cut off */
 }
 .book-cover img {
   width: 100%;
@@ -1292,11 +1296,15 @@ reading_list:
   text-decoration: none;
 }
 .action-btn.yt-btn {
-  color: #e53935;
-  border-color: #e53935;
+  color: #d32f2f;
+  border-color: #d32f2f;
+}
+html[data-theme="dark"] .action-btn.yt-btn:not(:hover) {
+  color: #ff9a94;
+  border-color: #ff9a94;
 }
 .action-btn.yt-btn:hover {
-  background: #e53935;
+  background: #d32f2f;
   color: #fff;
 }
 .action-btn.pdf-btn {
@@ -1304,7 +1312,7 @@ reading_list:
   border-color: var(--global-theme-color);
 }
 .action-btn.pdf-btn:hover {
-  background: var(--global-theme-color);
+  background: var(--global-theme-fill);
   color: #fff;
 }
 
@@ -1319,9 +1327,22 @@ mark.search-highlight {
 
 /* ── Responsive ───────────────────────────────────────────────────── */
 @media (max-width: 767px) {
-  .book-cover { height: 300px; }
   .reading-stats { gap: 1rem; }
   .reading-stat .stat-number { font-size: 1.4rem; }
+}
+
+/* Two books side by side on phones; an open summary takes the whole width */
+@media (max-width: 575px) {
+  .category-section > .row { margin-left: -7px; margin-right: -7px; }
+  .category-section .book-item { padding-left: 7px; padding-right: 7px; margin-bottom: 14px !important; }
+  .category-section .book-item:has(.book-summary-text.expanded) { flex: 0 0 100%; max-width: 100%; }
+  .book-item:has(.book-summary-text.expanded) .book-cover { aspect-ratio: 4 / 3; }
+  .book-body { padding: 0.75rem 0.75rem 0.6rem; }
+  .book-body .book-title { font-size: 0.92rem; }
+  .book-item:not(:has(.book-summary-text.expanded)) :is(.book-tags, .book-summary-text) { display: none; }
+  .book-body .book-author { margin-bottom: 0.2rem; }
+  .book-actions { padding: 0.55rem 0.5rem; gap: 0.4rem; }
+  .book-actions .action-btn { flex: 1 1 100%; justify-content: center; padding: 0.35rem 0.5rem; }
 }
 
 /* ── Book opened from the site search ─────────────────────────────── */
@@ -1398,7 +1419,7 @@ mark.search-highlight {
     <div class="row">
       {% assign sorted_group_books = group.items | sort: "title" %}
       {% for book in sorted_group_books %}
-        <div class="col-md-4 mb-4 book-item" id="book-{{ book.title | slugify }}" style="animation-delay: {{ forloop.index | times: 0.08 }}s;">
+        <div class="col-6 col-md-4 mb-4 book-item" id="book-{{ book.title | slugify }}" style="animation-delay: {{ forloop.index | times: 0.08 }}s;">
           <div class="book-card">
             <!-- Cover -->
             <div class="book-cover">
@@ -1416,7 +1437,7 @@ mark.search-highlight {
 
             <!-- Body -->
             <div class="book-body">
-              <h5 class="book-title search-target">{{ book.title }}</h5>
+              <h3 class="book-title search-target">{{ book.title }}</h3>
               <p class="book-author">
                 <button type="button" class="author-link" data-author="{{ book.author | escape }}" onclick="openAuthor(this)" aria-label="About the author {{ book.author | escape }}"><span class="search-target">{{ book.author }}</span><i class="fas fa-circle-info author-info-icon" aria-hidden="true"></i></button>
               </p>
@@ -1507,7 +1528,7 @@ mark.search-highlight {
       <button type="button" class="close text-white ml-auto mr-2 mt-2" onclick="closeModal('sharedCoverModal')" aria-label="Close" style="font-size: 2rem; opacity: 1;">
         <span aria-hidden="true">&times;</span>
       </button>
-      <img id="sharedCoverImage" src="" alt="" style="width: 100%; max-height: 88vh; object-fit: contain; border-radius: 6px;">
+      <img id="sharedCoverImage" alt="" style="width: 100%; max-height: 88vh; object-fit: contain; border-radius: 6px;">
     </div>
   </div>
 </div>
@@ -1584,7 +1605,7 @@ mark.search-highlight {
   font-weight: 700;
   letter-spacing: 0.03em;
   color: #fff;
-  background: var(--global-theme-color);
+  background: var(--global-theme-fill);
   border-radius: 999px;
   padding: 0.1rem 0.55rem;
   margin-bottom: 0.5rem;

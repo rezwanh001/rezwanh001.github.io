@@ -28,7 +28,7 @@ nav: false
 
 <!-- ═══════════════════════════ World Models ═══════════════════════════ -->
 <section id="world-models" class="blog-section">
-  <h2 class="blog-section-title"><i class="fa-solid fa-globe"></i> The Series</h2>
+  <div class="page-head"><h2>The Series</h2></div>
 
   {% assign wm_all = site.posts | where_exp: "post", "post.tags contains 'world-models'" | sort: "date" %}
   {% assign wm_parts = wm_all | where_exp: "post", "post.wm_resource != true" %}
@@ -37,7 +37,7 @@ nav: false
   <div class="wm-series">
     {% for post in wm_parts %}
     <a class="wm-entry" href="{{ post.url | relative_url }}">
-      <span class="wm-num">{{ forloop.index0 | prepend: "0" | slice: -2, 2 }}</span>
+      <span class="wm-cover">{% include post_cover.liquid slug=post.slug %}<b>{{ forloop.index0 }}</b></span>
       <span class="wm-text">
         <span class="wm-entry-title">{{ post.title }}</span>
         {% if post.description %}<span class="wm-entry-desc">{{ post.description }}</span>{% endif %}
@@ -59,7 +59,7 @@ nav: false
   <div class="wm-series wm-resources">
     {% for post in wm_resources %}
     <a class="wm-entry" href="{{ post.url | relative_url }}">
-      <span class="wm-num wm-num-icon"><i class="fa-solid fa-book"></i></span>
+      <span class="wm-cover">{% include post_cover.liquid slug=post.slug %}</span>
       <span class="wm-text">
         <span class="wm-entry-title">{{ post.title }}</span>
         {% if post.description %}<span class="wm-entry-desc">{{ post.description }}</span>{% endif %}
@@ -76,7 +76,7 @@ nav: false
 {% assign path = site.data.brainprism %}
 {% assign path_parts = site.learning | sort: "part" %}
 <section id="learning-path" class="blog-section">
-  <h2 class="blog-section-title"><i class="fa-solid fa-graduation-cap"></i> The Brain Prism Learning Path</h2>
+  <div class="page-head"><h2>The Brain Prism Learning Path</h2></div>
   <p class="blog-section-sub">
     The background behind the articles above, from linear algebra to world models, robots and multi-agent systems. Each of the {{ path_parts.size }} parts has a short introduction in English and Bangla, a figure you can play with, and its videos arranged by topic. There are {{ path.total }} videos, most of them about a minute long.
   </p>

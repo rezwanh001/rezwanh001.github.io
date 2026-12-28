@@ -55,10 +55,10 @@ seo_description: Courses Md Rezwanul Haque has taught as a teaching assistant an
   <div class="timeline-item">
     <div class="timeline-card" style="--timeline-accent: {{ course.color }};">
       <div class="timeline-header">
-        <h4 class="timeline-course-title">
+        <h3 class="timeline-course-title">
           <span class="timeline-course-icon">{{ course.icon }}</span>
           <a href="{{ course.url | relative_url }}">{{ course.title }}</a>
-        </h4>
+        </h3>
         <span class="timeline-term-badge" style="background: {{ course.color }};">
           🗓️ {{ course.term }}
         </span>
@@ -85,10 +85,10 @@ seo_description: Courses Md Rezwanul Haque has taught as a teaching assistant an
   <div class="timeline-item">
     <div class="timeline-card timeline-placeholder" style="--timeline-accent: #6610f2;">
       <div class="timeline-header">
-        <h4 class="timeline-course-title">
+        <h3 class="timeline-course-title">
           <span class="timeline-course-icon">🎓</span>
           PhD TA — Coming Soon
-        </h4>
+        </h3>
         <span class="timeline-term-badge" style="background: #6610f2;">
           🗓️ Upcoming
         </span>
@@ -116,10 +116,10 @@ seo_description: Courses Md Rezwanul Haque has taught as a teaching assistant an
   <div class="timeline-item">
     <div class="timeline-card" style="--timeline-accent: {{ course.color }};">
       <div class="timeline-header">
-        <h4 class="timeline-course-title">
+        <h3 class="timeline-course-title">
           <span class="timeline-course-icon">{{ course.icon }}</span>
           <a href="{{ course.url | relative_url }}">{{ course.title }}</a>
-        </h4>
+        </h3>
         <span class="timeline-term-badge" style="background: {{ course.color }};">
           🗓️ {{ course.term }}
         </span>

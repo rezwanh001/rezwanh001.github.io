@@ -88,15 +88,15 @@ nav_order: 2
 </div>
 
 <div class="page-head"><h2>More articles</h2></div>
-<div class="wm-series">
+<div class="shelf shelf-3">
   {% for post in own_posts offset: 1 %}
-  <a class="wm-entry" href="{{ post.url | relative_url }}">
-    <span class="wm-text">
-      <span class="wm-entry-title">{{ post.title }}</span>
-      {% if post.description %}<span class="wm-entry-desc">{{ post.description }}</span>{% endif %}
-      <span class="wm-entry-meta">{{ post.date | date: "%b %-d, %Y" }}</span>
+  <a class="shelf-card" href="{{ post.url | relative_url }}">
+    <span class="shelf-cover">{% include post_cover.liquid slug=post.slug %}</span>
+    <span class="shelf-body">
+      <span class="shelf-date">{{ post.date | date: "%b %-d, %Y" }}</span>
+      <span class="shelf-title">{{ post.title }}</span>
+      {% if post.description %}<span class="shelf-desc">{{ post.description | truncatewords: 24 }}</span>{% endif %}
     </span>
-    <i class="fa-solid fa-arrow-right wm-arrow"></i>
   </a>
   {% endfor %}
 </div>

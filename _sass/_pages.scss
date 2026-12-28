@@ -414,7 +414,7 @@
       width: 46px;
       height: 4px;
       border-radius: 4px;
-      background: linear-gradient(120deg, var(--global-theme-color), #6c5ce7);
+      background: linear-gradient(120deg, var(--global-theme-fill), #6c5ce7);
     }
   }
 
@@ -461,7 +461,7 @@
     }
     &.is-on {
       border-color: transparent;
-      background: linear-gradient(120deg, var(--global-theme-color), #6c5ce7);
+      background: linear-gradient(120deg, var(--global-theme-fill), #6c5ce7);
       color: #fff;
     }
   }
@@ -811,7 +811,7 @@
     border-radius: 20px;
     object-fit: cover;
     object-position: 58% top;
-    background: linear-gradient(145deg, #d4a843, var(--global-theme-color) 55%, #6c5ce7);
+    background: linear-gradient(145deg, #d4a843, var(--global-theme-fill) 55%, #6c5ce7);
   }
 }
 
@@ -921,4 +921,227 @@ html[data-theme="dark"] {
   .timeline-arrow-link {
     color: color-mix(in srgb, var(--timeline-accent) 50%, #fff) !important;
   }
+}
+
+// ── Drawn article covers (_includes/post_cover.liquid) ──
+.cover {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.cover-night { background: linear-gradient(160deg, #1d1140, #5b1f8f 70%, #a8339c); }
+.cover-blue { background: linear-gradient(135deg, #14306e, #2a5fc4 60%, #5b7cf0); }
+.cover-plum { background: linear-gradient(135deg, #5a1a6b, #a3279f 60%, #d85aa8); }
+.cover-teal { background: linear-gradient(135deg, #073b40, #0b6a6e 60%, #1f9a8f); }
+.cover-coral { background: linear-gradient(135deg, #b23a48, #e06a4c 60%, #f0954f); }
+.cover-indigo { background: linear-gradient(135deg, #161a3f, #2f3380 65%, #4b4fb8); }
+.cover-path { background: linear-gradient(120deg, #3d2bb0, #8a35c9 60%, #d84aa8); }
+
+.shelf-3 {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+
+  .shelf-cover {
+    height: 138px;
+  }
+  .shelf-body {
+    gap: 0.35rem;
+    padding: 1rem 1.1rem 1.15rem;
+  }
+  .shelf-title {
+    font-size: 1.02rem;
+    line-height: 1.35;
+  }
+  .shelf-desc {
+    color: var(--global-text-color-light);
+    font-size: 0.86rem;
+    line-height: 1.55;
+  }
+}
+.shelf-date {
+  color: var(--global-text-color-light);
+  font-size: 0.78rem;
+}
+.shelf-card:hover .shelf-cover > .cover {
+  transform: scale(1.05);
+}
+
+// World Models series: cover on the left, part number in its corner
+.wm-cover {
+  position: relative;
+  flex: none;
+  width: 168px;
+  height: 96px;
+  overflow: hidden;
+  border-radius: 12px;
+
+  b {
+    position: absolute;
+    bottom: 7px;
+    left: 7px;
+    min-width: 25px;
+    padding: 0.1rem 0.4rem;
+    border-radius: 8px;
+    background: rgba(0, 0, 0, 0.55);
+    color: #fff;
+    font-size: 0.8rem;
+    text-align: center;
+  }
+}
+
+// Homepage: small cover beside each article
+.post-cover {
+  flex: none;
+  width: 92px;
+  height: 56px;
+  overflow: hidden;
+  border-radius: 9px;
+}
+.post-when {
+  display: block;
+  color: var(--global-text-color-light);
+  font-size: 0.78rem;
+}
+
+// ── Page not found ──
+.lost {
+  width: 100%;
+  height: auto;
+}
+.lost-cone { fill: var(--global-theme-color); opacity: 0.13; }
+.lost-view { fill: var(--global-card-bg-color); stroke: var(--global-theme-color); stroke-width: 2.5; stroke-dasharray: 7 7; }
+.lost-code { fill: var(--global-theme-color); font-size: 58px; font-weight: 800; letter-spacing: -2px; }
+.lost-head { fill: var(--global-theme-fill); }
+.lost-tip { fill: #d4a843; }
+.lost-line { fill: none; stroke: var(--global-theme-fill); stroke-width: 6; stroke-linecap: round; }
+.lost-eyes { fill: #fff; animation: lost-look 5s ease-in-out infinite; }
+@keyframes lost-look {
+  0%, 55%, 100% { transform: translateX(0); }
+  15%, 40% { transform: translateX(9px); }
+  70%, 85% { transform: translateX(-9px); }
+}
+
+// ── Publications: a figure large enough to read, and the text beside it ──
+.publications ol.bibliography li > .pub-row {
+  display: grid;
+  grid-template-columns: 212px minmax(0, 1fr);
+  gap: 1.5rem;
+  margin: 0;
+
+  > div {
+    max-width: none;
+    padding: 0;
+  }
+  .abbr {
+    margin: 0;
+
+    figure {
+      margin: 0;
+    }
+    .preview {
+      width: 100%;
+      height: 142px;
+      padding: 7px;
+      background: #fff;
+      object-fit: contain;
+    }
+  }
+  .links a.btn {
+    margin: 0;
+  }
+}
+
+// ── Articles: comfortable reading size, and tables with lines ──
+.post-content {
+  font-size: 1.03rem;
+  line-height: 1.75;
+
+  table.table-hover {
+    margin: 1.2rem 0 1.6rem;
+    border: 1px solid var(--global-divider-color);
+    border-radius: 12px;
+    border-spacing: 0;
+    border-collapse: separate;
+    font-size: 0.94rem;
+    overflow: hidden;
+
+    th {
+      background: rgba(var(--global-theme-color-rgb), 0.08);
+      font-weight: 700;
+    }
+    th,
+    td {
+      padding: 0.7rem 0.95rem;
+      border: 0;
+      line-height: 1.55;
+      vertical-align: top;
+    }
+    tbody tr > td {
+      border-top: 1px solid var(--global-divider-color);
+    }
+  }
+}
+
+@media (max-width: 899.98px) {
+  .shelf-3 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 599.98px) {
+  .shelf-3 {
+    grid-template-columns: 1fr;
+  }
+  .wm-entry:has(.wm-cover) {
+    flex-wrap: wrap;
+    gap: 0.8rem;
+
+    .wm-text {
+      flex: 1 1 0;
+    }
+  }
+  .wm-cover {
+    width: 100%;
+    height: 118px;
+  }
+  .publications ol.bibliography li > .pub-row {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.9rem;
+
+    .abbr .preview {
+      height: 172px;
+    }
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .lost-eyes {
+    animation: none;
+  }
+  .timeline-item,
+  .cv .card {
+    animation: none !important;
+    opacity: 1 !important;
+  }
+}
+html[data-theme="dark"] .edgeLabel {
+  color: #fff !important; // labels on arrows in the articles' diagrams
+}
+
+// ── Normal weight instead of thin text ──
+body,
+.table td,
+.cv h6:not(.title),
+.cv p.location,
+.cv .font-weight-light {
+  font-weight: 400 !important;
+}
+
+// ── A soft fade between pages, in browsers that can do it ──
+@media (prefers-reduced-motion: no-preference) {
+  @view-transition {
+    navigation: auto;
+  }
+}
+
+html[data-theme="dark"] .publications ol.bibliography li {
+  .pub-impact-badge { color: #fbc65a; }
+  .links a.award.btn { color: #ff9a94; border-color: #ff9a94; i { color: #ff9a94; } }
 }

@@ -48,7 +48,13 @@ nav: false
               {% assign ext = f.extname | downcase %}
               {% if ext == '.mp4' or ext == '.webm' %}
                 <button type="button" class="exp-thumb is-video" data-type="video" data-src="{{ f.path | relative_url }}" onclick="openExp(this)" aria-label="Play {{ loc_name }} video">
-                  <video class="exp-media" muted preload="metadata" playsinline tabindex="-1"><source src="{{ f.path | relative_url }}#t=0.1" type="video/mp4"></video>
+                  {% assign poster = '/assets/img/exploring-posters/' | append: f.basename | append: '.webp' %}
+                  {% assign has_poster = site.static_files | where: 'path', poster | first %}
+                  {% if has_poster %}
+                    <img class="exp-media" src="{{ poster | relative_url }}" loading="lazy" alt="">
+                  {% else %}
+                    <video class="exp-media" muted preload="metadata" playsinline tabindex="-1"><source src="{{ f.path | relative_url }}#t=0.1" type="video/mp4"></video>
+                  {% endif %}
                   <span class="exp-play" aria-hidden="true"><i class="fa-solid fa-play"></i></span>
                 </button>
               {% elsif ext == '.jpg' or ext == '.jpeg' or ext == '.png' or ext == '.webp' %}

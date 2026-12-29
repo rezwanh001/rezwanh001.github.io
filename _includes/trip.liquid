@@ -4,7 +4,7 @@
 {% assign trip_files = site.static_files | where_exp: "f", "f.path contains trip_dir" %}
 {% assign trip_vids = trip_files | where: "extname", ".mp4" | size %}
 {% assign trip_imgs = trip_files.size | minus: trip_vids %}
-<details class="exp-fold trip" id="{{ trip.id }}" open>
+<details class="exp-fold trip" id="{{ trip.id }}">
   <summary class="exp-fold-summary">
     <span class="exp-fold-title"><i class="fa-solid fa-route" aria-hidden="true"></i> {{ trip.name }} <span class="exp-loc-region">{{ trip.region }}</span></span>
     <span class="exp-fold-meta">

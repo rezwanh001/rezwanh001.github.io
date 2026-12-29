@@ -1,8 +1,74 @@
-# Trips on the Exploring page, newest first. Each photo or clip is a file in
+# Trips on the Exploring page. The page sorts them by "latest" (the last day of the trip), newest first.
+# "cover" is the picture on the card in the list of trips. Each photo or clip is a file in
 # assets/img/exploring/<folder>/ (.mp4 = clip). w and h are its size in pixels, "at" is the local time.
+# A place visited many times is one entry: put the newest visit first in "days", give each one a "badge"
+# (like "29 Aug") and move "latest" and "dates" on. Without a badge the days are numbered.
 # After adding files run: python3 scripts/make_thumbs.py
+- id: burlington-2026
+  folder: burlington
+  latest: "2026-12-12"
+  cover: bu26-tree-and-lights.jpg
+  name: Burlington waterfront
+  dates: 12 December 2026
+  region: Lake Ontario · Canada
+  tag: "Golden hour, a pink sky, and then the lights come on."
+  intro: "A short trip from home in Waterloo on a December afternoon. We reached the lake about half an hour before sunset, watched the sky turn pink behind the pier, and stayed until the park was glowing for the Lakeside Festival of Lights."
+  states: [Spencer Smith Park, Brant Street Pier, Festival of Lights]
+  map: trips/burlington-2026.svg
+  days:
+    - date: Saturday, 12 December
+      badge: 12 Dec
+      title: "An evening by the lake"
+      states: "Ontario"
+      stops:
+        - place: "Down to the lake"
+          area: "Spencer Smith Park"
+          time: "4:05 – 4:06 pm"
+          media:
+            - { file: bu26-path-to-the-lake.jpg, at: "4:05 pm", w: 2000, h: 1947, text: "Long shadows on the path to the water" }
+            - { file: bu26-promenade.jpg, at: "4:05 pm", w: 1923, h: 2000, text: "The promenade, leading out to the pier" }
+            - { file: bu26-evening-sky.jpg, at: "4:06 pm", w: 1852, h: 1940, text: "Lake Ontario, about half an hour before sunset" }
+            - { file: bu26-lakefront-pan.mp4, at: "4:06 pm", w: 640, h: 1138, text: "From the far shore round to the pier" }
+        - place: "Gulls on the shore"
+          area: "Spencer Smith Park"
+          time: "4:07 – 4:08 pm"
+          media:
+            - { file: bu26-gull-and-skyway.jpg, at: "4:07 pm", w: 1481, h: 2000, text: "A gull on guard, with the Burlington Skyway behind" }
+            - { file: bu26-gull.jpg, at: "4:08 pm", w: 1500, h: 2000, text: "Posing in the last sun" }
+            - { file: bu26-pier-and-chain-pan.mp4, at: "4:08 pm", w: 640, h: 1138, text: "Green water, old chains and the pier" }
+        - place: "Naval memorial"
+          area: "Spencer Smith Park"
+          time: "4:09 pm"
+          media:
+            - { file: bu26-naval-memorial.jpg, at: "4:09 pm", w: 1200, h: 2000, text: "A bronze sailor salutes his lost shipmates" }
+        - place: "Just before sunset"
+          area: "Spencer Smith Park"
+          time: "4:19 pm"
+          media:
+            - { file: bu26-birds-at-sunset.jpg, at: "4:19 pm", w: 2000, h: 1814, text: "The sun low behind the trees, gulls overhead" }
+            - { file: bu26-gulls-over-the-park.mp4, at: "4:19 pm", w: 640, h: 1024, text: "Gulls crossing a plane’s trail" }
+        - place: "The pier in pink"
+          area: "Brant Street Pier"
+          time: "4:48 pm"
+          media:
+            - { file: bu26-pier-and-flag.jpg, at: "4:48 pm", w: 2000, h: 1928, text: "Pink above, blue below" }
+            - { file: bu26-pink-pier.jpg, at: "4:48 pm", w: 1525, h: 2000, text: "The beacon on the pier, lit for the evening" }
+            - { file: bu26-bird-column.jpg, at: "4:48 pm", w: 1631, h: 2000, text: "Birds rising from a steel column, with the first lights behind" }
+        - place: "Festival of Lights"
+          area: "Spencer Smith Park"
+          time: "4:50 pm"
+          media:
+            - { file: bu26-lights-by-the-lake.mp4, at: "4:50 pm", w: 640, h: 842, text: "The park starts to glow" }
+            - { file: bu26-tree-and-lights.jpg, at: "4:50 pm", w: 1910, h: 1880, text: "The big tree beside the lake" }
+        - place: "One more stop"
+          area: "IKEA Burlington"
+          time: "5:33 pm"
+          media:
+            - { file: bu26-ikea-rooms.mp4, at: "5:33 pm", w: 640, h: 1138, text: "A warm living room, a kitchen and a table, all in one shop" }
 - id: carling-2026
   folder: carling
+  latest: "2026-10-12"
+  cover: ca26-morning-road.jpg
   name: Carling cottage trip
   dates: 10 – 12 October 2026
   region: Georgian Bay · Canada
@@ -135,8 +201,111 @@
           media:
             - { file: ca26-sunset-under-the-bridge.jpg, at: "6:24 pm", w: 1744, h: 2000, text: "The sun slipping under a bridge" }
             - { file: ca26-last-light.jpg, at: "6:25 pm", w: 1500, h: 2000, text: "Last light, almost home" }
+- id: niagara-falls
+  folder: niagara
+  latest: "2026-08-29"
+  cover: nf26-rainbow-and-horseshoe.jpg
+  name: Niagara Falls
+  dates: 13 June and 29 August 2026
+  region: Ontario · Canada
+  tag: "The same waterfall, never the same twice."
+  intro: "The falls are close enough to home in Waterloo that we keep going back, so this page grows with every visit. So far: an August night of coloured light and fireworks, and a clear June afternoon with a rainbow in the spray."
+  states: [Horseshoe Falls, American Falls, Table Rock]
+  map: trips/niagara-falls.svg
+  days:
+    - date: Saturday, 29 August
+      badge: 29 Aug
+      title: "The falls after dark"
+      states: "Ontario"
+      stops:
+        - place: "The colours begin"
+          area: "Niagara Parkway"
+          time: "9:37 – 9:40 pm"
+          media:
+            - { file: nf26-colours-change.mp4, at: "9:37 pm", w: 640, h: 910, text: "Blue, violet, red, and round to the American Falls" }
+            - { file: nf26-gold-falls.jpg, at: "9:40 pm", w: 1667, h: 2000, text: "The Horseshoe Falls in gold, a night boat below" }
+            - { file: nf26-american-falls-blue-green.jpg, at: "9:40 pm", w: 1705, h: 2000, text: "The American Falls under a cloudy moon" }
+        - place: "Everything turns blue"
+          area: "Niagara Parkway"
+          time: "9:42 pm"
+          media:
+            - { file: nf26-blue-falls.jpg, at: "9:42 pm", w: 1765, h: 2000, text: "The Horseshoe Falls in blue and turquoise" }
+            - { file: nf26-night-boat.mp4, at: "9:42 pm", w: 640, h: 910, text: "A boat heading into the mist" }
+        - place: "Gold, then a rainbow"
+          area: "Queen Victoria Park"
+          time: "9:51 – 9:52 pm"
+          media:
+            - { file: nf26-gold-falls-close.jpg, at: "9:51 pm", w: 1765, h: 2000, text: "The spray lit up like smoke" }
+            - { file: nf26-rainbow-colours.mp4, at: "9:52 pm", w: 640, h: 970, text: "A rainbow on both waterfalls" }
+            - { file: nf26-rainbow-falls.jpg, at: "9:52 pm", w: 1080, h: 1574, text: "Every colour at once" }
+        - place: "Fireworks"
+          area: "Queen Victoria Park"
+          time: "10:04 pm"
+          media:
+            - { file: nf26-fireworks-over-the-gorge.mp4, at: "10:04 pm", w: 640, h: 956, text: "Gold sparks over the gorge" }
+            - { file: nf26-fireworks.jpg, at: "10:04 pm", w: 1080, h: 1555, text: "Just after ten o’clock" }
+        - place: "At the brink"
+          area: "Table Rock"
+          time: "10:17 pm"
+          media:
+            - { file: nf26-night-at-the-brink.mp4, at: "10:17 pm", w: 640, h: 818, text: "The river going over the edge in the dark" }
+    - date: Saturday, 13 June
+      badge: 13 Jun
+      title: "A rainbow in the spray"
+      states: "Ontario"
+      stops:
+        - place: "The first look"
+          area: "Niagara Parkway"
+          time: "3:09 pm"
+          media:
+            - { file: nf26-american-falls-first-look.jpg, at: "3:09 pm", w: 2000, h: 1500, text: "The American Falls through the trees" }
+            - { file: nf26-american-falls-and-boat.jpg, at: "3:09 pm", w: 1705, h: 2000, text: "A boat passing the rocks at the foot of the falls" }
+        - place: "Along the gorge"
+          area: "Queen Victoria Park"
+          time: "3:14 – 3:15 pm"
+          media:
+            - { file: nf26-horseshoe-upright.jpg, at: "3:14 pm", w: 1667, h: 2000, text: "The Horseshoe Falls at the end of the gorge" }
+            - { file: nf26-both-falls-pan.mp4, at: "3:15 pm", w: 640, h: 360, text: "Both waterfalls in one turn" }
+        - place: "The red boat"
+          area: "Queen Victoria Park"
+          time: "3:19 pm"
+          media:
+            - { file: nf26-red-boat-closer.jpg, at: "3:19 pm", w: 2000, h: 1500, text: "A red boat on its way into the mist" }
+            - { file: nf26-horseshoe-to-american-pan.mp4, at: "3:19 pm", w: 640, h: 360, text: "Following the boat across the river" }
+        - place: "The rainbow"
+          area: "Queen Victoria Park"
+          time: "3:24 – 3:25 pm"
+          media:
+            - { file: nf26-rainbow-over-the-river.jpg, at: "3:24 pm", w: 2000, h: 1500, text: "A full arch, lying on the water" }
+            - { file: nf26-rainbow-and-horseshoe.jpg, at: "3:25 pm", w: 2000, h: 1500, text: "Rainbow on one side, falls on the other" }
+        - place: "Into the mist"
+          area: "Queen Victoria Park"
+          time: "3:25 pm"
+          media:
+            - { file: nf26-boat-under-the-falls.jpg, at: "3:25 pm", w: 2000, h: 1500, text: "How small a boat looks down there" }
+            - { file: nf26-rainbow-pan.mp4, at: "3:25 pm", w: 640, h: 360, text: "From the white water to the rainbow" }
+        - place: "Facing the Horseshoe"
+          area: "Queen Victoria Park"
+          time: "3:25 – 3:36 pm"
+          media:
+            - { file: nf26-boat-in-the-white-water.jpg, at: "3:25 pm", w: 1765, h: 2000, text: "Almost inside the cloud" }
+            - { file: nf26-boat-and-rainbow-pan.mp4, at: "3:30 pm", w: 640, h: 360, text: "One boat, one rainbow, two waterfalls" }
+            - { file: nf26-curve-of-the-horseshoe.jpg, at: "3:36 pm", w: 1875, h: 2000, text: "The whole curve of the Horseshoe" }
+        - place: "Fallsview"
+          area: "Queen Victoria Park"
+          time: "3:42 pm"
+          media:
+            - { file: nf26-fallsview-skyline.jpg, at: "3:42 pm", w: 2000, h: 1333, text: "The towers on the hill above the park" }
+        - place: "At the brink"
+          area: "Table Rock"
+          time: "3:44 pm"
+          media:
+            - { file: nf26-at-the-edge.jpg, at: "3:44 pm", w: 2000, h: 1500, text: "Wildflowers at the edge of the falls" }
+            - { file: nf26-brink-of-the-horseshoe.mp4, at: "3:44 pm", w: 640, h: 360, text: "Where the river simply ends" }
 - id: newyork-2026
   folder: newyork
+  latest: "2026-08-03"
+  cover: ny26-lower-manhattan.jpg
   name: New York road trip
   dates: 30 July – 3 August 2026
   region: Five states · USA
@@ -369,6 +538,8 @@
             - { file: ny26-niagara-river-peace-bridge.jpg, at: "6:56 pm", w: 2000, h: 1395, text: "The Niagara River on the way back to Canada" }
 - id: quebec-2026
   folder: quebec
+  latest: "2026-06-06"
+  cover: qc26-seminary-at-sunset.jpg
   name: Québec road trip
   dates: 1 – 6 June 2026
   region: Québec · Canada

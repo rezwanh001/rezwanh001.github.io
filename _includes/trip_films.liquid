@@ -2,7 +2,7 @@
 {% assign films = include.trip.films %}
 {% assign one = films.list | first %}
 {% assign list_q = '&list=' | append: films.playlist %}
-<section class="film" id="{{ include.trip.id }}-films" aria-labelledby="{{ include.trip.id }}-films-title" data-films>
+<section class="film" id="{{ include.trip.id }}-films" aria-label="Films: {{ include.trip.name | escape }}" data-films>
   <img class="film-glow" src="https://i.ytimg.com/vi_webp/{{ one.id }}/mqdefault.webp" alt="" loading="lazy" decoding="async">
   <div class="film-head">
     <h2 class="film-title" id="{{ include.trip.id }}-films-title"><i class="fa-solid fa-clapperboard" aria-hidden="true"></i> {{ films.title }}</h2>

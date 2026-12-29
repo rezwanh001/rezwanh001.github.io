@@ -1,0 +1,14 @@
+<svg class="trip-map" viewBox="0 0 810 640" role="img" aria-label="Map of the route: Waterloo past Hamilton and St. Catharines to Niagara Falls">
+  <path class="tm-state" fill-rule="evenodd" d="M-150.6 -192.9L853.5 -192.9L853.5 36.7L702.9 55.1L636 82.7L585.7 121.7L548.9 149.2L525.5 158.4L495.4 160.7L471.9 183.7L451.9 206.7L430.1 248L410 277.8L388.3 301.7L385.9 312.3L395 329.7L418.4 342.1L465.2 355.9L518.8 364.2L562.3 355L595.8 342.1L626.6 329.7L633.9 358.2L634.3 385.7L629.3 394.9L630.6 406.4L624.9 414.2L636 421.6L652.7 434L657.7 450L672.8 477.6L681.1 496L652.7 510.7L612.5 507.4L569 508.8L502.1 519.8L451.9 521.2L368.2 530.4L297.9 544.2L251 553.4L207.5 587.8L167.4 629.1L66.9 633.7L-150.6 610.8ZM383.9 311.4L374.9 304.5L362.2 310L356.1 319.2L364.2 325.1L378.2 327L386.6 320.1Z"/>
+  <path class="tm-state" d="M629.9 329.7L669.4 325.1L753.1 296.2L853.5 280.1L1020.9 280.1L1020.9 817.4L451.9 785.3L535.5 688.8L612.5 610.8L686.2 555.7L699.5 518.9L687.8 496L684.5 473L666.1 450L652.7 424.8L634.3 414.2L633.3 406.4L632.6 394.9L638.3 385.7L637.6 358.2Z"/>
+  <text class="tm-abbr" x="602.5" y="229.6">LAKE ONTARIO</text>
+  <text class="tm-abbr" x="401.7" y="597.0">LAKE ERIE</text>
+  <text class="tm-abbr" x="251.0" y="82.7">ONTARIO</text>
+  <text class="tm-abbr" x="736.4" y="390.3">NEW YORK</text>
+  <path class="tm-route" d="M143.9 237L160.7 250.3L184.1 264.1L217.6 259.5L251 243.4L274.5 241.1L301.2 264.1L328 291.6L344.8 306.8L364.8 305.4L381.6 302.2L385.9 314.6L396.6 335.2L421.7 346.7L468.6 362.8L518.8 372L569 369.7L592.4 378.9L609.2 399.5L625.2 411.5"/>
+  <circle class="tm-dot" cx="143.9" cy="237.0" r="5.5"/><text class="tm-label" x="129.9" y="227.0" text-anchor="end">Waterloo</text>
+  <circle class="tm-dot" cx="361.5" cy="332.9" r="5.5"/><text class="tm-label" x="349.5" y="348.9" text-anchor="end">Hamilton</text>
+  <circle class="tm-dot" cx="523.8" cy="153.8" r="5.5"/><text class="tm-label" x="511.8" y="145.8" text-anchor="end">Toronto</text>
+  <circle class="tm-dot" cx="570.7" cy="371.1" r="5.5"/><text class="tm-label" x="566.7" y="399.1" text-anchor="end">St. Catharines</text>
+  <circle class="tm-dot" cx="625.2" cy="411.5" r="8"/><text class="tm-label is-big" x="611.2" y="439.5" text-anchor="end">Niagara Falls</text>
+</svg>

@@ -1,0 +1,12 @@
+<svg class="trip-map" viewBox="0 0 810 640" role="img" aria-label="Map of the route: Waterloo to Burlington on Lake Ontario">
+  <path class="tm-state" fill-rule="evenodd" d="M-250.7 -377.1L1195.7 -377.1L1195.7 -46.3L978.8 -19.8L882.3 19.8L810 76.1L757 115.8L723.2 129L679.8 132.3L646.1 165.4L617.1 198.4L585.8 258L556.9 301L525.5 335.4L522.2 350.6L535.2 375.7L568.9 393.6L636.4 413.4L713.6 425.3L776.2 412.1L824.5 393.6L868.8 375.7L879.4 416.7L879.9 456.4L872.7 469.7L874.6 486.2L866.4 497.4L882.3 508L906.4 525.9L913.7 549L935.4 588.7L947.4 615.2L906.4 636.4L848.6 631.7L785.9 633.7L689.5 649.6L617.1 651.6L496.6 664.8L395.4 684.7L327.9 697.9L265.2 747.5L207.3 807L62.7 813.6L-250.7 780.6ZM519.3 349.3L506.2 339.3L487.9 347.3L479.2 360.5L490.8 369.1L511.1 371.8L523.1 361.8Z"/>
+  <path class="tm-state" d="M873.6 375.7L930.5 369.1L1051.1 327.4L1195.7 304.3L1436.8 304.3L1436.8 1078.2L617.1 1031.9L737.7 893L848.6 780.6L954.6 701.2L973.9 648.3L957.1 615.2L952.2 582.1L925.7 549L906.4 512.7L879.9 497.4L878.5 486.2L877.5 469.7L885.7 456.4L884.7 416.7Z"/>
+  <text class="tm-abbr" x="689.5" y="284.4">LAKE ONTARIO</text>
+  <text class="tm-abbr" x="544.8" y="714.4">LAKE ERIE</text>
+  <text class="tm-abbr" x="303.7" y="99.2">ONTARIO</text>
+  <path class="tm-route" d="M173.6 242.1L197.7 261.3L231.4 281.1L279.6 274.5L327.9 251.4L361.6 248.1L400.2 281.1L438.7 320.8L462.9 342.7L479.7 347.3L501.4 336L522.2 332.7"/>
+  <circle class="tm-dot" cx="173.6" cy="242.1" r="5.5"/><text class="tm-label" x="159.6" y="232.1" text-anchor="end">Waterloo</text>
+  <circle class="tm-dot" cx="487.0" cy="380.4" r="5.5"/><text class="tm-label" x="475.0" y="394.4" text-anchor="end">Hamilton</text>
+  <circle class="tm-dot" cx="720.8" cy="122.4" r="5.5"/><text class="tm-label" x="708.8" y="114.4" text-anchor="end">Toronto</text>
+  <circle class="tm-dot" cx="522.2" cy="332.7" r="8"/><text class="tm-label is-big" x="538.2" y="340.7" text-anchor="start">Burlington</text>
+</svg>

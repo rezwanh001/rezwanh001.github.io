@@ -22,8 +22,8 @@
         <p class="exp-loc-intro">{{ trip.intro }}</p>
         {% if trip.films %}{% assign one = trip.films.list | first %}<a class="film-start" href="https://www.youtube.com/watch?v={{ one.id }}&list={{ trip.films.playlist }}" target="_blank" rel="noopener" data-film="0"><i class="fa-solid fa-play" aria-hidden="true"></i> Watch the trip <span>{{ trip.films.summary }}</span></a>{% endif %}
         <ul class="trip-states">{% for s in trip.states %}<li>{{ s }}</li>{% endfor %}</ul>
-        <nav class="trip-nav" aria-label="Days of the trip">
-          {% for day in trip.days %}<a href="#{{ trip.id }}-day-{{ forloop.index }}"><b>Day {{ forloop.index }}</b> {{ day.title }}</a>{% endfor %}
+        <nav class="trip-nav" aria-label="Parts of {{ trip.name | escape }}">
+          {% for day in trip.days %}<a href="#{{ trip.id }}-day-{{ forloop.index }}"><b>{% if day.badge %}{{ day.badge }}{% else %}Day {{ forloop.index }}{% endif %}</b> {{ day.title }}</a>{% endfor %}
         </nav>
       </div>
       {% if trip.map %}<div class="trip-map-box">{% include {{ trip.map }} %}</div>{% endif %}
@@ -32,7 +32,7 @@
     {% for day in trip.days %}
     <section class="trip-day" id="{{ trip.id }}-day-{{ forloop.index }}">
       <div class="trip-day-head">
-        <span class="trip-day-num" aria-hidden="true">{{ forloop.index }}</span>
+        {% if day.badge %}{% assign badge = day.badge | split: " " %}<span class="trip-day-num is-date" aria-hidden="true"><b>{{ badge[0] }}</b>{{ badge[1] }}</span>{% else %}<span class="trip-day-num" aria-hidden="true">{{ forloop.index }}</span>{% endif %}
         <div><h2 class="trip-day-title">{{ day.title }}</h2><p class="trip-day-date">{{ day.date }} <span>{{ day.states }}</span></p></div>
         {% if day.films %}
         <div class="film-days">
@@ -71,5 +71,6 @@
       </div>
     </section>
     {% endfor %}
+    <p class="trip-back"><a href="#trips"><i class="fa-solid fa-arrow-up" aria-hidden="true"></i> All trips</a></p>
   </div>
 </details>

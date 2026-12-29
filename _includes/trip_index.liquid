@@ -1,0 +1,46 @@
+{% comment %} Contents of the Exploring page: one picture card per trip, newest first. include.trips = trips already in order. Styles: blog_styles.liquid {% endcomment %}
+<nav class="trip-index" id="trips" aria-labelledby="trips-title">
+  <div class="trip-index-head">
+    <h2 id="trips-title">All trips</h2>
+    <p>Newest first. Choose one to go straight to it.</p>
+  </div>
+  <ol>
+    {% for trip in include.trips %}
+    {% assign trip_dir = '/assets/img/exploring/' | append: trip.folder | append: '/' %}
+    {% assign trip_files = site.static_files | where_exp: "f", "f.path contains trip_dir" %}
+    {% assign trip_vids = trip_files | where: "extname", ".mp4" | size %}
+    <li>
+      <a href="#{{ trip.id }}">
+        <img src="{{ trip_dir | append: trip.cover | thumb | relative_url }}" alt="" decoding="async">
+        {% if forloop.first %}<span class="trip-new">Latest</span>{% endif %}
+        <span class="trip-card">
+          <b>{{ trip.name }}</b>
+          <span>{{ trip.dates }}</span>
+          <span class="trip-card-meta">
+            <span><i class="fa-solid fa-image" aria-hidden="true"></i> {{ trip_files.size | minus: trip_vids }}<span class="sr-only"> photos</span></span>
+            <span><i class="fa-solid fa-video" aria-hidden="true"></i> {{ trip_vids }}<span class="sr-only"> videos</span></span>
+            {% if trip.films %}<span><i class="fa-solid fa-clapperboard" aria-hidden="true"></i> {{ trip.films.list.size }}<span class="sr-only"> films</span></span>{% endif %}
+          </span>
+        </span>
+      </a>
+    </li>
+    {% endfor %}
+  </ol>
+</nav>
+<script>
+  // A link to a trip that is folded away opens it first
+  (function () {
+    function unfold() {
+      var el = location.hash.length > 1 && document.getElementById(decodeURIComponent(location.hash.slice(1)));
+      var fold = el && el.closest('details');
+      if (fold && !fold.open) { fold.open = true; el.scrollIntoView(); }
+    }
+    window.addEventListener('hashchange', unfold);
+    document.addEventListener('DOMContentLoaded', unfold);
+    document.getElementById('trips').addEventListener('click', function (e) {
+      var a = e.target.closest('a[href^="#"]');
+      var fold = a && document.getElementById(a.getAttribute('href').slice(1));
+      if (fold) fold.open = true;
+    });
+  })();
+</script>

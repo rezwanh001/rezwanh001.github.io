@@ -241,6 +241,31 @@
 }
 .is-video::after { content: ""; position: absolute; inset: 0; background: linear-gradient(transparent 55%, rgba(0, 0, 0, 0.35)); pointer-events: none; }
 .exp-thumb:hover .exp-play i { background: var(--global-theme-fill); transform: scale(1.08); }
+/* Contents: a picture card per trip (_includes/trip_index.liquid); the newest is the big one */
+.trip-index { margin: 0 0 2rem; scroll-margin-top: 80px; }
+.trip-index-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.1rem 0.9rem; margin-bottom: 0.9rem; }
+.trip-index-head h2 { margin: 0; font-size: 1.5rem; font-weight: 700; }
+.trip-index-head p { margin: 0; font-size: 0.93rem; }
+.trip-index ol { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-auto-rows: 150px; gap: 0.75rem; }
+.trip-index li { margin: 0; }
+.trip-index li:first-child { grid-column: span 2; grid-row: span 2; }
+.trip-index a { position: relative; display: block; height: 100%; border-radius: 14px; overflow: hidden; background: #15171f; color: #fff; text-decoration: none; box-shadow: 0 3px 14px rgba(0, 0, 0, 0.16); transition: transform 0.25s ease, box-shadow 0.25s ease; }
+.trip-index img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform 0.6s ease; }
+.trip-index a:hover, .trip-index a:focus-visible { transform: translateY(-3px); box-shadow: 0 12px 30px rgba(0, 0, 0, 0.28); }
+.trip-index a:hover img { transform: scale(1.05); }
+.trip-index a:focus-visible { outline: 3px solid var(--global-theme-color); outline-offset: 3px; }
+.trip-card { position: absolute; inset: auto 0 0 0; padding: 2.6rem 0.9rem 0.75rem; font-size: 0.8rem; line-height: 1.4; background: linear-gradient(transparent, rgba(0, 0, 0, 0.62) 45%, rgba(0, 0, 0, 0.86)); }
+.trip-card, .trip-card b, .trip-card span { color: #fff; }
+.trip-card > b, .trip-card > span { display: block; }
+.trip-card b { font-size: 1rem; font-weight: 700; line-height: 1.25; }
+.trip-card .trip-card-meta { display: flex; gap: 0.8rem; margin-top: 0.15rem; font-size: 0.76rem; }
+.trip-index li:first-child .trip-card { padding: 4rem 1.3rem 1.15rem; font-size: 0.95rem; }
+.trip-index li:first-child .trip-card b { font-size: 1.6rem; }
+.trip-index li:first-child .trip-card-meta { font-size: 0.86rem; }
+.trip-index .trip-new { position: absolute; top: 0.9rem; left: 0.9rem; padding: 0.15rem 0.7rem; border-radius: 999px; background: #ffcb52; color: #15171f; font-size: 0.76rem; font-weight: 700; }
+@media (min-width: 768px) { .trip-index ol { grid-template-columns: repeat(4, minmax(0, 1fr)); grid-auto-rows: 172px; } }
+@media (max-width: 575px) { .trip-index ol { gap: 0.6rem; } .trip-card { padding-inline: 0.7rem; } .trip-card b { font-size: 0.93rem; } }
+@media (prefers-reduced-motion: reduce) { .trip-index a, .trip-index img { transition: none; } .trip-index a:hover, .trip-index a:hover img { transform: none; } }
 /* Trip: day by day, by place and time (_includes/trip.liquid) */
 .trip-top { display: grid; gap: 1.5rem; margin-bottom: 0.5rem; }
 @media (min-width: 992px) { .trip-top { grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); align-items: center; } }
@@ -264,6 +289,11 @@
 .trip-day { scroll-margin-top: 80px; padding-top: 2.2rem; }
 .trip-day-head { display: flex; align-items: center; gap: 0.9rem; margin-bottom: 1.1rem; }
 .trip-day-num { flex: none; width: 46px; height: 46px; border-radius: 50%; display: grid; place-items: center; background: var(--global-theme-fill); color: #fff; font-weight: 700; font-size: 1.2rem; }
+.trip-day-num.is-date { width: 58px; height: 58px; border-radius: 16px; align-content: center; font-size: 0.78rem; font-weight: 600; line-height: 1.15; }
+.trip-day-num.is-date b { font-size: 1.35rem; line-height: 1; color: #fff; }
+.trip-back { margin: 2rem 0 0; font-size: 0.92rem; }
+.trip-back a { color: var(--global-theme-color); font-weight: 600; text-decoration: none; }
+.trip-back a:hover { text-decoration: underline; }
 .trip-day-title { font-size: 1.35rem; font-weight: 700; margin: 0; line-height: 1.25; }
 .trip-day-date { margin: 0.1rem 0 0; font-size: 0.9rem; }
 .trip-day-date span::before, .trip-when span::before { content: "· "; }

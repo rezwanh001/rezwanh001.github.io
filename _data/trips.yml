@@ -3,6 +3,7 @@
 # assets/img/exploring/<folder>/ (.mp4 = clip). w and h are its size in pixels, "at" is the local time.
 # A place visited many times is one entry: put the newest visit first in "days", give each one a "badge"
 # (like "29 Aug") and move "latest" and "dates" on. Without a badge the days are numbered.
+# Leave "at" out of a picture without a known time.
 # After adding files run: python3 scripts/make_thumbs.py
 - id: burlington-2026
   folder: burlington
@@ -858,3 +859,148 @@
           media:
             - { file: qc26-highway-401-mist.mp4, at: "8:48 am", w: 640, h: 360, text: "Driving into the mist" }
             - { file: qc26-highway-401-fog.jpg, at: "8:51 am", w: 2000, h: 1500, text: "Low cloud over the trees" }
+- id: ottawa-2025
+  folder: ottawa
+  latest: "2025-05-22"
+  cover: ot25-east-block.jpg
+  name: Ottawa and Mont-Tremblant
+  dates: 20 – 22 May 2025
+  region: Ontario and Québec · Canada
+  tag: "A conference, a capital at blue hour, and a boar at the car window."
+  intro: "Three days from home in Waterloo: the 401 to Ottawa, a day at Photonics North that ended on Parliament Hill, then Parc Omega and the painted village of Mont-Tremblant in the rain. The pictures no longer carry their times, so the few shown here were read from the clock towers in them."
+  states: [Ottawa, Montebello, Mont-Tremblant]
+  map: trips/ottawa-2025.svg
+  days:
+    - date: Tuesday, 20 May
+      title: "East on the 401"
+      states: "Ontario"
+      stops:
+        - place: "Highway 401"
+          area: "From Waterloo towards Ottawa"
+          time: "Afternoon to dusk"
+          media:
+            - { file: ot25-road-east.jpg, w: 1080, h: 1421, text: "A long straight road under a big sky" }
+            - { file: ot25-belleville-sky.jpg, w: 1080, h: 1306, text: "Clouds moving in near Belleville" }
+            - { file: ot25-water-at-dusk.jpg, w: 1530, h: 1091, text: "Water beside the road as the light went" }
+    - date: Wednesday, 21 May
+      title: "A conference by the canal, an evening on the Hill"
+      states: "Ontario"
+      stops:
+        - place: "Into the city"
+          area: "Sussex Drive and Alexandra Bridge"
+          time: "Morning"
+          media:
+            - { file: ot25-reconciliation-monument.jpg, w: 1200, h: 824, text: "Reconciliation, the Peacekeeping Monument" }
+            - { file: ot25-from-the-bridge.jpg, w: 1200, h: 992, text: "Green roofs above the Ottawa River, from the Alexandra Bridge" }
+        - place: "Photonics North 2025"
+          area: "Rogers Centre Ottawa"
+          time: "Daytime"
+          media:
+            - { file: ot25-exhibition-hall.jpg, w: 1346, h: 1347, text: "The exhibition floor" }
+            - { file: ot25-city-from-the-window.jpg, w: 2000, h: 1425, text: "The Château Laurier and Parliament, from the conference windows" }
+            - { file: ot25-parliament-from-the-window.jpg, w: 2000, h: 1500, text: "The Peace Tower among the cranes" }
+            - { file: ot25-canal-and-arts-centre.jpg, w: 2000, h: 1500, text: "The Rideau Canal and the National Arts Centre" }
+        - place: "Rideau Canal"
+          area: "Downtown Ottawa"
+          time: "Between sessions"
+          media:
+            - { file: ot25-canal-path.jpg, w: 1600, h: 1200, text: "The path along the canal, with the towers of Parliament ahead" }
+            - { file: ot25-canal-bend.jpg, w: 1600, h: 1200, text: "Looking the other way, past the arts centre" }
+        - place: "Around the Château Laurier"
+          area: "Rideau Street"
+          time: "Early evening"
+          media:
+            - { file: ot25-path-to-the-chateau.jpg, w: 1875, h: 2000, text: "The path up to the Château Laurier" }
+            - { file: ot25-chateau-laurier.jpg, w: 2000, h: 1455, text: "A hotel that looks like a castle" }
+            - { file: ot25-famous-five.jpg, w: 2000, h: 1320, text: "The Famous Five, in bronze beside the Senate of Canada Building" }
+        - place: "Confederation Square"
+          area: "Downtown Ottawa"
+          time: "Early evening"
+          media:
+            - { file: ot25-war-memorial.jpg, w: 1500, h: 2000, text: "The National War Memorial" }
+            - { file: ot25-tulips.jpg, w: 2000, h: 960, text: "Tulips in May" }
+        - place: "Parliament Hill"
+          area: "Wellington Street"
+          time: "8:20 – 8:30 pm"
+          media:
+            - { file: ot25-centre-block.jpg, at: "8:20 pm", w: 2000, h: 1395, text: "Centre Block, closed for its long repair" }
+            - { file: ot25-east-block.jpg, w: 2000, h: 1500, text: "East Block after a little rain" }
+            - { file: ot25-centennial-flame.jpg, w: 1320, h: 2000, text: "The Centennial Flame, burning above the water" }
+            - { file: ot25-west-block.jpg, w: 2000, h: 1380, text: "West Block with its lights coming on" }
+            - { file: ot25-peace-tower.jpg, at: "8:30 pm", w: 2000, h: 1434, text: "Half past eight on the Peace Tower clock" }
+        - place: "Blue hour"
+          area: "Between the canal and Rideau Street"
+          time: "After sunset"
+          media:
+            - { file: ot25-stairs-to-the-canal.jpg, w: 1500, h: 2000, text: "The stairs down to the canal" }
+            - { file: ot25-under-the-bridge.jpg, w: 2000, h: 1600, text: "Two lit windows under the bridge" }
+            - { file: ot25-chateau-at-dusk.jpg, w: 1579, h: 2000, text: "The Château Laurier from the water" }
+            - { file: ot25-rideau-street.jpg, w: 1500, h: 2000, text: "Rideau Street as the lamps come on" }
+            - { file: ot25-senate-at-dusk.jpg, w: 1500, h: 2000, text: "The old railway station, now home to the Senate" }
+            - { file: ot25-senate-entrance.jpg, w: 1500, h: 2000, text: "The Senate entrance, lit for the night" }
+    - date: Thursday, 22 May
+      title: "Elk at the car window, then a village in colour"
+      states: "Québec"
+      stops:
+        - place: "Parc Omega"
+          area: "Montebello"
+          time: "First stop of the day"
+          media:
+            - { file: ot25-omega-gate.jpg, w: 2000, h: 1789, text: "A bison to welcome you" }
+            - { file: ot25-elk-at-the-gate.jpg, w: 2000, h: 1004, text: "Elk waiting for the cars, hoping for carrots" }
+            - { file: ot25-elk-and-car.jpg, w: 2000, h: 1491, text: "One of them checking a car" }
+            - { file: ot25-wild-boar.jpg, w: 1579, h: 2000, text: "A wild boar walking past our window" }
+            - { file: ot25-deer-on-the-road.jpg, w: 1958, h: 2000, text: "A deer that did not want to move" }
+            - { file: ot25-moose.jpg, w: 2000, h: 1541, text: "Two moose resting among the trees" }
+        - place: "The lake"
+          area: "Parc Omega"
+          time: "A walk between drives"
+          media:
+            - { file: ot25-lake.jpg, w: 2000, h: 1500, text: "Still water and new leaves" }
+            - { file: ot25-carved-trapper.jpg, w: 2000, h: 1500, text: "A trapper carved from a tree trunk" }
+            - { file: ot25-trout-feeders.jpg, w: 2000, h: 1500, text: "A machine that sells food for the trout" }
+            - { file: ot25-bark-shelter.jpg, w: 2000, h: 1500, text: "A bark shelter in the woods" }
+        - place: "The Park House"
+          area: "Parc Omega"
+          time: "Before the road north"
+          media:
+            - { file: ot25-bear-on-the-deck.jpg, w: 1500, h: 2000, text: "The bear at the door" }
+            - { file: ot25-carved-lumberjack.jpg, w: 1500, h: 2000, text: "A lumberjack who never leaves his post" }
+            - { file: ot25-birch-canoe.jpg, w: 1500, h: 2000, text: "A bark canoe and a pile of antlers" }
+            - { file: ot25-soft-toys.jpg, w: 1650, h: 2000, text: "The quiet animals, in the gift shop" }
+        - place: "First sight of Tremblant"
+          area: "Mont-Tremblant"
+          time: "2:25 – 3:05 pm"
+          media:
+            - { file: ot25-tower-from-the-road.jpg, at: "2:25 pm", w: 2000, h: 1518, text: "The clock tower above the trees" }
+            - { file: ot25-village-and-mountain.jpg, at: "3:05 pm", w: 2000, h: 1358, text: "The village at the foot of the mountain" }
+        - place: "Place des Voyageurs"
+          area: "Mont-Tremblant"
+          time: "3:10 – 3:12 pm"
+          media:
+            - { file: ot25-festival-arch.jpg, at: "3:10 pm", w: 2000, h: 1395, text: "The Bloomafest arch, still saying “à bientôt” twelve days after the festival" }
+            - { file: ot25-place-des-voyageurs.jpg, at: "3:12 pm", w: 2000, h: 1500, text: "The square at the bottom of the village" }
+            - { file: ot25-cabriolet.jpg, w: 2000, h: 1500, text: "The Cabriolet, the open lift that crosses the village" }
+        - place: "Up the main street"
+          area: "Pedestrian village"
+          time: "Afternoon"
+          media:
+            - { file: ot25-signpost.jpg, w: 2000, h: 1500, text: "Four minutes to anywhere" }
+            - { file: ot25-main-street-up.jpg, w: 2000, h: 1500, text: "Steep, narrow and paved in stone" }
+        - place: "Place Saint-Bernard"
+          area: "Pedestrian village"
+          time: "Afternoon"
+          media:
+            - { file: ot25-coloured-square.jpg, w: 2000, h: 1500, text: "Every house in its own colour" }
+            - { file: ot25-fountain.jpg, w: 2000, h: 1500, text: "The fountain below the slopes" }
+            - { file: ot25-last-snow.jpg, w: 2000, h: 1500, text: "One last strip of ski snow, on 22 May" }
+            - { file: ot25-green-red-blue-roofs.jpg, w: 2000, h: 1500, text: "Green, red and blue roofs in a row" }
+            - { file: ot25-row-of-colours.jpg, w: 2000, h: 1500, text: "And the rest of the paint box" }
+        - place: "Back down in the rain"
+          area: "Pedestrian village"
+          time: "Afternoon"
+          media:
+            - { file: ot25-main-street-down.jpg, w: 2000, h: 1500, text: "The same street, going down" }
+            - { file: ot25-street-after-rain.jpg, w: 1613, h: 2000, text: "Wet stone and bright walls" }
+            - { file: ot25-umbrella-weather.jpg, w: 1920, h: 2000, text: "Umbrella weather" }
+            - { file: ot25-spring-trees.jpg, w: 2000, h: 1500, text: "Spring arriving late in the mountains" }

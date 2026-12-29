@@ -263,7 +263,11 @@
 .trip-index li:first-child .trip-card b { font-size: 1.6rem; }
 .trip-index li:first-child .trip-card-meta { font-size: 0.86rem; }
 .trip-index .trip-new { position: absolute; top: 0.9rem; left: 0.9rem; padding: 0.15rem 0.7rem; border-radius: 999px; background: #ffcb52; color: #15171f; font-size: 0.76rem; font-weight: 700; }
-@media (min-width: 768px) { .trip-index ol { grid-template-columns: repeat(4, minmax(0, 1fr)); grid-auto-rows: 172px; } }
+@media (min-width: 768px) { .trip-index ol { grid-template-columns: repeat(4, minmax(0, 1fr)); grid-auto-rows: 172px; }
+  /* wide cards at the end, so the last row is always full */
+  .trip-index li:nth-child(4n+4):nth-last-child(3), .trip-index li:nth-child(4n+5):nth-last-child(2), .trip-index li:nth-child(4n+6):last-child { grid-column: span 2; }
+  .trip-index li:nth-child(4n+6):nth-last-child(2), .trip-index li:nth-child(4n+7):last-child, .trip-index li:nth-child(4n+6):nth-last-child(3) { grid-column: span 2; } }
+@media (max-width: 767px) { .trip-index li:last-child:nth-child(even) { grid-column: span 2; } }
 @media (max-width: 575px) { .trip-index ol { gap: 0.6rem; } .trip-card { padding-inline: 0.7rem; } .trip-card b { font-size: 0.93rem; } }
 @media (prefers-reduced-motion: reduce) { .trip-index a, .trip-index img { transition: none; } .trip-index a:hover, .trip-index a:hover img { transform: none; } }
 /* Trip: day by day, by place and time (_includes/trip.liquid) */

@@ -59,10 +59,10 @@
             {% else %}
               {% assign pic = src | thumb %}
             {% endif %}
-            <button type="button" class="exp-thumb trip-shot{% if ext == 'mp4' %} is-video{% endif %}" style="--r: {{ r }}" data-type="{% if ext == 'mp4' %}video{% else %}image{% endif %}" data-src="{{ src | relative_url }}" data-caption="{{ m.text | escape }}" data-place="{{ stop.place | escape }} · {{ day.date }}, {{ m.at }}" onclick="openExp(this)" aria-label="{% if ext == 'mp4' %}Play video{% else %}Open photo{% endif %}: {{ m.text | escape }}">
+            <button type="button" class="exp-thumb trip-shot{% if ext == 'mp4' %} is-video{% endif %}" style="--r: {{ r }}" data-type="{% if ext == 'mp4' %}video{% else %}image{% endif %}" data-src="{{ src | relative_url }}" data-caption="{{ m.text | escape }}" data-place="{{ stop.place | escape }} · {{ day.date }}{% if m.at %}, {{ m.at }}{% endif %}" onclick="openExp(this)" aria-label="{% if ext == 'mp4' %}Play video{% else %}Open photo{% endif %}: {{ m.text | escape }}">
               <img class="exp-media" src="{{ pic | relative_url }}" width="{{ m.w }}" height="{{ m.h }}" loading="lazy" decoding="async" alt="">
               {% if ext == 'mp4' %}<span class="exp-play" aria-hidden="true"><i class="fa-solid fa-play"></i></span>{% endif %}
-              <span class="trip-cap" aria-hidden="true"><b>{{ m.at }}</b><span>{{ m.text }}</span></span>
+              <span class="trip-cap" aria-hidden="true">{% if m.at %}<b>{{ m.at }}</b>{% endif %}<span>{{ m.text }}</span></span>
             </button>
             {% endfor %}
           </div>

@@ -1,0 +1,18 @@
+<svg class="trip-map" viewBox="0 0 810 545" role="img" aria-label="Map of the route: Waterloo, Toronto, Belleville, Ottawa, Montebello and Mont-Tremblant">
+  <path class="tm-state" d="M-92.7 -199.9L159.4 -199.9L159.4 -56.6L199.8 14.9L240.2 69.3L310.6 86.5L381.3 115.2L421.6 143.8L451.9 186.8L502.3 183.9L542.7 196.8L593.1 175.3L653.5 172.5L675.8 178.2L665.7 215.4L678.8 229.7L641.5 254.1L613.3 256.9L562.9 298.4L512.4 347.2L462 370.1L411.6 384.4L423.7 413L381.3 414.5L356.1 408.7L341 398.8L290.6 408.7L220 423L174.5 451.7L154.4 466.1L129.2 501.8L169.5 519L202.8 507.6L209.8 563.4L58.5 602.1L-133.1 645L-133.1 544.8L-62.5 501.8L-62.5 415.9L-22.1 315.6L-57.4 222.6L18.3 315.6L98.9 332.9L134.2 287L104 265.6L68.7 201L38.4 129.5L-92.7 86.5Z"/>
+  <path class="tm-state" d="M159.4 -199.9L159.4 -56.6L199.8 14.9L240.2 69.3L310.6 86.5L381.3 115.2L421.6 143.8L451.9 186.8L502.3 183.9L542.7 196.8L593.1 175.3L653.5 172.5L675.8 178.2L665.7 215.4L678.8 229.7L714.1 215.4L756.4 191L764.5 158.1L799.8 110.9L845.2 76.5L865.4 63.6L905.8 33.5L956.2 16.4L988.4 6.3L996.4 -3.7L1006.6 -13.7L1036.8 -35.2L1067.1 -73.9L1097.4 -99.7L1137.7 -142.6L1167.9 -199.9Z"/>
+  <path class="tm-state" d="M641.5 258.3L678.8 239.8L709 225.4L734.3 205.4L764.5 196.8L774.6 158.1L809.9 119.5L855.3 90.8L873.5 72.1L910.7 40.6L956.2 24.9L989.5 12.1L999.5 0.6L1016.6 -5.1L1047 -20.8L1087.2 -49.5L1127.6 -92.5L1178.1 -157L1196.2 -94L1118.5 14.9L1111.5 56.4L1091.3 122.3L1077.2 153.8L1031.7 224L1006.6 215.4L966.2 256.9Z"/>
+  <path class="tm-state" d="M133.2 649.4L199.8 587.8L224 566.3L216.9 551.9L204.9 507.6L260.2 491.7L351 507.6L421.6 503.3L472.1 473.2L492.3 466.1L492.3 415.9L472.1 387.2L532.6 344.3L613.3 268.4L641.5 258.3L779.7 256.9L774.6 401.6L789.8 458.9L786.8 616.5Z"/>
+  <path class="tm-state" d="M779.7 256.9L966.2 256.9L956.2 329.9L910.7 387.2L885.6 458.9L870.5 616.5L786.8 616.5L789.8 458.9L774.6 401.6Z"/>
+  <text class="tm-abbr" x="275.4" y="258.5">ONTARIO</text>
+  <text class="tm-abbr" x="420" y="79.4">QUÉBEC</text>
+  <text class="tm-abbr" x="603.2" y="437.6">NEW YORK</text>
+  <text class="tm-abbr" x="275.4" y="456.2">LAKE ONTARIO</text>
+  <path class="tm-route" d="M56.5 478.4L88.8 478.9L122 468.9L169.5 441.7L223 417.3L280.4 404.5L334.9 390.1L371.2 373L431.7 363L462 361.4L517.4 341.4L547.8 312.8L562.9 292.9L550.8 265.7L546.7 234.1L538.7 214.1L542.7 198.3L567.9 186.9L593.1 176.8L619.4 165.4L627.4 143.9L637.5 121L653.7 98L655.2 85.2"/>
+  <circle class="tm-dot" cx="56.5" cy="478.4" r="5.5"/><text class="tm-label" x="16.5" y="512.4" text-anchor="start">Waterloo</text>
+  <circle class="tm-dot" cx="169.5" cy="441.7" r="5.5"/><text class="tm-label" x="117.5" y="421.7" text-anchor="start">Toronto</text>
+  <circle class="tm-dot" cx="373.3" cy="371.7" r="5.5"/><text class="tm-label" x="367.3" y="355.7" text-anchor="end">Belleville</text>
+  <circle class="tm-dot" cx="542.7" cy="198.3" r="8"/><text class="tm-label is-big" x="526.7" y="200.3" text-anchor="end">Ottawa</text>
+  <circle class="tm-dot" cx="619.4" cy="165.4" r="5.5"/><text class="tm-label" x="633.4" y="175.4" text-anchor="start">Montebello</text>
+  <circle class="tm-dot" cx="655.2" cy="85.2" r="8"/><text class="tm-label is-big" x="655.2" y="63.2" text-anchor="middle">Mont-Tremblant</text>
+</svg>

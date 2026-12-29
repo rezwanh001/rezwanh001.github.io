@@ -35,9 +35,10 @@
         {% if day.badge %}{% assign badge = day.badge | split: " " %}<span class="trip-day-num is-date" aria-hidden="true"><b>{{ badge[0] }}</b>{{ badge[1] }}</span>{% else %}<span class="trip-day-num" aria-hidden="true">{{ forloop.index }}</span>{% endif %}
         <div><h2 class="trip-day-title">{{ day.title }}</h2><p class="trip-day-date">{{ day.date }} <span>{{ day.states }}</span></p></div>
         {% if day.films %}
+        {% assign parts = trip.films.list | where_exp: "f", "f.short != true" | size %}
         <div class="film-days">
           {% for n in day.films %}{% assign i = n | minus: 1 %}{% assign f = trip.films.list[i] %}
-          <a class="film-day" href="https://www.youtube.com/watch?v={{ f.id }}&list={{ trip.films.playlist }}" target="_blank" rel="noopener" data-film="{{ i }}"><i class="fa-solid fa-play" aria-hidden="true"></i><span><small>Watch {% if trip.films.list.size == 1 %}the film{% else %}part {{ n }}{% endif %}, {{ f.length }}</small>{{ f.name }}</span></a>
+          <a class="film-day" href="https://www.youtube.com/watch?v={{ f.id }}&list={{ trip.films.playlist }}" target="_blank" rel="noopener" data-film="{{ i }}"><i class="fa-solid fa-play" aria-hidden="true"></i><span><small>Watch {% if f.short %}the Short{% elsif parts == 1 %}the film{% else %}part {{ n }}{% endif %}, {{ f.length }}</small>{{ f.name }}</span></a>
           {% endfor %}
         </div>
         {% endif %}

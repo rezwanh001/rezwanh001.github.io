@@ -380,7 +380,7 @@
   intro: From the Peace Bridge down through the hills of Pennsylvania to New York City, then home to Waterloo by way of Delaware, Maryland and the Susquehanna. Every picture sits at the place and time it was taken.
   states: [New York, Pennsylvania, New Jersey, Delaware, Maryland]
   map: trips/newyork-2026.svg
-  films: # YouTube videos of the trip; a day points to its films with "films: [1, 2]"
+  films: # YouTube videos of the trip; a day points to its films with "films: [1, 2]", and "short: true" marks a YouTube Short
     title: The trip on film
     intro: Five short films made from our own pictures and clips. Press play once and they follow one another.
     summary: 5 films, 11 minutes
@@ -870,8 +870,30 @@
   intro: "Three days from home in Waterloo: the 401 to Ottawa, a day at Photonics North that ended on Parliament Hill, then Parc Omega and the painted village of Mont-Tremblant in the rain. The pictures no longer carry their times, so the few shown here were read from the clock towers in them."
   states: [Ottawa, Montebello, Mont-Tremblant]
   map: trips/ottawa-2025.svg
+  films:
+    title: The trip on film
+    intro: One film and one Short, both made from our own pictures. Press play once and they follow one another.
+    summary: 1 film and 1 Short, 3 minutes
+    playlist: PLcROngCXO2I0
+    channel: https://www.youtube.com/@TheBrainPrism
+    channel_name: The Brain Prism
+    list:
+      - id: lsjEKVv5Pto
+        name: Ottawa at Blue Hour, a Wild Boar by Noon
+        place: Waterloo to Mont-Tremblant
+        date: 20 – 22 May
+        length: "2:12"
+        text: "Along the 401 from Waterloo to Ottawa, an evening on Parliament Hill until everything turns blue, elk in the traffic at Parc Omega, and the painted village of Mont-Tremblant in the rain. On the way, the railway man who never saw Ottawa's grand station open."
+      - id: Z65lP_dhXuQ
+        short: true
+        name: The Traffic Jam Is Elk
+        place: Parc Omega, Montebello
+        date: 22 May
+        length: "0:23"
+        text: "At Parc Omega you stay in the car, and the animals come to you. The elk and the deer may have your carrots. The wild boar may not."
   days:
     - date: Tuesday, 20 May
+      films: [1]
       title: "East on the 401"
       states: "Ontario"
       stops:
@@ -883,6 +905,7 @@
             - { file: ot25-belleville-sky.jpg, w: 1080, h: 1306, text: "Clouds moving in near Belleville" }
             - { file: ot25-water-at-dusk.jpg, w: 1530, h: 1091, text: "Water beside the road as the light went" }
     - date: Wednesday, 21 May
+      films: [1]
       title: "A conference by the canal, an evening on the Hill"
       states: "Ontario"
       stops:
@@ -939,6 +962,7 @@
             - { file: ot25-senate-at-dusk.jpg, w: 1500, h: 2000, text: "The old railway station, now home to the Senate" }
             - { file: ot25-senate-entrance.jpg, w: 1500, h: 2000, text: "The Senate entrance, lit for the night" }
     - date: Thursday, 22 May
+      films: [1, 2]
       title: "Elk at the car window, then a village in colour"
       states: "Québec"
       stops:

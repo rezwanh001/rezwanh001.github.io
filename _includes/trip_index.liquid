@@ -19,7 +19,7 @@
           <span class="trip-card-meta">
             <span><i class="fa-solid fa-image" aria-hidden="true"></i> {{ trip_files.size | minus: trip_vids }}<span class="sr-only"> photos</span></span>
             <span><i class="fa-solid fa-video" aria-hidden="true"></i> {{ trip_vids }}<span class="sr-only"> videos</span></span>
-            {% if trip.films %}<span><i class="fa-solid fa-clapperboard" aria-hidden="true"></i> {{ trip.films.list.size }}<span class="sr-only"> films</span></span>{% endif %}
+            {% if trip.films %}<span><i class="fa-solid fa-clapperboard" aria-hidden="true"></i> {{ trip.films.list.size }}<span class="sr-only"> film{% unless trip.films.list.size == 1 %}s{% endunless %}</span></span>{% endif %}
           </span>
         </span>
       </a>

@@ -15,6 +15,7 @@
     const screen = box.querySelector(".film-screen");
     const poster = screen.querySelector(".film-poster");
     const glow = box.querySelector(".film-glow");
+    const part = box.querySelector('[data-now="part"]'); // not there when the trip has a single film
     let player = null;
     let index = 0;
 
@@ -22,12 +23,12 @@
       index = i;
       const film = films[i];
       films.forEach((f) => (f === film ? f.setAttribute("aria-current", "true") : f.removeAttribute("aria-current")));
-      box.querySelector('[data-now="part"]').textContent = i + 1;
+      if (part) part.textContent = i + 1;
       ["name", "date", "text"].forEach((key) => (box.querySelector(`[data-now="${key}"]`).textContent = film.dataset[key]));
       glow.src = film.querySelector("img").src;
       poster.href = film.href;
       poster.dataset.film = i;
-      poster.setAttribute("aria-label", `Play part ${i + 1}: ${film.dataset.name}`);
+      poster.setAttribute("aria-label", `Play ${part ? `part ${i + 1}` : "the film"}: ${film.dataset.name}`);
     };
 
     const stop = () => {

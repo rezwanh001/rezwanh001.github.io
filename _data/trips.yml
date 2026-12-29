@@ -15,11 +15,26 @@
   intro: "A short trip from home in Waterloo on a December afternoon. We reached the lake about half an hour before sunset, watched the sky turn pink behind the pier, and stayed until the park was glowing for the Lakeside Festival of Lights."
   states: [Spencer Smith Park, Brant Street Pier, Festival of Lights]
   map: trips/burlington-2026.svg
+  films:
+    title: The evening on film
+    intro: One short film made from our own pictures and clips.
+    summary: 1 film, 1 minute
+    playlist: PLcROngCXO2I0
+    channel: https://www.youtube.com/@TheBrainPrism
+    channel_name: The Brain Prism
+    list:
+      - id: "vQrUE_4UEtQ"
+        name: 45 Minutes of Winter Light
+        place: Spencer Smith Park and Brant Street Pier
+        date: 12 December
+        length: "1:19"
+        text: "The same park twice, 45 minutes apart: first gold, then electric. In between, a gull, a bronze sailor, a pink sky and a beacon on the pier."
   days:
     - date: Saturday, 12 December
       badge: 12 Dec
       title: "An evening by the lake"
       states: "Ontario"
+      films: [1]
       stops:
         - place: "Down to the lake"
           area: "Spencer Smith Park"
@@ -76,10 +91,37 @@
   intro: Thanksgiving weekend at a cottage in Carling, on the shore of Georgian Bay. North from home in Waterloo past Parry Sound, a full day by the water, and back through the lakes of Muskoka. Every picture sits at the place and time it was taken.
   states: [Carling, Parry Sound, Muskoka]
   map: trips/carling-2026.svg
+  films:
+    title: The trip on film
+    intro: Three short films made from our own pictures and clips. Press play once and they follow one another.
+    summary: 3 films, 6 minutes
+    playlist: PLcROngCXO2I0
+    channel: https://www.youtube.com/@TheBrainPrism
+    channel_name: The Brain Prism
+    list:
+      - id: "-WL3Id9AwEY"
+        name: Where the Rock Begins
+        place: Waterloo to Carling
+        date: 10 October
+        length: "1:45"
+        text: "North from Waterloo over the hills of the Hockley Valley, between the rock walls of Highway 400, past Mill Lake at Parry Sound and down a narrow road under the maples."
+      - id: "05ZLfFiBJWk"
+        name: From Red Maples to a Sky Full of Stars
+        place: One day on Georgian Bay
+        date: 11 October
+        length: "2:10"
+        text: "Why maple leaves turn red, rock smoothed by glaciers, a chipmunk that comes to lunch, a fire by the water, and starlight that is hundreds of years old."
+      - id: "Ee4TZl2iacc"
+        name: Rain, Red Leaves and Old Steamships
+        place: Home through Muskoka
+        date: 12 October
+        length: "2:00"
+        text: "A poet’s canoe camp at Rosseau, rain on Highway 141, a lake that may be a meteorite crater, and a steamship in Gravenhurst that has been sailing since 1887."
   days:
     - date: Saturday, 10 October
       title: "North to Georgian Bay"
       states: "Ontario"
+      films: [1]
       stops:
         - place: "Hockley Valley"
           area: "Near Orangeville"
@@ -113,6 +155,7 @@
     - date: Sunday, 11 October
       title: "A whole day by the water"
       states: "Ontario"
+      films: [2]
       stops:
         - place: "Morning drive"
           area: "Township of Carling"
@@ -159,6 +202,7 @@
     - date: Monday, 12 October
       title: "Home through Muskoka"
       states: "Ontario"
+      films: [3]
       stops:
         - place: "Leaving Carling"
           area: "Township of Carling"
@@ -212,11 +256,32 @@
   intro: "The falls are close enough to home in Waterloo that we keep going back, so this page grows with every visit. So far: an August night of coloured light and fireworks, and a clear June afternoon with a rainbow in the spray."
   states: [Horseshoe Falls, American Falls, Table Rock]
   map: trips/niagara-falls.svg
+  films:
+    title: The falls on film
+    intro: Two short films made from our own pictures and clips. Press play once and they follow one another.
+    summary: 2 films, 3 minutes
+    playlist: PLcROngCXO2I0
+    channel: https://www.youtube.com/@TheBrainPrism
+    channel_name: The Brain Prism
+    list:
+      - id: "MvZibjRG1cs"
+        name: When Niagara Changes Colour
+        place: The falls at night
+        date: 29 August
+        length: "1:49"
+        text: "The Horseshoe Falls go from blue to red, a small lit boat shows how big the water is, and just after ten the fireworks begin."
+      - id: "ClpzjVyISK4"
+        name: The Rainbow at the Bottom of Niagara Falls
+        place: A clear June afternoon
+        date: 13 June
+        length: "1:35"
+        text: "Boats sailing into the mist, a whole rainbow lying on the water, and the reason you have to look down to see it."
   days:
     - date: Saturday, 29 August
       badge: 29 Aug
       title: "The falls after dark"
       states: "Ontario"
+      films: [1]
       stops:
         - place: "The colours begin"
           area: "Niagara Parkway"
@@ -253,6 +318,7 @@
       badge: 13 Jun
       title: "A rainbow in the spray"
       states: "Ontario"
+      films: [2]
       stops:
         - place: "The first look"
           area: "Niagara Parkway"

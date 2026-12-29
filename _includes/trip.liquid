@@ -10,7 +10,7 @@
     <span class="exp-fold-meta">
       <span class="exp-count"><i class="fa-solid fa-image" aria-hidden="true"></i> {{ trip_imgs }}<span class="visually-hidden"> photos</span></span>
       <span class="exp-count"><i class="fa-solid fa-video" aria-hidden="true"></i> {{ trip_vids }}<span class="visually-hidden"> videos</span></span>
-      {% if trip.films %}<span class="exp-count"><i class="fa-solid fa-clapperboard" aria-hidden="true"></i> {{ trip.films.list.size }}<span class="visually-hidden"> films</span></span>{% endif %}
+      {% if trip.films %}<span class="exp-count"><i class="fa-solid fa-clapperboard" aria-hidden="true"></i> {{ trip.films.list.size }}<span class="visually-hidden"> film{% unless trip.films.list.size == 1 %}s{% endunless %}</span></span>{% endif %}
       <i class="fa-solid fa-chevron-down exp-fold-chevron" aria-hidden="true"></i>
     </span>
   </summary>
@@ -37,7 +37,7 @@
         {% if day.films %}
         <div class="film-days">
           {% for n in day.films %}{% assign i = n | minus: 1 %}{% assign f = trip.films.list[i] %}
-          <a class="film-day" href="https://www.youtube.com/watch?v={{ f.id }}&list={{ trip.films.playlist }}" target="_blank" rel="noopener" data-film="{{ i }}"><i class="fa-solid fa-play" aria-hidden="true"></i><span><small>Watch part {{ n }}, {{ f.length }}</small>{{ f.name }}</span></a>
+          <a class="film-day" href="https://www.youtube.com/watch?v={{ f.id }}&list={{ trip.films.playlist }}" target="_blank" rel="noopener" data-film="{{ i }}"><i class="fa-solid fa-play" aria-hidden="true"></i><span><small>Watch {% if trip.films.list.size == 1 %}the film{% else %}part {{ n }}{% endif %}, {{ f.length }}</small>{{ f.name }}</span></a>
           {% endfor %}
         </div>
         {% endif %}

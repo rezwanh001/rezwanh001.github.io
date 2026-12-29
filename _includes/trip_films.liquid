@@ -1,8 +1,9 @@
-{% comment %} The films of a trip (trip.films in _data/trips.yml): one big screen and the list beside it. Player: assets/js/trip-films.js; without it every link opens YouTube. {% endcomment %}
+{% comment %} The films of a trip (trip.films in _data/trips.yml): one big screen and the list beside it (a single film has its text beside it instead). Player: assets/js/trip-films.js; without it every link opens YouTube. {% endcomment %}
 {% assign films = include.trip.films %}
 {% assign one = films.list | first %}
+{% assign many = true %}{% if films.list.size == 1 %}{% assign many = false %}{% endif %}
 {% assign list_q = '&list=' | append: films.playlist %}
-<section class="film" id="{{ include.trip.id }}-films" aria-label="Films: {{ include.trip.name | escape }}" data-films>
+<section class="film{% unless many %} is-single{% endunless %}" id="{{ include.trip.id }}-films" aria-label="Films: {{ include.trip.name | escape }}" data-films>
   <img class="film-glow" src="https://i.ytimg.com/vi_webp/{{ one.id }}/mqdefault.webp" alt="" loading="lazy" decoding="async">
   <div class="film-head">
     <h2 class="film-title" id="{{ include.trip.id }}-films-title"><i class="fa-solid fa-clapperboard" aria-hidden="true"></i> {{ films.title }}</h2>
@@ -11,18 +12,18 @@
   <div class="film-body">
     <div class="film-main">
       <div class="film-screen">
-        <a class="film-poster" href="https://www.youtube.com/watch?v={{ one.id }}{{ list_q }}" target="_blank" rel="noopener" data-film="0" aria-label="Play part 1: {{ one.name | escape }}">
+        <a class="film-poster" href="https://www.youtube.com/watch?v={{ one.id }}{{ list_q }}" target="_blank" rel="noopener" data-film="0" aria-label="Play {% if many %}part 1{% else %}the film{% endif %}: {{ one.name | escape }}">
           <img src="https://i.ytimg.com/vi_webp/{{ one.id }}/maxresdefault.webp" width="1280" height="720" alt="" loading="lazy" decoding="async">
           <span class="film-play" aria-hidden="true"><i class="fa-solid fa-play"></i></span>
         </a>
       </div>
       <div class="film-now" aria-live="polite">
-        <p class="film-part">Part <span data-now="part">1</span> of {{ films.list.size }} <span data-now="date">{{ one.date }}</span></p>
+        <p class="film-part">{% if many %}Part <span data-now="part">1</span> of {{ films.list.size }}{% else %}One film, {{ one.length }}{% endif %} <span data-now="date">{{ one.date }}</span></p>
         <h3 class="film-name" data-now="name">{{ one.name }}</h3>
         <p class="film-text" data-now="text">{{ one.text }}</p>
       </div>
     </div>
-    <ol class="film-list">
+    <ol class="film-list"{% unless many %} hidden{% endunless %}>
       {% for f in films.list %}
       <li>
         <a href="https://www.youtube.com/watch?v={{ f.id }}{{ list_q }}" target="_blank" rel="noopener" data-film="{{ forloop.index0 }}" data-id="{{ f.id }}" data-name="{{ f.name | escape }}" data-date="{{ f.date | escape }}" data-text="{{ f.text | escape }}"{% if forloop.first %} aria-current="true"{% endif %}>
@@ -34,7 +35,7 @@
     </ol>
   </div>
   <p class="film-links">
-    <a class="is-main" href="https://www.youtube.com/playlist?list={{ films.playlist }}" target="_blank" rel="noopener"><i class="fa-brands fa-youtube" aria-hidden="true"></i> Watch the playlist on YouTube</a>
+    <a class="is-main" href="https://www.youtube.com/playlist?list={{ films.playlist }}" target="_blank" rel="noopener"><i class="fa-brands fa-youtube" aria-hidden="true"></i> {% if many %}Watch the playlist on YouTube{% else %}All our trip films on YouTube{% endif %}</a>
     <a href="{{ films.channel }}" target="_blank" rel="noopener">More from {{ films.channel_name }}</a>
   </p>
 </section>

@@ -374,7 +374,8 @@
 .film-day:hover { border-color: var(--global-theme-color); color: var(--global-theme-color); text-decoration: none; }
 .film-day i { flex: none; width: 32px; height: 32px; border-radius: 50%; display: grid; place-items: center; padding-left: 2px; background: var(--global-theme-fill); color: #fff; font-size: 0.75rem; }
 .film-day small { display: block; font-size: 0.74rem; font-weight: 400; }
-@media (min-width: 992px) { .film-body { grid-template-columns: minmax(0, 1.72fr) minmax(0, 1fr); } }
+.film-list[hidden] { display: none; }
+@media (min-width: 992px) { .film-body, .is-single .film-main { grid-template-columns: minmax(0, 1.72fr) minmax(0, 1fr); } .is-single .film-body { display: block; } .is-single .film-main { display: grid; gap: 1.6rem; align-items: center; } .is-single .film-now { padding: 0; } .is-single .film-name { font-size: 1.5rem; } }
 @media (max-width: 767px) { .trip-day-head { flex-wrap: wrap; } .trip-day-head > div:first-of-type { flex: 1; min-width: 0; } .film-days { flex: 1 0 100%; margin: 0; flex-flow: row wrap; } }
 @media (max-width: 575px) { .film { margin-inline: -0.35rem; padding: 1rem 0.8rem 1.1rem; } .film-play { width: 56px; height: 56px; font-size: 1.2rem; } }
 /* Lightbox */

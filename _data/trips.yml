@@ -870,8 +870,23 @@
   intro: "A spring weekend north of home in Waterloo, when the rivers were still full. On Saturday we stood beside High Falls, walked at Silent Lake, and lit a fire by the water. On Sunday we paddled under a clear blue sky, then stopped at Burleigh Falls on the way back."
   states: [Bancroft, Silent Lake, Burleigh Falls]
   map: trips/bancroft-2026.svg
+  films:
+    title: The weekend on film
+    intro: One short film made from our own pictures and clips.
+    summary: 1 film, 2 minutes
+    playlist: PLcROngCXO2I0
+    channel: https://www.youtube.com/@TheBrainPrism
+    channel_name: The Brain Prism
+    list:
+      - id: ZiX__FlNuyI
+        name: Loud Water, Silent Lake
+        place: High Falls, Silent Lake and Burleigh Falls
+        date: 2 – 3 May
+        length: "2:03"
+        text: "High Falls roars below the dam. Less than an hour later, Silent Lake hardly makes a ripple. Then a campfire, a kayak on blue water, and the wide white rapids of Burleigh Falls. Listen for the moment when everything stops."
   days:
     - date: Saturday, 2 May
+      films: [1]
       title: "A roaring dam and a silent lake"
       states: "Ontario"
       stops:
@@ -908,6 +923,7 @@
             - { file: ba26-campfire-clip.mp4, at: "7:35 pm", w: 640, h: 1138, text: "The end of the first day" }
             - { file: ba26-campfire.jpg, at: "7:36 pm", w: 1500, h: 2000, text: "Evening light, and a good fire" }
     - date: Sunday, 3 May
+      films: [1]
       title: "Paddles, then Burleigh Falls"
       states: "Ontario"
       stops:

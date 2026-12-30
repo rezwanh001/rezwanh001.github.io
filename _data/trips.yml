@@ -859,6 +859,74 @@
           media:
             - { file: qc26-highway-401-mist.mp4, at: "8:48 am", w: 640, h: 360, text: "Driving into the mist" }
             - { file: qc26-highway-401-fog.jpg, at: "8:51 am", w: 2000, h: 1500, text: "Low cloud over the trees" }
+- id: bancroft-2026
+  folder: bancroft
+  latest: "2026-05-03"
+  cover: ba26-high-falls-dam.jpg
+  name: Bancroft
+  dates: 2 – 3 May 2026
+  region: Ontario · Canada
+  tag: "Two wild waterfalls, one silent lake, and a morning in a kayak."
+  intro: "A spring weekend north of home in Waterloo, when the rivers were still full. On Saturday we stood beside High Falls, walked at Silent Lake, and lit a fire by the water. On Sunday we paddled under a clear blue sky, then stopped at Burleigh Falls on the way back."
+  states: [Bancroft, Silent Lake, Burleigh Falls]
+  map: trips/bancroft-2026.svg
+  days:
+    - date: Saturday, 2 May
+      title: "A roaring dam and a silent lake"
+      states: "Ontario"
+      stops:
+        - place: "Baptiste Lake Dam"
+          area: "North of Bancroft"
+          time: "4:45 pm"
+          media:
+            - { file: ba26-baptiste-lake.jpg, at: "4:45 pm", w: 2000, h: 1500, text: "Baptiste Lake, quiet on this side of the dam" }
+            - { file: ba26-dam-and-lake.mp4, at: "4:45 pm", w: 640, h: 360, text: "An orange boom keeps boats away from the gates" }
+            - { file: ba26-dam-from-the-side.jpg, at: "4:45 pm", w: 2000, h: 1500, text: "Lake on the right, falls on the left" }
+        - place: "High Falls"
+          area: "York River"
+          time: "4:46 – 4:55 pm"
+          media:
+            - { file: ba26-white-water.jpg, at: "4:46 pm", w: 2000, h: 1500, text: "The river leaves the dam and turns white" }
+            - { file: ba26-high-falls-dam.jpg, at: "4:46 pm", w: 2000, h: 1500, text: "Spring water pouring through the gates" }
+            - { file: ba26-high-falls-pan.mp4, at: "4:47 pm", w: 640, h: 360, text: "From the gates down to the bend in the river" }
+            - { file: ba26-pink-rock.jpg, at: "4:47 pm", w: 1595, h: 2000, text: "Pink rock, polished by the water" }
+            - { file: ba26-york-river.mp4, at: "4:52 pm", w: 640, h: 360, text: "A little downstream, looking back up at the dam" }
+            - { file: ba26-foot-of-the-falls.jpg, at: "4:55 pm", w: 2000, h: 1500, text: "From below, the falls hide half of the dam" }
+            - { file: ba26-high-falls-roar.mp4, at: "4:55 pm", w: 640, h: 360, text: "The whole slope is moving" }
+        - place: "Silent Lake"
+          area: "Silent Lake Provincial Park"
+          time: "5:47 – 5:57 pm"
+          media:
+            - { file: ba26-silent-lake.jpg, at: "5:47 pm", w: 2000, h: 1500, text: "As quiet as its name, with one tiny island" }
+            - { file: ba26-trail-and-creek.jpg, at: "5:54 pm", w: 1500, h: 2000, text: "A path along the creek" }
+            - { file: ba26-silent-lake-map.jpg, at: "5:55 pm", w: 2000, h: 1453, text: "The trails run from 1.5 to 17 kilometres" }
+            - { file: ba26-creek.jpg, at: "5:57 pm", w: 1667, h: 2000, text: "Snow is gone, and the creek is full" }
+        - place: "A fire by the water"
+          area: "Near Bancroft"
+          time: "7:35 – 7:36 pm"
+          media:
+            - { file: ba26-campfire-clip.mp4, at: "7:35 pm", w: 640, h: 1138, text: "The end of the first day" }
+            - { file: ba26-campfire.jpg, at: "7:36 pm", w: 1500, h: 2000, text: "Evening light, and a good fire" }
+    - date: Sunday, 3 May
+      title: "Paddles, then Burleigh Falls"
+      states: "Ontario"
+      stops:
+        - place: "Out on the lake"
+          area: "Near Bancroft"
+          time: "9:31 – 9:39 am"
+          media:
+            - { file: ba26-blue-kayak.jpg, at: "9:31 am", w: 2000, h: 1707, text: "A blue kayak on even bluer water" }
+            - { file: ba26-canoe.jpg, at: "9:39 am", w: 2000, h: 1500, text: "The view from my kayak, with friends in the canoe" }
+        - place: "Burleigh Falls"
+          area: "Highway 28"
+          time: "2:31 – 2:54 pm"
+          media:
+            - { file: ba26-burleigh-island.jpg, at: "2:31 pm", w: 2000, h: 1500, text: "The island below the rapids" }
+            - { file: ba26-burleigh-islands.mp4, at: "2:36 pm", w: 640, h: 360, text: "Granite islands, all the way round" }
+            - { file: ba26-burleigh-rapids.jpg, at: "2:37 pm", w: 2000, h: 1500, text: "Wide water, and old rock" }
+            - { file: ba26-burleigh-falls-pan.mp4, at: "2:48 pm", w: 640, h: 360, text: "The river drops over the ledge" }
+            - { file: ba26-burleigh-falls-close.mp4, at: "2:53 pm", w: 640, h: 360, text: "As close as it is safe to stand" }
+            - { file: ba26-burleigh-spray.mp4, at: "2:54 pm", w: 640, h: 1138, text: "White water, a few steps away" }
 - id: peterborough-2026
   folder: peterborough
   latest: "2026-04-04"

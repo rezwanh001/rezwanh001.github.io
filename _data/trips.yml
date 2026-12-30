@@ -938,8 +938,30 @@
   intro: "Two days of the Easter weekend, from home in Waterloo. First Peterborough, with its giant boat lift, a clear river and a free zoo, then the evening light on the beach at Cobourg. The next morning we stopped in Port Hope, where the trout were leaping at the dam."
   states: [Peterborough, Cobourg, Port Hope]
   map: trips/peterborough-2026.svg
+  films:
+    title: The trip on film
+    intro: One film and one Short, both made from our own pictures and clips. Press play once and they follow one another.
+    summary: 1 film and 1 Short, 3 minutes
+    playlist: PLcROngCXO2I0
+    channel: https://www.youtube.com/@TheBrainPrism
+    channel_name: The Brain Prism
+    list:
+      - id: ypW1QLTWTo4
+        name: The Trout That Jumps a Dam
+        place: Peterborough, Cobourg and Port Hope
+        date: 3 – 4 April
+        length: "2:18"
+        text: "Two days when everything wants to go up. Boats get a giant lift in Peterborough. The trout in Port Hope have to jump, and you see it twice: once at real speed, once slowly. In between, a calm lynx and an evening by the lake in Cobourg."
+      - id: ulKaVXP5T7U
+        short: true
+        name: Wait for the Trout
+        place: Corbett’s Dam, Port Hope
+        date: 4 April
+        length: "0:29"
+        text: "Somewhere in this dark water there is a trout, and in front of it a dam. Don’t blink."
   days:
     - date: Friday, 3 April
+      films: [1]
       title: "A boat lift, a zoo and a beach"
       states: "Ontario"
       stops:
@@ -1007,6 +1029,7 @@
             - { file: pb26-cobourg-lighthouse-pan.mp4, at: "6:21 pm", w: 640, h: 1138, text: "Low sun over the harbour, then the lighthouse" }
             - { file: pb26-cobourg-lighthouse.jpg, at: "6:21 pm", w: 720, h: 1280, text: "White tower, blue sky" }
     - date: Saturday, 4 April
+      films: [1, 2]
       title: "The trout at the dam"
       states: "Ontario"
       stops:
@@ -1037,9 +1060,24 @@
   intro: "A Sunday afternoon close to home in Waterloo. Fergus and Elora stand a few minutes apart on the Grand River, and in late March the melting snow makes the river loud. We started above the river in Fergus and ended at the falls beside the old mill in Elora."
   states: [Fergus, Elora]
   map: trips/fergus-2026.svg
+  films:
+    title: The afternoon on film
+    intro: One short film made from our own pictures and clips.
+    summary: 1 film, 1 minute
+    playlist: PLcROngCXO2I0
+    channel: https://www.youtube.com/@TheBrainPrism
+    channel_name: The Brain Prism
+    list:
+      - id: Sx3uEhwyzMI
+        name: "Follow the River: Fergus to Elora in Under an Hour"
+        place: Fergus and Elora
+        date: 22 March
+        length: "1:21"
+        text: "One river, two moods: loud with melting snow in Fergus, still as glass in Elora, and then over the falls beside the old mill."
   days:
     - date: Sunday, 22 March
       badge: 22 Mar
+      films: [1]
       title: "Down the Grand River"
       states: "Ontario"
       stops:

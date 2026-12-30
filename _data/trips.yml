@@ -1310,3 +1310,136 @@
             - { file: ot25-street-after-rain.jpg, w: 1613, h: 2000, text: "Wet stone and bright walls" }
             - { file: ot25-umbrella-weather.jpg, w: 1920, h: 2000, text: "Umbrella weather" }
             - { file: ot25-spring-trees.jpg, w: 2000, h: 1500, text: "Spring arriving late in the mountains" }
+- id: saint-martin-2019
+  folder: saint-martin
+  latest: "2019-11-24"
+  cover: sm19-three-gulls.jpg
+  name: Saint Martin’s Island
+  dates: 21 – 24 November 2019
+  region: Bay of Bengal · Bangladesh
+  tag: "A ship full of gulls, an island of coral rock, and the sea on every side."
+  intro: "A trip in my home country, Bangladesh, long before Canada. With friends I took the night bus from Dhaka to Teknaf, and in the morning a ship down the Naf River to Saint Martin’s, known as the country’s only coral island. We stayed for sunsets and grilled fish, and went to Chhera Dwip, the southern tip that the sea cuts off at high tide."
+  states: [Teknaf, Naf River, Saint Martin’s Island, Chhera Dwip]
+  map: trips/saint-martin-2019.svg
+  days:
+    - date: Friday, 22 November
+      title: "Down the river with the gulls"
+      states: "Bangladesh"
+      stops:
+        - place: "The Naf River"
+          area: "Teknaf"
+          time: "9:42 – 9:48 am"
+          media:
+            - { file: sm19-naf-river-ship.jpg, at: "9:42 am", w: 2000, h: 1125, text: "Another ship on the way to the island" }
+            - { file: sm19-gull-and-mangroves.jpg, at: "9:46 am", w: 2000, h: 1555, text: "The first gull, in front of the mangroves" }
+            - { file: sm19-boats-on-the-naf.jpg, at: "9:48 am", w: 2000, h: 1080, text: "Fishing boats and cargo ships at anchor" }
+        - place: "Gulls all the way"
+          area: "Mouth of the Naf River"
+          time: "9:49 – 9:55 am"
+          media:
+            - { file: sm19-gulls-at-the-rail.jpg, at: "9:49 am", w: 2000, h: 1500, text: "They found our ship, and stayed with it" }
+            - { file: sm19-three-gulls.jpg, at: "9:53 am", w: 2000, h: 1500, text: "So close that no zoom was needed" }
+            - { file: sm19-gulls-following.mp4, at: "9:54 am", w: 640, h: 480, text: "Up, down and across, all the way down the river" }
+            - { file: sm19-gulls-over-the-wake.jpg, at: "9:55 am", w: 2000, h: 1500, text: "Fishing in the white water behind us" }
+        - place: "Almost there"
+          area: "Off Saint Martin’s Island"
+          time: "11:34 am"
+          media:
+            - { file: sm19-coast-guard.jpg, at: "11:34 am", w: 2000, h: 900, text: "A coast guard ship, with the island on the horizon" }
+        - place: "Ashore"
+          area: "Saint Martin’s Island"
+          time: "12:19 pm"
+          media:
+            - { file: sm19-stepping-stones.mp4, at: "12:19 pm", w: 640, h: 1138, text: "Giant sandbags make good stepping stones" }
+        - place: "Late afternoon"
+          area: "West beach"
+          time: "4:41 – 4:50 pm"
+          media:
+            - { file: sm19-hammock.jpg, at: "4:41 pm", w: 1500, h: 2000, text: "Nothing else to do today" }
+            - { file: sm19-paddling-friends.jpg, at: "4:42 pm", w: 2000, h: 1499, text: "Friends testing the water" }
+            - { file: sm19-hammock-at-sunset.jpg, at: "4:50 pm", w: 2000, h: 1500, text: "The best seats on the island" }
+        - place: "Sunset"
+          area: "West beach"
+          time: "5:04 – 5:39 pm"
+          media:
+            - { file: sm19-sunset.jpg, at: "5:04 pm", w: 2000, h: 1500, text: "The sun goes down into the Bay of Bengal" }
+            - { file: sm19-beach-traffic.jpg, at: "5:07 pm", w: 2000, h: 1500, text: "Rush hour on the beach: one motorbike, one bicycle" }
+            - { file: sm19-after-sunset.jpg, at: "5:33 pm", w: 2000, h: 1500, text: "Half an hour later" }
+            - { file: sm19-looking-out.jpg, at: "5:35 pm", w: 2000, h: 1499, text: "A friend, a fishing boat, and the last light" }
+            - { file: sm19-jump.mp4, at: "5:39 pm", w: 640, h: 360, text: "Some sunsets make you jump" }
+        - place: "Dinner"
+          area: "Saint Martin’s Island"
+          time: "10:11 pm"
+          media:
+            - { file: sm19-grilled-fish.jpg, at: "10:11 pm", w: 2000, h: 1500, text: "Grilled whole, with lemon and green chilli" }
+    - date: Saturday, 23 November
+      title: "To Chhera Dwip, the “Torn Island”"
+      states: "Bangladesh"
+      stops:
+        - place: "Along the rocky shore"
+          area: "South of Saint Martin’s"
+          time: "11:26 – 11:32 am"
+          media:
+            - { file: sm19-screw-pine-shore.jpg, at: "11:26 am", w: 1600, h: 2000, text: "Green on the left, black rock on the right" }
+            - { file: sm19-mangroves-in-the-rocks.jpg, at: "11:32 am", w: 2000, h: 1570, text: "Small trees that grow between the rocks" }
+        - place: "The flag"
+          area: "On the way to Chhera Dwip"
+          time: "11:55 am"
+          media:
+            - { file: sm19-flag.jpg, at: "11:55 am", w: 1250, h: 2000, text: "Red sun on green, over the rocks" }
+        - place: "Chhera Dwip"
+          area: "Southern tip of the island"
+          time: "12:42 – 12:57 pm"
+          media:
+            - { file: sm19-round-boulders.jpg, at: "12:42 pm", w: 2000, h: 2000, text: "Round boulders, polished by the sea" }
+            - { file: sm19-waves-on-coral-rock.jpg, at: "12:43 pm", w: 2000, h: 1200, text: "The open sea begins here" }
+            - { file: sm19-panorama.jpg, at: "12:51 pm", w: 2600, h: 572, text: "All the way around: rock, water and sky" }
+            - { file: sm19-rock-field.jpg, at: "12:52 pm", w: 2000, h: 1200, text: "Rock full of holes, as far as you can see" }
+            - { file: sm19-screw-pine-fruit.jpg, at: "12:56 pm", w: 1500, h: 2000, text: "Screw pine, called keya in Bangla, with its fruit" }
+            - { file: sm19-screw-pines.jpg, at: "12:57 pm", w: 2000, h: 1500, text: "White sand and crooked roots" }
+        - place: "Samudra Bilas"
+          area: "Saint Martin’s Island"
+          time: "3:19 pm"
+          media:
+            - { file: sm19-samudra-bilas.jpg, at: "3:19 pm", w: 816, h: 540, text: "The gate of the writer Humayun Ahmed’s house; the name means “sea pleasure”" }
+        - place: "Back to the hammocks"
+          area: "West beach"
+          time: "4:00 – 5:12 pm"
+          media:
+            - { file: sm19-quiet-beach.jpg, at: "4:00 pm", w: 2000, h: 1500, text: "Low tide, and almost nobody here" }
+            - { file: sm19-low-tide-evening.jpg, at: "5:12 pm", w: 1500, h: 2000, text: "Wet sand is a good mirror" }
+        - place: "Dinner again"
+          area: "Saint Martin’s Island"
+          time: "10:46 pm"
+          media:
+            - { file: sm19-second-fish.jpg, at: "10:46 pm", w: 2000, h: 1500, text: "A bigger one tonight" }
+    - date: Sunday, 24 November
+      title: "Low tide, then the golden way back"
+      states: "Bangladesh"
+      stops:
+        - place: "Low tide"
+          area: "Saint Martin’s Island"
+          time: "11:31 – 11:55 am"
+          media:
+            - { file: sm19-wooden-boat.jpg, at: "11:31 am", w: 1600, h: 1567, text: "A wooden boat, waiting for the water" }
+            - { file: sm19-oyster-rocks.jpg, at: "11:36 am", w: 1500, h: 2000, text: "Oyster shells on every rock" }
+            - { file: sm19-tide-pool.jpg, at: "11:55 am", w: 1600, h: 1200, text: "Pools left behind by the tide" }
+            - { file: sm19-low-tide-shore.jpg, at: "11:55 am", w: 2000, h: 1500, text: "The sea leaves a garden of stones" }
+            - { file: sm19-shore-and-palms.jpg, at: "11:55 am", w: 2000, h: 1500, text: "Clear pools, and the green edge of the island" }
+        - place: "Goodbye, island"
+          area: "The jetty"
+          time: "3:02 pm"
+          media:
+            - { file: sm19-leaving-the-jetty.jpg, at: "3:02 pm", w: 1268, h: 995, text: "The sun on the water as we left" }
+        - place: "The gulls again"
+          area: "Mouth of the Naf River"
+          time: "4:10 – 4:14 pm"
+          media:
+            - { file: sm19-golden-gulls.mp4, at: "4:10 pm", w: 640, h: 360, text: "They were waiting for us" }
+            - { file: sm19-gulls-in-the-sun.mp4, at: "4:14 pm", w: 640, h: 360, text: "Flying in and out of the light" }
+        - place: "Back in Teknaf"
+          area: "Naf River"
+          time: "4:42 pm"
+          media:
+            - { file: sm19-boat-and-hills.jpg, at: "4:42 pm", w: 1532, h: 1150, text: "A fishing boat below the Teknaf hills" }
+            - { file: sm19-evening-boat.jpg, at: "4:42 pm", w: 1600, h: 1200, text: "The day ends where the trip began" }

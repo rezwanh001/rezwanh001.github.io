@@ -859,6 +859,166 @@
           media:
             - { file: qc26-highway-401-mist.mp4, at: "8:48 am", w: 640, h: 360, text: "Driving into the mist" }
             - { file: qc26-highway-401-fog.jpg, at: "8:51 am", w: 2000, h: 1500, text: "Low cloud over the trees" }
+- id: peterborough-2026
+  folder: peterborough
+  latest: "2026-04-04"
+  cover: pb26-lynx.jpg
+  name: Peterborough and Port Hope
+  dates: 3 – 4 April 2026
+  region: Ontario · Canada
+  tag: "A lift for boats, a lynx in the sun, and a trout that jumps."
+  intro: "Two days of the Easter weekend, from home in Waterloo. First Peterborough, with its giant boat lift, a clear river and a free zoo, then the evening light on the beach at Cobourg. The next morning we stopped in Port Hope, where the trout were leaping at the dam."
+  states: [Peterborough, Cobourg, Port Hope]
+  map: trips/peterborough-2026.svg
+  days:
+    - date: Friday, 3 April
+      title: "A boat lift, a zoo and a beach"
+      states: "Ontario"
+      stops:
+        - place: "Peterborough Lift Lock"
+          area: "Trent-Severn Waterway"
+          time: "1:13 – 1:28 pm"
+          media:
+            - { file: pb26-lift-lock-plaque.jpg, at: "1:13 pm", w: 1648, h: 2000, text: "Open since 1904, with a lift of 19.8 metres" }
+            - { file: pb26-lift-lock-first-look.jpg, at: "1:14 pm", w: 1765, h: 2000, text: "The first look at the three towers" }
+            - { file: pb26-lift-lock.jpg, at: "1:15 pm", w: 2000, h: 1500, text: "Concrete and steel, waiting for the boating season" }
+            - { file: pb26-lift-lock-towers.jpg, at: "1:20 pm", w: 1500, h: 2000, text: "From close by, the towers are huge" }
+            - { file: pb26-lift-lock-pan.mp4, at: "1:20 pm", w: 640, h: 1138, text: "From the towers down to the canal" }
+            - { file: pb26-rogers-plaque.jpg, at: "1:22 pm", w: 1500, h: 2000, text: "For Richard Birdsall Rogers, the engineer in charge" }
+            - { file: pb26-lift-lock-from-the-park.jpg, at: "1:28 pm", w: 1630, h: 2000, text: "Dark clouds over the park" }
+        - place: "Otonabee River"
+          area: "Riverview Park & Zoo"
+          time: "3:14 – 3:26 pm"
+          media:
+            - { file: pb26-otonabee-river.mp4, at: "3:14 pm", w: 640, h: 1138, text: "Blue water, and the sun coming out" }
+            - { file: pb26-otonabee-stones.jpg, at: "3:14 pm", w: 2000, h: 1500, text: "So clear that you can count the stones" }
+            - { file: pb26-otonabee-pan.mp4, at: "3:26 pm", w: 640, h: 1138, text: "A slow turn along the river" }
+        - place: "Alpacas at lunch"
+          area: "Riverview Park & Zoo"
+          time: "3:39 – 3:47 pm"
+          media:
+            - { file: pb26-zoo-map.jpg, at: "3:39 pm", w: 2000, h: 1200, text: "The map of the park" }
+            - { file: pb26-alpacas-at-lunch.mp4, at: "3:45 pm", w: 640, h: 360, text: "Three alpacas, one ball of hay" }
+            - { file: pb26-alpacas.jpg, at: "3:47 pm", w: 2000, h: 1500, text: "The best hair in the zoo" }
+        - place: "Meerkat, monkey, camels"
+          area: "Riverview Park & Zoo"
+          time: "3:52 – 4:02 pm"
+          media:
+            - { file: pb26-meerkat.jpg, at: "3:52 pm", w: 2000, h: 1500, text: "A meerkat on guard in front of a painted desert" }
+            - { file: pb26-monkey.jpg, at: "3:56 pm", w: 2000, h: 1500, text: "A small monkey in the only patch of sun" }
+            - { file: pb26-camels.jpg, at: "4:02 pm", w: 2000, h: 1300, text: "Bactrian camels, two humps each" }
+        - place: "The lynx"
+          area: "Riverview Park & Zoo"
+          time: "4:16 pm"
+          media:
+            - { file: pb26-lynx.jpg, at: "4:16 pm", w: 2000, h: 1392, text: "Sitting very still" }
+            - { file: pb26-lynx-walks.mp4, at: "4:16 pm", w: 640, h: 796, text: "Until it had seen enough of us" }
+        - place: "Up on the hill"
+          area: "Riverview Park & Zoo"
+          time: "4:18 – 4:31 pm"
+          media:
+            - { file: pb26-montanas-garden.jpg, at: "4:18 pm", w: 2000, h: 1667, text: "Montana’s Garden, where food for the animals is grown" }
+            - { file: pb26-barbary-sheep-on-the-rocks.jpg, at: "4:22 pm", w: 2000, h: 1867, text: "Barbary sheep, each on its own rock" }
+            - { file: pb26-yaks.jpg, at: "4:31 pm", w: 2000, h: 1680, text: "Yaks in their long coats" }
+        - place: "Past Trent University"
+          area: "Peterborough"
+          time: "4:58 pm"
+          media:
+            - { file: pb26-trent.jpg, at: "4:58 pm", w: 2000, h: 1535, text: "The university sign from the car window" }
+        - place: "An empty beach"
+          area: "Cobourg"
+          time: "5:51 – 5:57 pm"
+          media:
+            - { file: pb26-cobourg-beach.mp4, at: "5:51 pm", w: 640, h: 360, text: "Wide sand, and hardly anyone on it" }
+            - { file: pb26-cobourg-waves-and-light.jpg, at: "5:56 pm", w: 2000, h: 1500, text: "Lake Ontario, with the harbour light far out" }
+            - { file: pb26-cobourg-waves-pan.mp4, at: "5:57 pm", w: 640, h: 360, text: "Along the waves and back to the sand" }
+        - place: "The lighthouse"
+          area: "Cobourg East Pier"
+          time: "6:21 pm"
+          media:
+            - { file: pb26-cobourg-lighthouse-pan.mp4, at: "6:21 pm", w: 640, h: 1138, text: "Low sun over the harbour, then the lighthouse" }
+            - { file: pb26-cobourg-lighthouse.jpg, at: "6:21 pm", w: 720, h: 1280, text: "White tower, blue sky" }
+    - date: Saturday, 4 April
+      title: "The trout at the dam"
+      states: "Ontario"
+      stops:
+        - place: "Corbett’s Dam"
+          area: "Ganaraska River, Port Hope"
+          time: "11:40 – 11:50 am"
+          media:
+            - { file: pb26-corbetts-dam.jpg, at: "11:40 am", w: 2000, h: 1732, text: "The dam in full spring flow" }
+            - { file: pb26-leaping-trout-clip.mp4, at: "11:44 am", w: 640, h: 1138, text: "Watch the dark water: a trout jumps, then again in slow motion" }
+            - { file: pb26-leaping-trout.jpg, at: "11:44 am", w: 720, h: 743, text: "Caught in mid-air" }
+            - { file: pb26-corbetts-dam-close.jpg, at: "11:46 am", w: 2000, h: 1500, text: "A lot of water to swim against" }
+            - { file: pb26-trout-at-the-dam.mp4, at: "11:50 am", w: 640, h: 360, text: "Two more tries, beside the wall" }
+        - place: "Lake Ontario"
+          area: "Port Hope"
+          time: "12:13 – 12:28 pm"
+          media:
+            - { file: pb26-line-of-light.jpg, at: "12:13 pm", w: 2000, h: 1500, text: "One bright line between the lake and the clouds" }
+            - { file: pb26-lake-through-the-trees.jpg, at: "12:13 pm", w: 2000, h: 1500, text: "The lake through bare branches" }
+            - { file: pb26-green-lake.jpg, at: "12:28 pm", w: 2000, h: 1485, text: "Green water, grey sky" }
+- id: fergus-2026
+  folder: fergus
+  latest: "2026-03-22"
+  cover: fe26-river-upstream.jpg
+  name: Fergus and Elora
+  dates: 22 March 2026
+  region: Grand River · Canada
+  tag: "Two stone towns, one river, and the last of the snow."
+  intro: "A Sunday afternoon close to home in Waterloo. Fergus and Elora stand a few minutes apart on the Grand River, and in late March the melting snow makes the river loud. We started above the river in Fergus and ended at the falls beside the old mill in Elora."
+  states: [Fergus, Elora]
+  map: trips/fergus-2026.svg
+  days:
+    - date: Sunday, 22 March
+      badge: 22 Mar
+      title: "Down the Grand River"
+      states: "Ontario"
+      stops:
+        - place: "Over the weir"
+          area: "Downtown Fergus"
+          time: "3:28 pm"
+          media:
+            - { file: fe26-over-the-weir.mp4, at: "3:28 pm", w: 640, h: 1138, text: "The Grand River, full of melted snow" }
+        - place: "Templin Gardens"
+          area: "Fergus"
+          time: "3:35 – 3:40 pm"
+          media:
+            - { file: fe26-templin-gardens-pan.mp4, at: "3:35 pm", w: 640, h: 1138, text: "Rock, river, and the old stone steps" }
+            - { file: fe26-river-upstream.jpg, at: "3:38 pm", w: 2000, h: 1500, text: "White water, seen from the Milligan Footbridge" }
+            - { file: fe26-templin-stone.jpg, at: "3:40 pm", w: 1500, h: 2000, text: "Carved in stone: built between 1920 and 1934" }
+        - place: "Hello, Fergus"
+          area: "Downtown Fergus"
+          time: "3:45 – 3:50 pm"
+          media:
+            - { file: fe26-fergus-sign.jpg, at: "3:45 pm", w: 2000, h: 1380, text: "Big letters and a maple leaf in tartan" }
+            - { file: fe26-founders.jpg, at: "3:47 pm", w: 2000, h: 1500, text: "Two Scots started the town in 1833" }
+            - { file: fe26-welcome-to-fergus.jpg, at: "3:48 pm", w: 2000, h: 1562, text: "The town map, on a tartan border" }
+            - { file: fe26-dancers.jpg, at: "3:49 pm", w: 1437, h: 2000, text: "“Dancers”, in limestone" }
+            - { file: fe26-river-from-the-bridge.jpg, at: "3:50 pm", w: 1705, h: 2000, text: "One more look at the river" }
+        - place: "The Victoria Street bridge"
+          area: "Elora"
+          time: "4:06 – 4:08 pm"
+          media:
+            - { file: fe26-old-elora.jpg, at: "4:06 pm", w: 2000, h: 1470, text: "Old Elora on a wall by the bridge" }
+            - { file: fe26-elora-reflections.jpg, at: "4:07 pm", w: 2000, h: 1230, text: "Still water, just above the falls" }
+            - { file: fe26-victoria-street-plaque.jpg, at: "4:08 pm", w: 2000, h: 1500, text: "First built in 1842, back again since 2019" }
+            - { file: fe26-grand-river-bridge.jpg, at: "4:08 pm", w: 2000, h: 1275, text: "The river from the footbridge" }
+        - place: "Beside the mill"
+          area: "Elora Mill"
+          time: "4:10 – 4:12 pm"
+          media:
+            - { file: fe26-smoker.jpg, at: "4:10 pm", w: 2000, h: 1500, text: "A smoker with a river view" }
+            - { file: fe26-elora-dam.mp4, at: "4:11 pm", w: 640, h: 1138, text: "Over the dam, and on to the falls" }
+            - { file: fe26-above-the-falls.jpg, at: "4:11 pm", w: 1500, h: 2000, text: "The last calm water before the drop" }
+            - { file: fe26-elora-mill.jpg, at: "4:12 pm", w: 1500, h: 2000, text: "The old stone wall of the Elora Mill" }
+        - place: "Elora Falls"
+          area: "Grand River"
+          time: "4:14 – 4:17 pm"
+          media:
+            - { file: fe26-elora-falls.jpg, at: "4:14 pm", w: 2000, h: 1500, text: "The river drops into the gorge" }
+            - { file: fe26-elora-falls-pan.mp4, at: "4:15 pm", w: 640, h: 360, text: "The same drop, with the water moving" }
+            - { file: fe26-standing-stones.jpg, at: "4:17 pm", w: 1390, h: 2000, text: "Standing stones by the mill" }
 - id: ottawa-2025
   folder: ottawa
   latest: "2025-05-22"

@@ -859,6 +859,91 @@
           media:
             - { file: qc26-highway-401-mist.mp4, at: "8:48 am", w: 640, h: 360, text: "Driving into the mist" }
             - { file: qc26-highway-401-fog.jpg, at: "8:51 am", w: 2000, h: 1500, text: "Low cloud over the trees" }
+- id: safari-niagara-2026
+  folder: safari-niagara
+  latest: "2026-05-17"
+  cover: sf26-giraffe.jpg
+  name: Safari Niagara
+  dates: 17 May 2026
+  region: Ontario · Canada
+  tag: "Flamingos in the afternoon, fireworks over the falls at night."
+  intro: "On the Sunday of the Victoria Day weekend we drove from home in Waterloo to Safari Niagara, a 150-acre animal park in Stevensville. We met tigers, giraffes, a sleepy cougar and a hippo with its mouth wide open. In the evening we went on to Niagara Falls and stayed for the fireworks."
+  states: [Safari Niagara, Stevensville, Niagara Falls]
+  map: trips/safari-niagara-2026.svg
+  days:
+    - date: Sunday, 17 May
+      badge: 17 May
+      title: "From flamingos to fireworks"
+      states: "Ontario"
+      stops:
+        - place: "Flamingos from the tram"
+          area: "Safari Niagara"
+          time: "3:28 – 3:30 pm"
+          media:
+            - { file: sf26-flamingo-pond.jpg, at: "3:28 pm", w: 2000, h: 1333, text: "A blue pond with pink in the corner" }
+            - { file: sf26-flamingos.jpg, at: "3:28 pm", w: 930, h: 918, text: "Heads down, looking for lunch" }
+            - { file: sf26-from-the-tram.jpg, at: "3:30 pm", w: 2000, h: 1500, text: "The rest of the park, from under the tram roof" }
+        - place: "Tigers"
+          area: "Safari Niagara"
+          time: "3:33 pm"
+          media:
+            - { file: sf26-tiger.jpg, at: "3:33 pm", w: 2000, h: 1481, text: "Close enough to count the stripes" }
+            - { file: sf26-two-tigers.jpg, at: "3:33 pm", w: 2000, h: 842, text: "A second one, a few steps behind" }
+        - place: "Cougar and hawk"
+          area: "Safari Niagara"
+          time: "3:37 – 3:40 pm"
+          media:
+            - { file: sf26-cougar.jpg, at: "3:37 pm", w: 980, h: 693, text: "Look under the rail: one eye is open" }
+            - { file: sf26-broad-winged-hawk.jpg, at: "3:40 pm", w: 2000, h: 1538, text: "The sign has a big hawk, the real one stands behind it" }
+        - place: "Giraffes"
+          area: "Safari Niagara"
+          time: "4:04 – 4:05 pm"
+          media:
+            - { file: sf26-giraffe.jpg, at: "4:04 pm", w: 2000, h: 1703, text: "Taller than the barn door" }
+            - { file: sf26-giraffes.jpg, at: "4:05 pm", w: 2000, h: 1333, text: "One eating, one watching from the doorway" }
+        - place: "The hippo"
+          area: "Safari Niagara"
+          time: "4:06 pm"
+          media:
+            - { file: sf26-hippo.jpg, at: "4:06 pm", w: 1071, h: 469, text: "A very big yawn, at the far end of the pond" }
+        - place: "Out in the grass"
+          area: "Safari Niagara"
+          time: "4:35 – 4:36 pm"
+          media:
+            - { file: sf26-old-tree.jpg, at: "4:35 pm", w: 1765, h: 2000, text: "A bare old tree, with antelopes far behind" }
+            - { file: sf26-oryx.jpg, at: "4:35 pm", w: 1836, h: 673, text: "Scimitar-horned oryx, white with rusty necks" }
+            - { file: sf26-elands.jpg, at: "4:35 pm", w: 2000, h: 1504, text: "Two elands, head to head" }
+            - { file: sf26-zebra.jpg, at: "4:36 pm", w: 720, h: 589, text: "A zebra keeping cool in the shade" }
+        - place: "By the water"
+          area: "Safari Niagara"
+          time: "4:37 – 4:39 pm"
+          media:
+            - { file: sf26-pond.mp4, at: "4:37 pm", w: 640, h: 1138, text: "A quiet pond and a red barn" }
+            - { file: sf26-fountain.mp4, at: "4:39 pm", w: 640, h: 1138, text: "Wait for the small rainbow beside the fountain" }
+        - place: "Evening at Fallsview"
+          area: "Niagara Falls"
+          time: "7:17 pm"
+          media:
+            - { file: sf26-mist-behind-the-trees.jpg, at: "7:17 pm", w: 2000, h: 1500, text: "The white behind the trees is mist from the falls" }
+            - { file: sf26-fountain-plaza.jpg, at: "7:17 pm", w: 2000, h: 1500, text: "Everyone walks to the railing for the same reason" }
+            - { file: sf26-gull.jpg, at: "7:17 pm", w: 2000, h: 1500, text: "A gull that was not afraid of anybody" }
+        - place: "The falls before sunset"
+          area: "Niagara Falls"
+          time: "8:18 pm"
+          media:
+            - { file: sf26-falls-at-dusk.mp4, at: "8:18 pm", w: 640, h: 1138, text: "Horseshoe Falls between the trees, in pale evening light" }
+        - place: "Spring under a glass dome"
+          area: "Fallsview"
+          time: "9:11 pm"
+          media:
+            - { file: sf26-spring-dome.jpg, at: "9:11 pm", w: 1658, h: 2000, text: "Giant flowers, a bee, and tulips in a wheel" }
+        - place: "Fireworks"
+          area: "Niagara Falls"
+          time: "10:04 – 10:05 pm"
+          media:
+            - { file: sf26-fireworks-green.mp4, at: "10:04 pm", w: 640, h: 1138, text: "Just after ten, the sky turns green" }
+            - { file: sf26-fireworks-pink.mp4, at: "10:04 pm", w: 640, h: 1138, text: "Then pink, over a sea of heads" }
+            - { file: sf26-fireworks-finale.mp4, at: "10:05 pm", w: 640, h: 1138, text: "The last ones are the brightest" }
 - id: bancroft-2026
   folder: bancroft
   latest: "2026-05-03"

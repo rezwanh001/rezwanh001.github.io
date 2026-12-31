@@ -870,8 +870,30 @@
   intro: "On the Sunday of the Victoria Day weekend we drove from home in Waterloo to Safari Niagara, a 150-acre animal park in Stevensville. We met tigers, giraffes, a sleepy cougar and a hippo with its mouth wide open. In the evening we went on to Niagara Falls and stayed for the fireworks."
   states: [Safari Niagara, Stevensville, Niagara Falls]
   map: trips/safari-niagara-2026.svg
+  films:
+    title: The trip on film
+    intro: One film and one Short, both made from our own pictures and clips. Press play once and they follow one another.
+    summary: 1 film and 1 Short, 3 minutes
+    playlist: PLcROngCXO2I0
+    channel: https://www.youtube.com/@TheBrainPrism
+    channel_name: The Brain Prism
+    list:
+      - id: "QF_65HPmZKY"
+        name: "Flamingos at 3, Fireworks at 10"
+        place: Safari Niagara and Niagara Falls
+        date: 17 May
+        length: "2:09"
+        text: "The day starts and ends in the same pink. It begins with flamingos on a blue pond, looks for a cougar that hides very well, and ends just after ten with fireworks in the sky."
+      - id: "qAjOPDtc6NI"
+        short: true
+        name: "Can You Find the Animal?"
+        place: Safari Niagara
+        date: 17 May
+        length: "0:35"
+        text: "Four pictures, four hidden animals, and three seconds for each. How many can you find?"
   days:
     - date: Sunday, 17 May
+      films: [1]
       badge: 17 May
       title: "From flamingos to fireworks"
       states: "Ontario"
@@ -1406,8 +1428,30 @@
   intro: "A trip in my home country, Bangladesh, long before Canada. With friends I took the night bus from Dhaka to Teknaf, and in the morning a ship down the Naf River to Saint Martin’s, known as the country’s only coral island. We stayed for sunsets and grilled fish, and went to Chhera Dwip, the southern tip that the sea cuts off at high tide."
   states: [Teknaf, Naf River, Saint Martin’s Island, Chhera Dwip]
   map: trips/saint-martin-2019.svg
+  films:
+    title: The trip on film
+    intro: One film and one Short, both made from our own pictures and clips. Press play once and they follow one another.
+    summary: 1 film and 1 Short, 2½ minutes
+    playlist: PLcROngCXO2I0
+    channel: https://www.youtube.com/@TheBrainPrism
+    channel_name: The Brain Prism
+    list:
+      - id: "B6esVb7jA08"
+        name: "The Gulls Came With Us"
+        place: Naf River and Saint Martin’s Island
+        date: 21 – 24 November 2019
+        length: "2:06"
+        text: "A crowd of gulls follows the ship out to the island in the morning light. Two days of black rock, slow sunsets and grilled fish later, the gulls are there again, this time in gold."
+      - id: "EZOfTCSw8wI"
+        short: true
+        name: "They Waited for Us"
+        place: Naf River
+        date: 22 and 24 November 2019
+        length: "0:23"
+        text: "Friday morning on the way out, Sunday afternoon on the way home. Are they the same gulls? Nobody knows."
   days:
     - date: Friday, 22 November
+      films: [1]
       title: "Down the river with the gulls"
       states: "Bangladesh"
       stops:
@@ -1458,6 +1502,7 @@
           media:
             - { file: sm19-grilled-fish.jpg, at: "10:11 pm", w: 2000, h: 1500, text: "Grilled whole, with lemon and green chilli" }
     - date: Saturday, 23 November
+      films: [1]
       title: "To Chhera Dwip, the “Torn Island”"
       states: "Bangladesh"
       stops:
@@ -1499,6 +1544,7 @@
           media:
             - { file: sm19-second-fish.jpg, at: "10:46 pm", w: 2000, h: 1500, text: "A bigger one tonight" }
     - date: Sunday, 24 November
+      films: [1]
       title: "Low tide, then the golden way back"
       states: "Bangladesh"
       stops:

@@ -248,14 +248,14 @@
             - { file: ca26-last-light.jpg, at: "6:25 pm", w: 1500, h: 2000, text: "Last light, almost home" }
 - id: niagara-falls
   folder: niagara
-  latest: "2026-08-29"
-  cover: nf26-rainbow-and-horseshoe.jpg
+  latest: "2026-12-31"
+  cover: nf26-winter-lights.jpg
   name: Niagara Falls
-  dates: 13 June and 29 August 2026
+  dates: 13 June, 29 August and 31 December 2026
   region: Ontario · Canada
   tag: "The same waterfall, never the same twice."
-  intro: "The falls are close enough to home in Waterloo that we keep going back, so this page grows with every visit. So far: an August night of coloured light and fireworks, and a clear June afternoon with a rainbow in the spray."
-  states: [Horseshoe Falls, American Falls, Table Rock]
+  intro: "We keep coming back to Niagara Falls from home in Waterloo. In June we saw a rainbow in the spray. In August we watched the fireworks from Queen Victoria Park. On New Year’s Eve the mist hid the whole bend of Horseshoe Falls for a few seconds. Two hours later we could trace it in green, blue and violet."
+  states: [Floral Showhouse, Horseshoe Falls, American Falls, Table Rock, Fallsview]
   map: trips/niagara-falls.svg
   films:
     title: The falls on film
@@ -278,6 +278,85 @@
         length: "1:35"
         text: "Boats sailing into the mist, a whole rainbow lying on the water, and the reason you have to look down to see it."
   days:
+    - date: Thursday, 31 December
+      badge: 31 Dec
+      title: "New Year’s Eve at the falls"
+      states: "Ontario"
+      stops:
+        - place: "Along the parkway"
+          area: "Toronto Power Generating Station"
+          time: "4:25 pm"
+          media:
+            - { file: nf26-power-station-columns.jpg, at: "4:25 pm", w: 1852, h: 2000, text: "Stone columns above the construction fence" }
+        - place: "The first lights"
+          area: "Floral Showhouse"
+          time: "4:46 pm"
+          media:
+            - { file: nf26-presents.jpg, at: "4:46 pm", w: 1531, h: 2000, text: "A bright green bow beneath the bare branches" }
+            - { file: nf26-winter-branches.jpg, at: "4:46 pm", w: 1974, h: 2000, text: "Little lights follow the twists of the branches" }
+            - { file: nf26-garden-curve.jpg, at: "4:46 pm", w: 1724, h: 2000, text: "A curl of lights in the flower bed" }
+        - place: "Upstream of the falls"
+          area: "Niagara Parkway"
+          time: "4:51 – 4:54 pm"
+          media:
+            - { file: nf26-winter-river.jpg, at: "4:51 pm", w: 2000, h: 1740, text: "A strip of pink above the river" }
+            - { file: nf26-mist-and-tower.jpg, at: "4:53 pm", w: 1923, h: 2000, text: "The Skylon Tower on the left and a cloud of spray ahead" }
+            - { file: nf26-upstream-pan.mp4, at: "4:54 pm", w: 640, h: 360, text: "From the quiet water across to the rapids and the mist" }
+        - place: "Along the rapids"
+          area: "Niagara Parks Power Station"
+          time: "4:58 – 5:00 pm"
+          media:
+            - { file: nf26-geese.jpg, at: "4:58 pm", w: 2000, h: 1840, text: "Geese grazing outside the power station" }
+            - { file: nf26-rapids.jpg, at: "5:00 pm", w: 2000, h: 1260, text: "The first white water beyond the rocks" }
+            - { file: nf26-rocks-at-dusk.jpg, at: "5:00 pm", w: 1948, h: 2000, text: "The sky reflected in pools along the bank" }
+        - place: "Where the river drops"
+          area: "Horseshoe Falls"
+          time: "5:06 – 5:09 pm"
+          media:
+            - { file: nf26-parks-plaque.jpg, at: "5:06 pm", w: 1562, h: 2000, text: "The Niagara Parks Commission plaque at the railing" }
+            - { file: nf26-water-at-dusk.mp4, at: "5:08 pm", w: 640, h: 818, text: "Dark water turning white at the edge" }
+            - { file: nf26-river-to-the-brink.mp4, at: "5:09 pm", w: 640, h: 360, text: "Following the river around the bend to the falls" }
+        - place: "A wall of mist"
+          area: "Table Rock"
+          time: "5:12 – 5:13 pm"
+          media:
+            - { file: nf26-lost-in-the-mist.mp4, at: "5:12 pm", w: 640, h: 864, text: "For a few seconds the whole curve disappears" }
+            - { file: nf26-december-brink.jpg, at: "5:13 pm", w: 2000, h: 1320, text: "The near edge comes back into view" }
+        - place: "Back at the railing"
+          area: "Table Rock"
+          time: "7:02 – 7:04 pm"
+          media:
+            - { file: nf26-lights-along-the-gorge.mp4, at: "7:02 pm", w: 640, h: 360, text: "From the lit Horseshoe Falls down the gorge" }
+            - { file: nf26-skywheel-in-the-mist.jpg, at: "7:04 pm", w: 1973, h: 2000, text: "The SkyWheel and the American Falls through the spray" }
+            - { file: nf26-winter-blue.jpg, at: "7:04 pm", w: 1630, h: 2000, text: "A sliver of turquoise in the mist" }
+        - place: "Colour at the brink"
+          area: "Horseshoe Falls"
+          time: "7:06 pm"
+          media:
+            - { file: nf26-winter-lights.jpg, at: "7:06 pm", w: 1080, h: 1133, text: "Green, blue and violet along the curve" }
+            - { file: nf26-colours-in-the-spray.mp4, at: "7:06 pm", w: 640, h: 774, text: "The colours drift out of sight behind the spray" }
+        - place: "Under the glass dome"
+          area: "Fallsview"
+          time: "7:39 pm"
+          media:
+            - { file: nf26-green-dome.jpg, at: "7:39 pm", w: 2000, h: 1493, text: "A star at the top of the Christmas tree" }
+            - { file: nf26-glass-roof.mp4, at: "7:39 pm", w: 640, h: 864, text: "Looking up through rings of blue light" }
+        - place: "Fireworks through the trees"
+          area: "Fallsview"
+          time: "9:02 pm"
+          media:
+            - { file: nf26-new-years-eve.mp4, at: "9:02 pm", w: 640, h: 384, text: "Red sparks give way to gold behind the branches" }
+            - { file: nf26-red-through-the-trees.jpg, at: "9:02 pm", w: 1080, h: 634, text: "One burst caught between the trees" }
+        - place: "One last look up"
+          area: "Fallsview"
+          time: "10:56 pm"
+          media:
+            - { file: nf26-blue-dome.jpg, at: "10:56 pm", w: 1372, h: 2000, text: "Back under the blue dome before the drive home" }
+        - place: "On the way back to Waterloo"
+          area: "St. Catharines"
+          time: "11:20 pm"
+          media:
+            - { file: nf26-road-home.mp4, at: "11:20 pm", w: 640, h: 334, text: "City lights from the Garden City Skyway" }
     - date: Saturday, 29 August
       badge: 29 Aug
       title: "The falls after dark"

@@ -259,12 +259,18 @@
   map: trips/niagara-falls.svg
   films:
     title: The falls on film
-    intro: Two short films made from our own pictures and clips. Press play once and they follow one another.
-    summary: 2 films, 3 minutes
+    intro: Three films and a Short made from our own pictures and clips. Press play once and they follow one another.
+    summary: 3 films and 1 Short, 5 minutes
     playlist: PLcROngCXO2I0
     channel: https://www.youtube.com/@TheBrainPrism
     channel_name: The Brain Prism
     list:
+      - id: "uAagSvFoNi4"
+        name: Where Did Niagara Falls Go?
+        place: New Year’s Eve in the mist
+        date: 31 December
+        length: "1:27"
+        text: "At 5:12 pm the spray hid the edge of Horseshoe Falls. By seven we could trace the curve in colour. Then came fireworks through the trees at Fallsview."
       - id: "MvZibjRG1cs"
         name: When Niagara Changes Colour
         place: The falls at night
@@ -277,11 +283,19 @@
         date: 13 June
         length: "1:35"
         text: "Boats sailing into the mist, a whole rainbow lying on the water, and the reason you have to look down to see it."
+      - id: "IkHTUx0c1RM"
+        short: true
+        name: Watch the Edge of Niagara Falls Disappear
+        place: Horseshoe Falls
+        date: 31 December
+        length: "0:22"
+        text: "Watch the right edge as the mist rolls in, then see the same curve lit up less than two hours later."
   days:
     - date: Thursday, 31 December
       badge: 31 Dec
       title: "New Year’s Eve at the falls"
       states: "Ontario"
+      films: [1, 4]
       stops:
         - place: "Along the parkway"
           area: "Toronto Power Generating Station"
@@ -361,7 +375,7 @@
       badge: 29 Aug
       title: "The falls after dark"
       states: "Ontario"
-      films: [1]
+      films: [2]
       stops:
         - place: "The colours begin"
           area: "Niagara Parkway"
@@ -398,7 +412,7 @@
       badge: 13 Jun
       title: "A rainbow in the spray"
       states: "Ontario"
-      films: [2]
+      films: [3]
       stops:
         - place: "The first look"
           area: "Niagara Parkway"

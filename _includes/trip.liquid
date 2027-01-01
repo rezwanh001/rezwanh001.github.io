@@ -43,6 +43,7 @@
         </div>
         {% endif %}
       </div>
+      {% if day.note %}<p class="trip-day-note">{{ day.note | escape }}</p>{% endif %}
       <div class="trip-stops">
         {% for stop in day.stops %}
         {% assign wide = 0.0 %}
